@@ -1,0 +1,58 @@
+{
+  "https://www.mpfa.org.hk/en/info-centre/press-releases/20261125": {
+    "quote": "employees who entered the job market or started new jobs on or after 1 May 2025",
+    "date": "21 Dec 2026 · commencement",
+    "summary": "From 21 December 2026, eligible employees can transfer employer mandatory contributions in full once per calendar year. Check for workforce entry or a new job on or after 1 May 2025.",
+    "action": "Transfer rights affect employer guidance. Check eligibility and transfer limits before updating HR scripts.",
+    "title": "Phase One MPF Full Portability to commence on 21 December Trustees begin issuing notices to MPF scheme members",
+    "hash": "490e63f9b81572662d10345bdb99419a8419121f3589d234e2f780d8ec1bad81"
+  },
+  "https://www.mpfa.org.hk/en/info-centre/press-releases/20261203": {
+    "quote": "are required to register as an MPF intermediary",
+    "date": "",
+    "summary": "A conviction for unregistered MPF activity highlights the boundary between employee education and regulated advice.",
+    "action": "Review presenter registration and the seminar script before the next employee session.",
+    "title": "MPFA welcomes court ruling on unregistered MPF marketing",
+    "hash": "166d646258783830775ab40f37ef56cfb8e2d4b0106d71527358af6f17adb6a4"
+  },
+  "https://www.mpfa.org.hk/en/info-centre/press-releases/20261027": {
+    "quote": "exercise due care in discharging these obligations, including when appointing scheme auditors",
+    "date": "",
+    "summary": "MPFA reminded occupational scheme administrators and employers to exercise care when appointing auditors.",
+    "action": "An existing duty may affect ORSO clients. Ask administrators to check appointment records.",
+    "title": "MPFA reminds occupational retirement scheme administrators and employers of importance in complying with statutory audit obligations",
+    "hash": "5b9da658fdfaf4cd605a2c29746423d6f098de03a6093a63d4cea96df71c55de"
+  },
+  "https://www.mpfa.org.hk/en/info-centre/press-releases/20261202": {
+    "quote": "cybersecurity incidents globally have resulted in data breaches at institutions across various sectors",
+    "date": "",
+    "summary": "Four regulators warned the public about fraud following data breaches.",
+    "action": "Member communications could help prevent scams. Review fraud warnings with the benefits and pension teams.",
+    "title": "HKMA, SFC, IA and MPFA urge public to guard against scams and frauds following data breaches",
+    "hash": "24112136b8114a316c65d40d1daadc8b547d6a4a6530f00998c3fa9dca0db957"
+  },
+  "https://www.mpfa.org.hk/en/info-centre/press-releases/20261004": {
+    "quote": "may submit enquiry applications for MPF account information",
+    "date": "5 Oct 2026 · service launch",
+    "summary": "The eMPF enquiry service lets eligible applicants request account information including balances and scheme names.",
+    "action": "Member support steps changed. Update the workshop walkthrough and check eligibility for representatives.",
+    "title": "MPFA Chairman’s Blog - eMPF™ launches one-stop MPF Account Information Enquiry Service",
+    "hash": "eb8867a6b3eb07d171f5a80e7228665f3d0397cf8708356ede42643c70f85bd1"
+  },
+  "https://www.mpfa.org.hk/en/info-centre/press-releases/20261025": {
+    "quote": "Phase One MPF Full Portability is scheduled for implementation on 21 December 2026",
+    "date": "21 Dec 2026 · scheduled start",
+    "summary": "MPFA outlined a December change to member transfer options.",
+    "action": "The later November release covers the same topic. Reconcile both before amending member guidance.",
+    "title": "MPFA Chairman’s Blog - A New Chapter for MPF Full Portability",
+    "hash": "cf68cbb61322536f177bc230c047b59dca171afd5c57286c3546887e8758782f"
+  },
+  "https://www.mpfa.org.hk/en/info-centre/press-releases/20260928": {
+    "quote": "detect and deter false applications for early withdrawal of MPF",
+    "date": "",
+    "summary": "MPFA and eMPF strengthened checks for fraudulent early withdrawals following centralisation of administration.",
+    "action": "Review the early withdrawal FAQ with trustees before advising members on supporting evidence.",
+    "title": "Enhanced measures to protect MPF scheme members Combat false early withdrawal of MPF",
+    "hash": "65a098bbb5337eac1f78c7679aaba9c8ec89f5a8e41d419552d469d058120585"
+  }
+}

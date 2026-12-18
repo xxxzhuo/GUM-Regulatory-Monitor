@@ -1,0 +1,27 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>GUM | Regulatory monitor</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f5;color:#163538;font:15px/1.5 Segoe UI,Arial}main,header>div{max-width:1140px;margin:auto;padding:0 30px}header{background:#07383a;color:white;padding:25px 0 30px}header>div,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}b,small{letter-spacing:1.2px;font-size:12px;font-weight:700}header b{color:#88e4c3}h1{font:normal 38px Georgia;margin:7px 0 0}button,input,select,a{font:inherit;padding:9px 14px;border:1px solid #cfdbd8;border-radius:7px;background:white;color:#164546;cursor:pointer;text-decoration:none}button:hover,a:hover{border-color:#00947c}button.active,.primary{background:#087463;color:white;border-color:#087463}nav{margin:23px 0 16px;justify-content:flex-start}#sources{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}#sources button{text-align:left;padding:15px}strong{font:26px Georgia;float:right}#sources span{display:block;font-size:13px}article{background:white;border-radius:10px;border:1px solid #dae4e1;padding:22px;margin-bottom:14px}h2{font:23px/1.28 Georgia;margin:12px 0;max-width:920px}p{margin:7px 0}.High,.Medium,.Low{padding:4px 10px;border-radius:5px;background:#e8eff3}.High{color:#a13228;background:#ffebe6}.Medium{background:#fff2d1;color:#825305}footer{margin:16px 0 0;color:#506869;font-size:14px}.note{color:#516965;margin-bottom:14px}#list article>p+p{border-left:3px solid #64c6ab;padding-left:10px}input{width:205px}#date{color:#cbe5dc}#list button,a{padding:6px 11px} @media(max-width:700px){#sources{grid-template-columns:1fr 1fr}}@media print{nav,button,header,#sources{display:none}article{break-inside:avoid}}
+</style>
+<header><div><section><b>GUM &nbsp; / &nbsp; DEPARTMENT OF EFFICIENCY</b><h1>Regulatory monitor</h1></section><section id=date></section></div></header>
+<main><div id=sources></div><nav><div id=levels></div><select id=line><option value="">All business lines</option><option>MPF</option><option>ORSO</option><option>Insurance &amp; benefits</option><option>Macau</option></select><input id=q placeholder="Search notices"><button id=reset>Reset</button><button class=primary id=exportBtn>Export digest</button></nav>
+<div class=note id=info></div><div id=list></div></main>
+<script>
+const [rows,statuses,start,end]=DATA_HERE
+const el=id=>document.getElementById(id),esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
+let reg='',level='',visible=[],checked=new Set()
+el('date').innerHTML='PUBLIC SOURCES &nbsp; / &nbsp; ENGLISH<br>'+start+' &nbsp;→&nbsp; '+end
+function show(){
+ el('sources').innerHTML=Object.entries(statuses).map(([r,s])=>`<button class="${reg==r?'active':''}" onclick="reg=reg=='${r}'?'':'${r}';show()"><strong>${rows.filter(x=>x[1]==r).length}</strong><b>${r}</b><span>${s}</span></button>`).join('')
+ el('levels').innerHTML=['','High','Medium','Low'].map(l=>`<button class="${l==level?'active':''}" onclick="level='${l}';show()">${l||'All'} ${rows.filter(x=>!l||x[5]==l).length}</button>`).join(' ')
+ visible=rows.filter(x=>(!reg||x[1]==reg)&&(!level||x[5]==level)&&x[4].startsWith(el('line').value)&&x.join(' ').toLowerCase().includes(el('q').value.toLowerCase())).sort((a,b)=>a[5].localeCompare(b[5])*(a[5]=='High'||b[5]=='High'?1:-1))
+ el('info').textContent=visible.length+' shown   /   '+checked.size+' reviewed this session   ·   v2 headline screening   ·   IA partial   ·   Verify original before sharing'
+ el('list').innerHTML=visible.map((x,i)=>{
+ let [d,r,t,u,l,p,s,a]=x.map(esc)
+ return `<article><div class=row><small><span class=${p}>${p}</span> &nbsp; ${r} &nbsp; / &nbsp; ${l}</small>${d}</div><h2>${t}</h2><p>${s}</p><p><b>GUM</b> &nbsp; ${a}</p><footer class=row>${p=='High'?'Compliance · review within 2 business hours':p=='Medium'?'Service lead · next business day':'Research · weekly archive'}<div><a target=_blank rel=noopener href="${u}">Original ↗</a> <button onclick="toggle(${i})">${checked.has(x[3])?'✓ Reviewed':'Mark reviewed'}</button></div></footer></article>`}).join('')||'No matches. Check source status or reset filters.'
+}
+function toggle(i){let u=visible[i][3];checked.has(u)?checked.delete(u):checked.add(u);show()}
+el('line').onchange=el('q').oninput=show
+el('reset').onclick=()=>{reg=level=el('line').value=el('q').value='';show()}
+el('exportBtn').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['INTERNAL DRAFT | IA partial | '+end+'\n\n'+visible.map(x=>[x[5],x[1],x[0],x[4],x[2],x[6],x[7],x[3],checked.has(x[3])?'Reviewed':'Pending'].join('\n')).join('\n\n')]));a.download='Digest.txt';a.click()}
+show()
+</script></html>

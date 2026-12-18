@@ -1,0 +1,8 @@
+14:51 HKT | Read brief and scoring. Separate HR files. Aim for four public indexes, minimum two. Test dates before claiming coverage.
+14:54 | IA index challenged. MPFA static HTML omitted rows. Observed public listing requests in Chrome and tested structured feeds.
+14:58 | Tested 100-row requests. AMCM rejected PageSize 100, 50 yielded English rows back to April with Api-Language en. Read MPFA eligibility and ORSO text. Baseline label positive for operational changes and control checks, negative for research and general events.
+14:59 | Frozen 49 records. Broad consultation match promoted IMF report. Account enquiry was Low despite workshop implications. Freeze v1 and separate proposed corrections from evaluation.
+15:01 | v1 review 12 TP, 3 FP, 1 FN, 33 TN. Added three exception rules plus source-keyed English notes for v2. Keep v1 snapshot to avoid reporting training fit as new performance.
+15:01 | Browser smoke test passed for 49 rows, source filters, portability search, ORSO, review and digest download. Three live refreshes completed.
+15:07 | Printed draft PDFs. Last PRD page ran into footer. Reduced table padding and rechecked page bounds. Sensitivity test showed benefit depends on current site-check time.
+15:08 | Fixed prompt-log table overflow. Verified all PDF page bounds and separated personal forms. Times reflect agent checkpoints on 18 Dec 2026, not candidate hours.

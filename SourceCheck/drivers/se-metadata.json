@@ -1,0 +1,19 @@
+{
+  "browsers": [],
+  "drivers": [
+    {
+      "major_browser_version": "159",
+      "driver_name": "chromedriver",
+      "driver_version": "159.0.8154.112",
+      "driver_ttl": 1797584647
+    }
+  ],
+  "stats": [],
+  "cached_assets": [
+    {
+      "asset_name": "chromedriver",
+      "asset_version": "159.0.8154.112",
+      "last_used": 1797581120
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"IA 公告导出 · GUM","version":"1.0","permissions":["activeTab","scripting"],"action":{"default_popup":"popup.html","default_title":"提取当前 IA 页面"}}

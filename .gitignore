@@ -1,0 +1,29 @@
+# Local Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Editors and OS files
+.vscode/
+*.log
+Thumbs.db
+.DS_Store
+
+# Private data
+Private/
+
+# Local output and temporary state
+tmprji7tv4p/
+raw2/
+archive/
+deps/
+*.tmp
+
+# Browser/generated captures
+check*.png
+frame*.png
+mini*.png
+preview.png
+view*.png
+videoqa*.jpg

@@ -1,0 +1,20 @@
+14:51 HKT | Read brief and scoring. Separate HR files. Aim for four public indexes, minimum two. Test dates before claiming coverage.
+14:54 | IA index challenged. MPFA static HTML omitted rows. Observed public listing requests in Chrome and tested structured feeds.
+14:58 | Tested 100-row requests. AMCM rejected PageSize 100, 50 yielded English rows back to April with Api-Language en. Read MPFA eligibility and ORSO text. Baseline label positive for operational changes and control checks, negative for research and general events.
+14:59 | Frozen 49 records. Broad consultation match promoted IMF report. Account enquiry was Low despite workshop implications. Freeze v1 and separate proposed corrections from evaluation.
+15:01 | v1 review 12 TP, 3 FP, 1 FN, 33 TN. Added three exception rules plus source-keyed English notes for v2. Keep v1 snapshot to avoid reporting training fit as new performance.
+15:01 | Browser smoke test passed for 49 rows, source filters, portability search, ORSO, review and digest download. Three live refreshes completed.
+15:07 | Printed draft PDFs. Last PRD page ran into footer. Reduced table padding and rechecked page bounds. Sensitivity test showed benefit depends on current site-check time.
+15:08 | Fixed prompt-log table overflow. Verified all PDF page bounds and separated personal forms. Times reflect agent checkpoints on 18 Dec 2026, not candidate hours.
+
+18 Dec 2026 · V2 iteration · HKT · agent checkpoints, rounded to minutes
+15:31 | Copied the assignment into a new directory. Kept the existing archive untouched. Read the original rules and sample labels.
+15:32 | MPFA returned an article body. IA returned 403. Direct SFC and AMCM detail responses were application shells. Kept the manual and headline labels.
+15:33 | Replaced date-only statistics summaries. Matched seven priority MPFA excerpts. Added a local draft option with fallback. No model available for end-to-end testing.
+15:34 | Replayed the live indexes and matched 49 rows and seven body hashes. Added browser review states and subject-preserving summaries. Used 11 earlier MPFA items for development.
+15:35 | Started the browser capture and checked the layout. Selected ten earlier SFC notices outside the September to December replay for a separate challenge.
+15:36 | Classified three SFC notices as needing review by desk judgment. First rules caught only one. Kept both misses and the rule version that produced them.
+15:37 | Browser capture completed. Exported an escalated draft and checked that the filtered review state persisted across reload.
+15:38 | Routed private market exposure and cyber mapping for scope checks. Reconciled twice-daily IA checks with the labour model. Kept the 18.8% result below the release threshold.
+15:39 | Rebuilt six PDF files, inspected the page overview and ran regression checks. Separate measured program behaviour from unobserved staff effort.
+15:40 | ZIP test exposed shared local status across replay and live views in Chrome. Scoped review keys to the file path and retested both views.
