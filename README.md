@@ -1,6 +1,6 @@
 # GUM Regulatory Intelligence
 
-[Interactive demo](http://101.200.156.166/gum/) · [Platform setup](Platform/README.md)
+[Interactive demo](https://101.200.156.166/gum/demo) · [Reviewer login](https://101.200.156.166/gum/) · [Platform setup](Platform/README.md)
 
 Review public updates from MPFA, SFC, IA and AMCM. The English replay includes 44 text-based assessments and 23 IA records awaiting source verification. Open **demo.html** offline or run **Platform/Start.cmd** on Windows. On Linux use Python 3.12, install Platform/requirements.txt and run python Platform/app.py.
 

@@ -15,7 +15,7 @@ const heading=(title,sub,act='')=>'<div class="flex space"><div><h1>'+title+'</h
 function toast(t){clearTimeout(timer);let el=$('toast');(panel.open?panel:document.body).appendChild(el);el.textContent=t;el.style.display='block';timer=setTimeout(()=>el.style.display='none',4900)}
 async function api(path,d){
  if(rehearsal)return offlineApi(path,d)
- let r=await fetch('/api/'+path,d===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json','X-GUM':'1'},body:JSON.stringify(d)})
+ let r=await fetch('api/'+path,d===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json','X-GUM':'1'},body:JSON.stringify(d)})
  let v=await r.json();if(!r.ok)throw Error(v.error);return v
 }
 async function load(){
@@ -311,14 +311,14 @@ function replaySummary(main){
  '<div class="callout"><strong>Estimated saving · 276.5 minutes over 13 weeks</strong><p>About 21 minutes per week for one reviewer, assuming two minutes per site check. This is a workload estimate, not measured staff time.</p></div></div><h2>Rule-based screening</h2>'
 }
 async function backtest(){
- const all=rehearsal?frozenDemo.replay:await (await fetch('/static/replay.json')).json()
+ const all=rehearsal?frozenDemo.replay:await (await fetch('static/replay.json')).json()
  if(view!=6)return
  const main=all.filter(x=>x.group=='Window'),extra=all.filter(x=>x.group=='Earlier')
  function score(rows,key,label){
  const n=k=>rows.filter(x=>x[key]===k).length,t=n('TP'),f=n('FP'),m=n('FN')
  return '<tr><td><strong>'+label+'</strong></td><td>'+rows.length+'</td><td>'+t+'</td><td>'+f+'</td><td>'+m+'</td><td>'+n('TN')+'</td><td>'+(100*t/(t+f)).toFixed(1)+'%</td><td>'+(100*t/(t+m)).toFixed(1)+'%</td></tr>'
  }
- root.innerHTML=heading('Backtest','18 Sep – 18 Dec 2026 · Three-month replay · Hong Kong time',rehearsal?'':'<a href="/static/replay.csv" download>Download reference rows</a>')+replaySummary(main)+
+ root.innerHTML=heading('Backtest','18 Sep – 18 Dec 2026 · Three-month replay · Hong Kong time',rehearsal?'':'<a href="static/replay.csv" download>Download reference rows</a>')+replaySummary(main)+
  '<div class="box scroll"><table><tr><th>Sample</th><th>Items</th><th>Caught</th><th>False alerts</th><th>Missed</th><th>Archived correctly</th><th>Precision</th><th>Recall</th></tr>'+score(main,'before','Initial rules')+score(main,'result','Revised · same sample')+score(extra,'result','Earlier SFC · separate')+'</table></div>'+
  '<div class="callout">The revised rules still missed two of three review items in a separate set of 12 older SFC circulars. Check every SFC item for indirect exposure, including Low. The 44-row replay uses development data. IA is excluded because the archive is incomplete. These scores do not measure source coverage or summary accuracy.</div>'+
  '<h2>Errors to inspect</h2><p class="muted">Review means High or Medium. Compare the initial decision with the revised rating and open the original.</p><div class="box scroll"><table><tr><th>Sample</th><th>Notice and reference decision</th><th>Initial</th><th>Revised</th><th>Result</th></tr>'+all.filter(x=>x.before.startsWith('F')||x.result.startsWith('F')).map(x=>'<tr><td>'+tag(x.reg)+'<p>'+x.day+'</p></td><td>'+esc(x.title)+'<p><strong>'+x.reference+'</strong> · '+esc(x.reason)+'</p>'+link(x)+'</td><td>'+esc(x.baseline||'—')+'</td><td>'+chip(x.level)+'</td><td>'+(x.result=='FN'?'Missed':'Corrected')+'</td></tr>').join('')+'</table></div>'
@@ -397,7 +397,7 @@ async function run(a){
  if(!file)throw Error('Choose a source file first')
  if(a=='import')await api('ia',JSON.parse(await file.text()))
  else{
- let r=await fetch('/api/document/'+current.id,{method:'POST',headers:{'X-GUM':'1'},body:file})
+ let r=await fetch('api/document/'+current.id,{method:'POST',headers:{'X-GUM':'1'},body:file})
  if(!r.ok)throw Error((await r.json()).error)
  panel.close()
  }
