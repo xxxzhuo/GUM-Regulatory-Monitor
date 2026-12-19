@@ -5,7 +5,7 @@ A local, single-user workflow for reviewing public regulatory notices. Use Pytho
 ## Demo
 1. Open Dashboard, select High impact and search for portability. Compare the publication date and event, expand source text, then check the official link.
 2. Edit the owner and assessment. Select Escalated or Approved and save. Refresh and check Activity log. Reopening as Pending permits reanalysis.
-3. Open Alert digest. Choose Daily Digest, Weekly Digest (seven days ending on the selected date) or High Impact Alerts (through that date). Latest issue selects the most recent publication. Copy or download the draft or approved subset. Matching decisions retain their source links. Confirm matching scope before sharing. Use Email approved to preview approved updates separately before sending.
+3. Open Alert Digest. Select a publication date range, daily or weekly preset, or high impact alerts. Use All dates to include the full history.
 4. In Sources check IA coverage. In Backtest inspect the 44 development labels and 12 earlier SFC examples and export the row-level comparison. These are AI-assisted development labels, not independent human validation. No IA recall claim is possible.
 5. Test local inference under Model settings. To try another provider, configure an endpoint below, test, save and reanalyse a pending notice. Batch analysis applies to at most 100 filtered pending items. Remote analysis adds a separate suggestion without changing the local decision. Local reanalysis recalculates the draft.
 
@@ -16,7 +16,7 @@ Sync sources uses public list requests for MPFA releases, SFC circulars and AMCM
 
 ## Email digest
 
-Open Alert Digest > Email approved. The chosen period and High filter apply to the SMTP preview. Review the recipient, subject and content, then confirm Send approved digest. Only approved, unsent notice versions go into this email. It excludes reviewer notes, unaccepted AI suggestions, escalations and pending drafts. It is independent of the on-screen priority filter and any external scheduler. The frozen HTML replay cannot send email.
+Open Alert Digest > Email digest. Choose a recipient and preview before confirming Send digest. Both dates are inclusive. Pending AI results marked include can be sent directly. Approved notices use the reviewed version. Private notes, escalations and previously sent versions for the same recipient are excluded. The frozen HTML replay cannot send email.
 
 Set GUM_MAIL_HOST, GUM_MAIL_FROM, GUM_MAIL_PASSWORD (SMTP app password) and GUM_MAIL_TO in the local Platform/.env file. GUM_MAIL_USER defaults to the sender. Use one internal mailbox or distribution list. Choose GUM_MAIL_TLS=starttls for port 587 or ssl for port 465. GUM_MAIL_PORT can override the port. Without custom SMTP settings, a Windows installation with the private QQ mail adapter can use the current user's encrypted credential and defaults to self-delivery. No credential is shipped.
 

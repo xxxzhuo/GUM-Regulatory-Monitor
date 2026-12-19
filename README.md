@@ -4,7 +4,7 @@
 
 Review public updates from MPFA, SFC, IA and AMCM. The English replay includes 44 text-based assessments and 23 IA records awaiting source verification. Open **demo.html** offline or run **Platform/Start.cmd** on Windows. On Linux use Python 3.12, install Platform/requirements.txt and run python Platform/app.py.
 
-The live platform supports source collection, model-assisted review, evidence checks, manual approval and email delivery. In Alert Digest, choose Email approved, enter your address and save the preview before sending. Credentials are excluded. Copy Platform/.env.example to Platform/.env for your local installation.
+The live platform supports source collection, model-assisted review, evidence checks, manual approval and email delivery. In Alert Digest, choose a publication date range and Email digest to send AI results without prior approval. Enter your address and save the preview before sending. Credentials are excluded. Copy Platform/.env.example to Platform/.env for your local installation.
 
 The historical folders below describe the first prototype. Use Platform for the current application.
 

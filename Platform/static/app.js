@@ -2,7 +2,7 @@ const $=id=>document.getElementById(id),root=$('root'),panel=$('panel')
 const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const paths=['M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z','M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5','M3 5h18v14H3z M3 6l9 7 9-7','M3 12h5l3-8 4 16 3-8h3','M3 6h8m4 0h6M3 18h4m4 0h10M13 4v4M9 16v4M3 12h14m3 0h1M18 10v4','M12 3L2 20h20zM12 9v4m0 3v1','M5 12l5 5L20 6','M21 12a9 9 0 1 1-9-9 9 9 0 0 1 9 9M12 7v5l3 2','M3 12a9 9 0 0 1 15-7l2 2m0-5v5h-5M21 12A9 9 0 0 1 6 19l-2-2m0 5v-5h5']
 const icon=n=>'<svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[n]+'"/></svg>'
-let s,view=0,page=0,q='',reg='',level='',line='',status='',from='',to='',current,scope='All active',poll,timer
+let s,view=0,page=0,q='',reg='',level='',line='',status='',from='',to='',current,poll,timer
 const regs=['MPFA','IA','SFC','AMCM'],levels=['High','Medium','Low'],states=['Pending','Escalated','Approved','Dismissed'],lines=['MPF','ORSO','Insurance & benefits','Macau']
 const names=['Dashboard','Regulatory Updates','Alert Digest','Sources','Model settings','Activity log','Backtest','Time saved']
 const opts=(ls,v)=>ls.map(x=>'<option '+(v===x?'selected':'')+'>'+esc(x)+'</option>').join('')
@@ -190,16 +190,31 @@ async function openItem(id){
  if(!panel.open)panel.showModal()
  panel.scrollTop=0
 }
-const formats=['Daily Digest','Weekly Digest','High Impact Alerts']
-let format=0,asOf=''
+const formats=['Daily Digest','Weekly Digest','High Impact Alerts','Date Range']
+let format=3,asOf='',rangeStart=''
 function period(){
  const end=asOf||today()
- return {end,start:format===2?'':dayAt(end,format===1?-6:0),kind:formats[format]}
+ const start=format===0?end:format===1?dayAt(end,-6):rangeStart||dayAt(end,-29)
+ return {end,start,kind:formats[format]}
+}
+function digestRows(){
+ const rows=[]
+ for(const x of s.rows){
+  const b=x.suggestion?.brief
+  if(x.status==='Approved')rows.push(x)
+  else if(x.status==='Pending'&&x.suggestion?.decision==='include'&&b){
+   const actions=b.actions.map(a=>a.owner+' — '+a.recommendation)
+   rows.push({...x,level:b.impact,line:b.business_lines.join(', '),summary:b.summary,
+    owner:'AI analysis',action:[b.business_implication,...actions].filter(Boolean).join('\n'),
+    event:b.dates.filter(d=>d.date).map(d=>d.type+' '+d.date).join(', '),deadline:'Unverified',assessment:null,status:'AI draft'})
+  }
+ }
+ return rows.filter(x=>format!==2||x.level==='High')
 }
 function grouped(){
  const {start,end}=period(),m=new Map()
- for(const x of s.rows){
-  if(x.status==='Pending'&&['pending_source','archive','needs_review'].includes(x.suggestion?.decision)||x.day<start||x.day>end||x.status==='Dismissed'||(format===2&&x.level!=='High')||(scope==='Approved only'&&x.status!=='Approved'))continue
+ for(const x of digestRows()){
+  if(x.day<start||x.day>end)continue
   const k=JSON.stringify([x.day,x.title.toLowerCase().replace(/\s+/g,' '),x.level,x.line,x.summary,x.action,x.owner,x.status,x.assessment])
   if(!m.has(k))m.set(k,{...x,links:[]})
   m.get(k).links.push(x)
@@ -208,23 +223,23 @@ function grouped(){
 }
 function subject(){
  const {start,end,kind}=period()
- return 'GUM | '+kind+' | '+(format===1?start+' to ':format===2?'Through ':'')+end
+ return 'GUM | '+kind+' | '+(start===end?'':start+' to ')+end
 }
 function emailText(){
  const a=grouped()
- return ['Subject: '+subject(),'Dear colleagues,','Here are the latest regulatory updates for GUM. '+(scope==='Approved only'?'Approved for internal circulation.':'Internal draft. Verify each original before distributing guidance.'),
+ return ['Subject: '+subject(),'Dear colleagues,','Here are the latest regulatory updates for GUM. '+'Verify AI drafts against the original notices.',
  ...a.map((x,i)=>[(i+1)+'. ['+x.level+'] '+x.title,x.day+' | '+x.line+' | '+x.status,x.summary,...(x.assessment?['Urgency: '+x.assessment.urgency+' | Impact: '+x.assessment.impacts.join(', ')]:[]),'Next action: '+x.action,'Owner: '+x.owner,'Event: '+(x.event||'Unverified')+' | Response deadline: '+x.deadline,...x.links.map(y=>y.reg+' '+y.url)].join('\n')),
  'Coverage note: IA coverage is partial. Check original documents for scope and exceptions.','GUM Regulatory Monitor'].join('\n\n')
 }
 function digest(){
  const a=grouped(),{start,end}=period()
- const latest=s.rows.filter(x=>x.status!=='Dismissed'&&(scope!=='Approved only'||x.status==='Approved')&&(format!==2||x.level==='High')).map(x=>x.day).sort().at(-1)
- root.innerHTML=heading('Alert Digest','Prepare an English briefing for internal circulation.',rehearsal?'':btn('mail','Email approved','primary'))+
- '<div class="box pad"><div class="flex space"><div class="modes">'+formats.map((t,i)=>btn('mode'+i,t,i===format?'primary':'')).join('')+'</div>'+select('scope',['All active','Approved only'],scope)+'</div>'+
- '<div class="flex digestPeriod"><span>'+(format===0?'Published on':format===1?'7 days ending':'Published through')+'</span><input type="date" aria-label="Digest date" id="asOf" value="'+end+'">'+btn('today','Today','link')+(latest&&latest!==end?btn('latest'+latest,'Latest issue · '+shortDay(latest),'link'):'')+'</div>'+
+ const dates=digestRows().map(x=>x.day).sort(),latest=dates.at(-1)
+ root.innerHTML=heading('Alert Digest','Select publication dates to share AI analysis directly.',rehearsal?'':btn('mail','Email digest','primary',!a.length))+
+ '<div class="box pad"><div class="modes">'+[3,0,1,2].map(i=>btn('mode'+i,formats[i],i===format?'primary':'')).join('')+'</div>'+
+ '<div class="flex digestPeriod" style="flex-wrap:wrap"><label>From <input type="date" id="rangeStart" value="'+start+'"></label><label>To <input type="date" id="asOf" value="'+end+'"></label>'+btn('today','Today','link')+(latest?btn('allDates','All dates','link')+btn('latest'+latest,'Latest issue · '+shortDay(latest),'link'):'')+'</div>'+
  '<div class="flex space"><h2>'+esc(subject())+'</h2><div class="flex">'+btn('copyDigest','Copy email','',!a.length)+btn('download','Download TXT','',!a.length)+'</div></div>'+
- '<p class="muted">'+a.length+' topics · '+a.filter(x=>x.level==='High').length+' High · '+(scope==='Approved only'?'Approved items only':'Internal draft · includes pending reviews')+'</p>'+
- (a.length?'<details><summary>Preview email</summary><pre class="mail-body">'+esc(emailText())+'</pre></details>':'<div class="empty">No matching notices for this period. Change the date or review status.</div>')+
+ '<p class="muted">'+a.length+' topics · '+a.filter(x=>x.level==='High').length+' High · '+'AI drafts and approved updates · both dates included'+'</p>'+
+ (a.length?'<details><summary>Preview email</summary><pre class="mail-body">'+esc(emailText())+'</pre></details>':'<div class="empty">'+(start>end?'Start date must be on or before end date.':'No matching analysis. Try another date range.')+'</div>')+
  a.map(x=>'<div class="notice impact'+x.level+'">'+chip(x.level)+' &nbsp; '+esc(x.line)+' · '+x.day+' · '+x.status+(x.assessment?' · Urgency '+esc(x.assessment.urgency):'')+'<h3>'+esc(x.title)+'</h3>'+(x.links.length>1?'<small>Joint alert · '+x.links.length+' sources</small>':'')+'<p>'+esc(x.summary)+'</p><p><strong>'+esc(x.owner)+'</strong> · '+esc(x.action)+'</p><small>Response deadline · '+esc(x.deadline)+'</small><p>'+x.links.map(y=>tag(y.reg)+link(y)).join(' ')+btn('open'+x.id,'Review','link')+'</p></div>').join('')+'</div>'
 }
 async function mailPreview(){
@@ -234,15 +249,15 @@ async function mailPreview(){
  document.body.appendChild($('toast'))
  panel.innerHTML='<header><b>Email digest</b>'+btn('close','Close')+'</header><div class="pad">'+
  '<div class="caps">Internal distribution · '+(d.auto?'Automatic on approval':'Manual send')+'</div>'+
- '<h2>'+d.count+' approved notice(s) ready</h2>'+
+ '<h2>'+d.count+' notice(s) ready</h2>'+
  '<label>Recipient email<input id="mailTo" type="email" autocomplete="off" placeholder="reviewer@example.com" value="'+esc(recipient||d.recipient)+'"></label>'+btn('setRecipient','Save recipient & preview')+
  '<p class="muted">Saved for this browser tab only. Changing the recipient requires a new preview.</p>'+
  (d.ready?'<p>To <strong>'+esc(d.recipient)+'</strong></p>':'<p class="callout">'+(recipient?'SMTP is not configured.':'Enter your email and preview the digest.')+'</p>')+
- '<p class="muted">Only unsent approved versions are included, within the selected digest period. Reviewer notes and AI suggestions stay private.</p>'+
- (d.count?'<b>'+esc(d.subject)+'</b><pre class="mail-body">'+esc(d.body)+'</pre>':'<p class="callout">Approve a notice in the review queue to include it here.</p>')+
+ '<p class="muted">Includes unsent AI drafts and approved updates for this recipient. Reviewer notes stay private.</p>'+
+ (d.count?'<b>'+esc(d.subject)+'</b><pre class="mail-body">'+esc(d.body)+'</pre>':'<p class="callout">No unsent results for this recipient and date range.</p>')+
  '<h3>Recent email batches</h3>'+ (d.history.map(h=>'<p>'+esc(h.stamp.slice(0,19).replace('T',' '))+' HKT · '+esc(h.state)+' · '+h.n+' notice(s)</p>').join('')||'<small>No email batches yet.</small>')+
  '<p class="muted">Accepted means the SMTP server accepted the message. Check unconfirmed sends with the mail provider before retrying.</p></div>'+
- '<footer>'+btn('mail','Refresh')+btn('sendMail','Send approved digest','primary',!d.ready||!d.count)+'</footer>'
+ '<footer>'+btn('mail','Refresh')+btn('sendMail','Send digest','primary',!d.ready||!d.count)+'</footer>'
  panel.dataset.token=d.token
  panel.dataset.recipient=d.recipient
  $('mailTo').oninput=()=>{panel.querySelector('[data-act=sendMail]').disabled=true}
@@ -346,7 +361,7 @@ async function run(a){
  return mailPreview()
  }
  if(a==='sendMail'){
- if(!confirm('Send this approved digest to '+panel.dataset.recipient+'?'))return
+ if(!confirm('Send this digest to '+panel.dataset.recipient+'?'))return
  const result=await api('mail/send',{token:panel.dataset.token,recipient:panel.dataset.recipient,...period()})
  await mailPreview()
  toast('Email · '+result.delivery)
@@ -355,14 +370,15 @@ async function run(a){
  if(a.startsWith('trial'))return trialAction(a)
  if(a==='basecase'){valuePage();return}
  if(a==='sync'&&rehearsal){if(!s.events.length||confirm('Clear practice decisions and reload the frozen sample?'))location.reload();return}
- if(a==='toDigest'){panel.close();view=2;scope='All active';format=0;asOf=current.day;draw();window.scrollTo(0,0);return}
+ if(a==='toDigest'){panel.close();view=2;format=0;asOf=current.day;draw();window.scrollTo(0,0);return}
  if(/^v\d/.test(a)){$('toast').style.display='none';view=+a[1];reset();draw();window.scrollTo(0,0);return}
  if(a.startsWith('open'))return openItem(a.slice(4))
  if(a.startsWith('lens')){reset();view=1;focusFilter=['AI include','AI archive','Needs review','Pending source','Priority review'][+a.slice(4)];draw();return}
  if(a.startsWith('day')){reset();view=1;from=to=a.slice(3);draw();return}
  if(a.startsWith('card')){reset();view=1;if(a==='card0')from=to=today();if(a==='card1')level='High';if(a==='card2')status='Pending';if(a==='card3'){from=dayAt(today(),-29);to=today()}draw();return}
- if(a.startsWith('mode')){format=Number(a.slice(4));digest();return}
- if(a==='today'||a.startsWith('latest')){asOf=a==='today'?today():a.slice(6);digest();return}
+ if(a.startsWith('mode')){rangeStart=period().start;format=Number(a.slice(4));digest();return}
+ if(a==='allDates'){const dates=digestRows().map(x=>x.day).sort();rangeStart=dates[0];asOf=dates.at(-1);if(format!==2)format=3;digest();return}
+ if(a==='today'||a.startsWith('latest')){rangeStart='';asOf=a==='today'?today():a.slice(6);digest();return}
  if(a==='copyDigest'){await navigator.clipboard.writeText(emailText());toast('Email copied');return}
  if(a=='next'||a=='prev'){page+=a=='next'?1:-1;table();return}
  if(a=='checks'){reset();status='Scope check';draw();return}
@@ -420,7 +436,7 @@ async function run(a){
  let cols=['kind','applicable','requirement','urgency','relevance','impacts','research','routes','ai_level','reg','day','title','url','line','level','owner','summary','action','status','basis','engine','note']
  saveFile('GUM-notices.csv',cols.join(',')+'\n'+filtered().map(x=>({...x.suggestion,...x,...assessment(x),ai_level:x.suggestion?.level})).map(x=>cols.map(k=>'"'+String(x[k]??'').replace(/^(?=\s*[=+@-])/,"'").replaceAll('"','""')+'"').join(',')).join('\n'));return
  }
- if(a==='download'){saveFile('GUM-'+formats[format].replaceAll(' ','-')+'-'+period().end+'.txt',emailText());return}
+ if(a==='download'){saveFile('GUM-'+formats[format].replaceAll(' ','-')+'-'+period().start+'-'+period().end+'.txt',emailText());return}
  await load()
 }
 document.addEventListener('click',async e=>{
@@ -448,8 +464,8 @@ document.onchange=e=>{
  case 'status':status=v;break
  case 'from':from=v;break
  case 'to':to=v;break
- case 'asOf':asOf=v;digest();return
- case 'scope':scope=v;digest();return
+ case 'rangeStart':rangeStart=v;if(format!==2)format=3;digest();return
+ case 'asOf':if(format>=2)rangeStart=period().start;asOf=v;digest();return
  case 'provider':$('base').value=v===s.config.provider?s.config.base:v=='ollama'?'http://127.0.0.1:11434':'https://api.openai.com/v1';provider();return
  default:return
  }

@@ -188,6 +188,32 @@ class QA(unittest.TestCase):
             app.analyze_missing()
             self.assertEqual(mock.call_count,len(ids))
             self.assertEqual({a.args[0]['id'] for a in mock.call_args_list},ids)
+    def test_direct_range(self):
+        with app.db() as db:
+            x=app.json.loads(db.execute('select payload from notices limit 1').fetchone()[0])
+            db.execute('delete from notices where id!=?',(x['id'],))
+            brief=dict(impact='High',business_lines=['MPF'],summary='AI summary',dates=[],
+                       actions=[dict(owner='HR',recommendation='Inform staff')],business_implication='Check policy')
+            x.update(day='2026-11-25',status='Pending',note='Private note',level='Low',
+                     suggestion=dict(decision='include',brief=brief))
+            app.save(db,x,'test')
+        data=dict(kind='Date Range',start='2026-11-01',end=x['day'],recipient='demo@example.org')
+        def preview(**changes):
+            return self.api.post('/api/mail/preview',json=dict(data,**changes),headers=self.headers)
+        self.assertEqual(preview(start='2026-12-01').status_code,400)
+        self.assertEqual(preview(end='2026-11-24').json['count'],0)
+        self.assertEqual(preview(start=x['day'],kind='High Impact Alerts').json['count'],1)
+        draft=preview().json
+        self.assertIn('AI summary',draft['body'])
+        self.assertIn('Inform staff',draft['body'])
+        self.assertNotIn('Private note',draft['body'])
+        data['token']=draft['token']
+        self.assertEqual(self.api.post('/api/mail/send',json=dict(data,start=x['day']),headers=self.headers).status_code,400)
+        self.assertEqual(self.api.post('/api/mail/send',json=data,headers=self.headers).json['delivery'],'Accepted')
+        self.assertEqual(preview().json['count'],0)
+        self.assertEqual(preview(recipient='other@example.org').json['count'],1)
+        self.smtp.assert_called_once()
+
     def test_mail(self):
         def preview():return self.api.get('/api/mail/preview').json
         def send(d):return self.api.post('/api/mail/send',json={'token':d['token']},headers=self.headers)

@@ -1,4 +1,4 @@
-"""Internal approved-notice delivery. Credentials never enter Flask responses."""
+"""Internal digest delivery. Credentials never enter Flask responses."""
 import ctypes as ct
 import hashlib
 import os
@@ -91,28 +91,54 @@ def destination(cfg, filters):
     return dict(cfg,to=address)
 
 
+def digest_notice(x):
+    if x['status']=='Approved':
+        return x
+    suggestion=x.get('suggestion') or {}
+    b=suggestion.get('brief')
+    if x['status']!='Pending' or suggestion.get('decision')!='include' or not b:
+        return None
+    actions=[f"{a['owner']} — {a['recommendation']}" for a in b['actions']]
+    dates=[f"{d['type']} {d['date']}" for d in b['dates'] if d.get('date')]
+    return dict(x,level=b['impact'],line=', '.join(b['business_lines']),summary=b['summary'],
+                owner='AI analysis',action='\n'.join(filter(None,[b['business_implication'],*actions])),
+                event=', '.join(dates),deadline='Unverified',assessment=None)
+
+
 def preview(c, cfg, only=None, filters=None):
     import json
     from datetime import date,timedelta
-    kind=(filters or {}).get('kind')
-    if kind:
-        if kind not in ('Daily Digest','Weekly Digest','High Impact Alerts'):
+    filters=filters or {}
+    kind=filters.get('kind')
+    if kind or 'start' in filters or 'end' in filters:
+        kind=kind or 'Date Range'
+        if kind not in ('Daily Digest','Weekly Digest','High Impact Alerts','Date Range'):
             raise ValueError('Unknown digest format')
-        end=date.fromisoformat(filters.get('end',''))
-        start=end-timedelta(days=6 if kind=='Weekly Digest' else 0)
+        try:
+            end=date.fromisoformat(filters.get('end',''))
+            if 'start' in filters or kind=='Date Range':
+                start=date.fromisoformat(filters.get('start',''))
+            elif kind=='High Impact Alerts':
+                start=date.min
+            else:
+                start=end-timedelta(days=6 if kind=='Weekly Digest' else 0)
+        except (ValueError,TypeError,OverflowError):
+            raise ValueError('Choose valid start and end dates.')
+        if start>end:
+            raise ValueError('Start date must be on or before end date.')
     c.execute("""create table if not exists mail_push(
         item text primary key, batch text, stamp text, state text)""")
     used = {r[0] for r in c.execute("select item from mail_push where state!='Failed'")}
     items = []
     for row in c.execute('select payload from notices'):
         x = json.loads(row[0])
-        if x['status']!='Approved' or (only and x['id']!=only):
+        if only and (x['id']!=only or x['status']!='Approved'):
             continue
-        if kind:
-            if x['day']>str(end):continue
-            if kind=='High Impact Alerts':
-                if x['level']!='High':continue
-            elif x['day']<str(start):continue
+        if kind and not str(start)<=x['day']<=str(end):
+            continue
+        x=digest_notice(x)
+        if not x or (kind=='High Impact Alerts' and x['level']!='High'):
+            continue
         content=[x.get(k) for k in ('id','hash','day','title','level','line','summary','owner','action','deadline','event','url')]
         if x.get('assessment'):content.append(x['assessment'])
         item = digest(json.dumps([cfg['to'].lower(),content]))
@@ -126,16 +152,18 @@ def preview(c, cfg, only=None, filters=None):
         key = (x['day'],' '.join(x['title'].lower().split()),x['level'],x['line'],
                x['summary'],x['owner'],x['action'],x.get('deadline') or 'Unverified',x.get('event',''),impact)
         groups.setdefault(key,(x['title'],[]))[1].append(f"{x['reg']} {x['url']}")
-    parts = ['GUM | Internal use only | Approved regulatory updates']
+    parts = ['GUM | Internal use only | Regulatory updates']
+    if any(x['status']=='Pending' for _,x in items):
+        parts.append('AI analysis is unreviewed. Verify details against the linked originals.')
     for (day,_,level,line,summary,owner,action,deadline,event,impact),(original,links) in groups.items():
         parts.append('\n'.join([f'{day} | {level} | {line}',original,summary,
             *([impact] if impact else []),
             f'{owner} — {action}',f'Effective / event: {event or "Unverified"}',
             f'Response deadline: {deadline}',*links]))
     keys = [k for k,_ in items]
-    subject = f'GUM | Approved regulatory updates ({len(groups)})'
+    subject = f'GUM | Regulatory updates ({len(groups)})'
     if kind:
-        period=f'{start} to {end}' if kind=='Weekly Digest' else ('Through ' if kind=='High Impact Alerts' else '')+str(end)
+        period=f'{start} to {end}' if start!=end else str(end)
         subject=f'GUM | {kind} | {period}'
     body = '\n\n'.join(parts) if items else ''
     token = digest(cfg['sender']+cfg['to']+subject+body+''.join(keys))
@@ -167,5 +195,5 @@ def deliver(db, now, token=None, only=None, filters=None):
         state = 'Failed'
     with db() as c:
         c.execute('update mail_push set state=?,stamp=? where batch=?',(state,now(),batch))
-        c.execute("insert into events values(?,?,?,?)",(now(),only or 'mail',f'Email · {state} · {len(keys)} approved',''))
+        c.execute("insert into events values(?,?,?,?)",(now(),only or 'mail',f'Email · {state} · {len(keys)} notices',''))
     return state
