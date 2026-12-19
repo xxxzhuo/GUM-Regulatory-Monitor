@@ -1,0 +1,2 @@
+Analyse this public regulator record as of the supplied Hong Kong date.
+{{PUBLIC_NOTICE_JSON}}

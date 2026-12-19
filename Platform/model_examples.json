@@ -1,0 +1,65 @@
+[
+ {
+  "id": "20261125",
+  "model": "deepseek-v4.1-flash-1214",
+  "elapsed": 1.46,
+  "source": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261125",
+  "output": {
+   "line": "MPF",
+   "level": "Medium",
+   "summary": "MPF trustees are issuing notices to employee contribution account holders ahead of Phase One MPF Full Portability commencing on 21 December 2026.",
+   "action": "Relevant to MPF scheme members and employers: check eligibility and review the notices and scheme rule amendments; the launch date is not a response deadline.",
+   "owner": "GUM MPF advisory team",
+   "deadline": "Unverified",
+   "quote": "To prepare for the implementation of Phase One MPF Full Portability on 21 December this year, MPF trustees begin this week issuing notices",
+   "event": "",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "sample": true,
+   "comment": "Keep High in the 18 December replay. A seminar is three days away. The model omitted the employment cutoff. Confirm it before sharing."
+  }
+ },
+ {
+  "id": "26EC86",
+  "model": "deepseek-v4.1-flash-1214",
+  "elapsed": 1.36,
+  "source": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC86",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Medium",
+   "summary": "The SFC reminds licensed firms to review and enhance controls protecting client information and to report data breaches immediately.",
+   "action": "Not a binding change for GUM, but relevant to client-data handling and breach response; check whether GUM's systems, third-party providers and breach notification procedures align with the circular's expectations.",
+   "owner": "Compliance",
+   "deadline": "Unverified",
+   "quote": "Licensed firms should review and enhance their cybersecurity measures to address these evolving threats",
+   "event": "",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "sample": true,
+   "comment": "Rejected scope claim. The circular addresses covered firms. GUM licence status is unknown. Compliance must verify applicability and the immediate reporting trigger."
+  }
+ },
+ {
+  "id": "20261027",
+  "model": "deepseek-v4.1-flash-1214",
+  "elapsed": 1.49,
+  "source": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261027",
+  "output": {
+   "line": "ORSO",
+   "level": "High",
+   "summary": "The MPFA reminded ORSO administrators and employers of their statutory audit obligations and issued a supervisory directive on appointing suitable auditors and conducting due diligence, following AFRC disciplinary actions against an audit firm and its engagement director.",
+   "action": "Relevant to ORSO scheme governance and auditor appointment controls; review the supervisory directive and check whether current auditor appointment or reappointment due diligence meets the stated expectations.",
+   "owner": "ORSO scheme administrator and sponsoring employer",
+   "deadline": "Unverified",
+   "quote": "MPFA has issued today a supervisory directive to administrators and employers of occupational retirement schemes reminding them of their obligations under ORSO",
+   "event": "",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "sample": true,
+   "comment": "Keep High. The quoted passage confirms a supervisory directive. Verify the full auditor appointment requirements before using this draft."
+  }
+ }
+]

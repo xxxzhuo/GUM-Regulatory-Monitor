@@ -27,3 +27,8 @@ mini*.png
 preview.png
 view*.png
 videoqa*.jpg
+
+/Platform/data/*.db*
+/Platform/data/config.json
+/Platform/.env
+/Platform/data/tmp*/

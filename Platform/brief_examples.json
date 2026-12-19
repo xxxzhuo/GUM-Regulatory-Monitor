@@ -1,0 +1,3140 @@
+{
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC64": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism Anti-Money Laundering and Counter-Financing of Terrorism Webinar",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC64",
+   "published_date": "2026-10-13",
+   "affected_parties": [
+    "SFC-licensed corporations",
+    "SFC-licensed virtual asset service providers",
+    "associated entities"
+   ],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC64",
+     "locator": null,
+     "quote": "Each firm should only submit one enrolment form via the following link on or before 27 October 2026"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC64",
+     "locator": null,
+     "quote": "You are invited to nominate relevant management or supervisory personnel and compliance officers to attend."
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "operational notice",
+   "summary": "SFC circular inviting licensed corporations, licensed virtual asset service providers and associated entities to nominate management, supervisory and compliance staff for a free AML/CFT webinar held on 12 and 13 November 2026. The webinar covers regulatory developments, supervisory observations, scam trends and suspicious transaction reporting, and offers 2.5 CPT hours. Enrolment was limited to one form per firm, up to two nominees, by 27 October 2026.",
+   "business_implication": null,
+   "impact": null,
+   "reason": "Excluded: the circular is an invitation to an SFC training event addressed to SFC licensees and virtual asset service providers, not to GUM. It imposes no obligation on GUM, and the only deadline (27 October 2026 enrolment) has elapsed as of 19 December 2026. No GUM service, employer or member workflow, advice activity or training/research use is identified.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": true,
+   "review_note": "Check the event invitation. Registration is not a regulatory response deadline."
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": "SFC circular inviting licensed corporations, licensed virtual asset service providers and associated entities to nominate management, supervisory and compliance staff for a free AML/CFT webinar held on 12 and 13 November 2026. The webinar covers regulatory developments, supervisory observations, scam trends and suspicious transaction reporting, and offers 2.5 CPT hours. Enrolment was limited to one form per firm, up to two nominees, by 27 October 2026.",
+  "reason": "Excluded: the circular is an invitation to an SFC training event addressed to SFC licensees and virtual asset service providers, not to GUM. It imposes no obligation on GUM, and the only deadline (27 October 2026 enrolment) has elapsed as of 19 December 2026. No GUM service, employer or member workflow, advice activity or training/research use is identified.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "Each firm should only submit one enrolment form via the following link on or before 27 October 2026",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E6%BE%B3%E9%96%80%E7%B6%9C%E5%90%88%E5%88%A9%E7%8E%87/1451": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "Macao’s composite interest rates – 3rd Quarter 2026",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E6%BE%B3%E9%96%80%E7%B6%9C%E5%90%88%E5%88%A9%E7%8E%87/1451",
+   "published_date": "2026-11-27",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E6%BE%B3%E9%96%80%E7%B6%9C%E5%90%88%E5%88%A9%E7%8E%87/1451",
+     "locator": null,
+     "quote": "funding costs of the banking sector in Macao generally increased in the third quarter of 2026"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "statistics",
+   "summary": "AMCM published a statistical notice stating that funding costs of Macao's banking sector generally increased in the third quarter of 2026. The record is a quarterly statistical release on composite interest rates; it contains no rules, guidance, obligations, deadlines or operational requirements for employers, trustees, insurers or advisers.",
+   "business_implication": null,
+   "impact": null,
+   "reason": "Excluded: a general banking-sector statistics release with no identifiable effect on MPF, ORSO, insurance and benefits advisory work, member workflows, training or research outputs, and no stated Macau staffing or operational implication for GUM.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": "AMCM published a statistical notice stating that funding costs of Macao's banking sector generally increased in the third quarter of 2026. The record is a quarterly statistical release on composite interest rates; it contains no rules, guidance, obligations, deadlines or operational requirements for employers, trustees, insurers or advisers.",
+  "reason": "Excluded: a general banking-sector statistics release with no identifiable effect on MPF, ORSO, insurance and benefits advisory work, member workflows, training or research outputs, and no stated Macau staffing or operational implication for GUM.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "funding costs of the banking sector in Macao generally increased in the third quarter of 2026",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B410%E6%9C%88%E7%89%A9%E6%A5%AD%E6%8C%89%E6%8F%AD%E8%B2%B8%E6%AC%BE%E7%B5%B1%E8%A8%88/1462": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "Mortgage loans statistics – October 2026",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B410%E6%9C%88%E7%89%A9%E6%A5%AD%E6%8C%89%E6%8F%AD%E8%B2%B8%E6%AC%BE%E7%B5%B1%E8%A8%88/1462",
+   "published_date": "2026-12-15",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B410%E6%9C%88%E7%89%A9%E6%A5%AD%E6%8C%89%E6%8F%AD%E8%B2%B8%E6%AC%BE%E7%B5%B1%E8%A8%88/1462",
+     "locator": null,
+     "quote": "new approvals of residential mortgage loans (RMLs) and commercial real estate loans (CRELs) decreased month-on-month in October 2026"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "statistics",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Monthly AMCM banking statistics on residential and commercial mortgage loan approvals and outstanding balances. No obligation, deadline, scheme rule or guidance affecting MPF, ORSO, employee benefits, insurance or Macau staffing operations; no identifiable GUM service or advisory workflow is engaged.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Monthly AMCM banking statistics on residential and commercial mortgage loan approvals and outstanding balances. No obligation, deadline, scheme rule or guidance affecting MPF, ORSO, employee benefits, insurance or Macau staffing operations; no identifiable GUM service or advisory workflow is engaged.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "new approvals of residential mortgage loans (RMLs) and commercial real estate loans (CRELs) decreased month-on-month in October 2026",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC81": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism Webinar Materials",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC81",
+   "published_date": "2026-12-02",
+   "affected_parties": [
+    "Licensed Corporations",
+    "SFC-licensed Virtual Asset Service Providers",
+    "Associated Entities"
+   ],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC81",
+     "locator": null,
+     "quote": "The presentation materials from the recent Anti-Money Laundering and Counter-Financing of Terrorism Webinar1 delivered by the Securities and Futures Commission (SFC) and the Financial Intelligence and Investigation Bureau of the Hong Kong Police Force are now available on the SFC website2."
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC81",
+     "locator": null,
+     "quote": "Licensed corporations, SFC-licensed virtual asset service providers, and associated entities are encouraged to refer to the aforementioned presentation materials for internal training purposes."
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "operational notice",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "The circular only announces that AML/CFT webinar presentation materials are available and encourages licensed corporations, licensed VASPs and associated entities to use them for internal training. It imposes no obligation, deadline or change to rules, and it is addressed to SFC-licensed intermediaries rather than to MPF, ORSO, employee benefits or insurance advisory work; no identifiable GUM service, advice or research use is engaged.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "The circular only announces that AML/CFT webinar presentation materials are available and encourages licensed corporations, licensed VASPs and associated entities to use them for internal training. It imposes no obligation, deadline or change to rules, and it is addressed to SFC-licensed intermediaries rather than to MPF, ORSO, employee benefits or insurance advisory work; no identifiable GUM service, advice or research use is engaged.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "The presentation materials from the recent Anti-Money Laundering and Counter-Financing of Terrorism Webinar1 delivered by the Securities and Futures Commission (SFC) and the Financial Intelligence and Investigation Bureau of the Hong Kong Police Force are now available on the SFC website2.",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261004": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "MPFA Chairman’s Blog - eMPF™ launches one-stop MPF Account Information Enquiry Service",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261004",
+   "published_date": "2026-10-04",
+   "affected_parties": [
+    "MPF scheme members",
+    "authorized persons",
+    "personal representatives",
+    "persons entitled in priority to the administration of the estate of a deceased scheme member",
+    "trustees"
+   ],
+   "business_lines": [
+    "MPF"
+   ],
+   "dates": [
+    {
+     "type": "effective",
+     "date": null,
+     "evidence_id": "E1"
+    }
+   ],
+   "obligations": [
+    {
+     "party": "Authorized person submitting an enquiry application",
+     "requirement": "Must submit an authorization form signed by the scheme member, together with identification documents.",
+     "evidence_id": "E2"
+    },
+    {
+     "party": "Personal representative submitting an enquiry application",
+     "requirement": "Applications must be accompanied by legal documents, such as a Grant of Probate or Letters of Administration.",
+     "evidence_id": "E3"
+    },
+    {
+     "party": "Person entitled in priority to the administration of the estate of a deceased scheme member",
+     "requirement": "Documents proving the relationship to the deceased scheme member must be submitted.",
+     "evidence_id": "E4"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261004",
+     "locator": null,
+     "quote": "the eMPF Platform (eMPF) will launch a new one-stop “MPF Account Information Enquiry Service” tomorrow (5 October)"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261004",
+     "locator": null,
+     "quote": "an authorized person must submit an authorization form signed by the scheme member, together with identification documents"
+    },
+    {
+     "id": "E3",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261004",
+     "locator": null,
+     "quote": "Applications submitted by a personal representative must be accompanied by legal documents, such as a Grant of Probate or Letters of Administration."
+    },
+    {
+     "id": "E4",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261004",
+     "locator": null,
+     "quote": "documents proving the relationship to the deceased scheme member must be submitted"
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Consultants",
+     "recommendation": "Update employer and member FAQs to describe the new eMPF enquiry service and the documents representatives must provide, replacing references to contacting individual trustees."
+    },
+    {
+     "owner": "Marketing & Research",
+     "recommendation": "Prepare a short member-facing explainer on the enquiry service and the verification steps, for use in seminars or training where appropriate."
+    }
+   ],
+   "relevance": true,
+   "status": "operational notice",
+   "summary": "MPFA announced that the eMPF Platform will launch a one-stop MPF Account Information Enquiry Service on 5 October 2026. Scheme members, authorized persons, personal representatives and persons entitled in priority to the administration of a deceased member's estate may apply for account information, including trustee and scheme names, account numbers and balances. Authorized persons must submit a member-signed authorization form and identification; personal representatives must provide legal documents such as a Grant of Probate or Letters of Administration. eMPF verifies identity and authorization before releasing information.",
+   "business_implication": "Employer HR and member-facing teams should update guidance on how members and their representatives obtain consolidated MPF account information, replacing references to contacting individual trustees.",
+   "impact": "Low",
+   "reason": "The notice describes a new eMPF enquiry channel that changes the member and representative workflow for obtaining account information, but it imposes no new duty on employers or GUM and creates no significant operational disruption; it is useful information for updating member guidance.",
+   "timing": "unknown",
+   "decision": "include",
+   "review_required": true,
+   "review_note": "Check date wording against the original evidence."
+  },
+  "decision": "include",
+  "routing": "Weekly digest · Monday 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Low",
+  "line": "MPF",
+  "summary": "MPFA announced that the eMPF Platform will launch a one-stop MPF Account Information Enquiry Service on 5 October 2026. Scheme members, authorized persons, personal representatives and persons entitled in priority to the administration of a deceased member's estate may apply for account information, including trustee and scheme names, account numbers and balances. Authorized persons must submit a member-signed authorization form and identification; personal representatives must provide legal documents such as a Grant of Probate or Letters of Administration. eMPF verifies identity and authorization before releasing information.",
+  "reason": "The notice describes a new eMPF enquiry channel that changes the member and representative workflow for obtaining account information, but it imposes no new duty on employers or GUM and creates no significant operational disruption; it is useful information for updating member guidance.",
+  "event": "",
+  "deadline": "",
+  "owner": "Consultants, Marketing & Research",
+  "action": "Update employer and member FAQs to describe the new eMPF enquiry service and the documents representatives must provide, replacing references to contacting individual trustees. Prepare a short member-facing explainer on the enquiry service and the verification steps, for use in seminars or training where appropriate.",
+  "quote": "the eMPF Platform (eMPF) will launch a new one-stop “MPF Account Information Enquiry Service” tomorrow (5 October)",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Consultants",
+   "Marketing & Research"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261209": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "MPFA Executive Director (Policy) elected as a Vice President of International Organisation of Pension Supervisors",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261209",
+   "published_date": "2026-12-09",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261209",
+     "locator": null,
+     "quote": "was elected as a Vice President of the International Organisation of Pension Supervisors (IOPS) for a two-year term at the organisation’s Annual General Meeting held in Hong Kong on 8 December."
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261209",
+     "locator": null,
+     "quote": "the two-day 2026 Global Forum on Private Pensions entered its second day today and featured five discussion sessions"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "other_notice",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Institutional appointment and conference notice only. The release records an MPFA officer's election as an IOPS Vice President and describes the 2026 Global Forum on Private Pensions; it imposes no duty, changes no rule or guidance, and alters no employer, trustee or member workflow relevant to GUM's services.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Institutional appointment and conference notice only. The release records an MPFA officer's election as an IOPS Vice President and describes the 2026 Global Forum on Private Pensions; it imposes no duty, changes no rule or guidance, and alters no employer, trustee or member workflow relevant to GUM's services.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "was elected as a Vice President of the International Organisation of Pension Supervisors (IOPS) for a two-year term at the organisation’s Annual General Meeting held in Hong Kong on 8 December.",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261027": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "MPFA reminds occupational retirement scheme administrators and employers of importance in complying with statutory audit obligations",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261027",
+   "published_date": "2026-10-27",
+   "affected_parties": [
+    "ORSO scheme administrators",
+    "employers providing ORSO schemes",
+    "ORSO scheme members"
+   ],
+   "business_lines": [
+    "ORSO"
+   ],
+   "dates": [],
+   "obligations": [
+    {
+     "party": "ORSO scheme administrators",
+     "requirement": "Appoint duly qualified auditors with necessary competency and expertise, and prepare audited financial statements and auditor's reports in accordance with statutory requirements.",
+     "evidence_id": "E1"
+    },
+    {
+     "party": "ORSO scheme administrators and employers",
+     "requirement": "Appoint suitable auditors and conduct due diligence before appointing or reappointing scheme auditors, per the supervisory directive.",
+     "evidence_id": "E2"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261027",
+     "locator": null,
+     "quote": "the appointment of duly qualified auditors with the necessary competency and expertise to undertake audit and assurance engagements for occupational retirement schemes, and the preparation of audited financial statements and auditor’s reports in accordance with statutory requirements, are important safeguards"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261027",
+     "locator": null,
+     "quote": "MPFA has issued today a supervisory directive to administrators and employers of occupational retirement schemes reminding them of their obligations under ORSO to appoint suitable auditors and conduct due diligence before appointing or reappointing scheme auditors."
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Consultants",
+     "recommendation": "Review ORSO employer and trustee guidance on auditor appointment and due diligence against the supervisory directive and update where needed."
+    },
+    {
+     "owner": "Compliance",
+     "recommendation": "Obtain the supervisory directive text and confirm whether any client-facing advice or FAQ content requires revision."
+    },
+    {
+     "owner": "Marketing & Research",
+     "recommendation": "Prepare a short internal note for ORSO clients on auditor selection and reappointment considerations, for review before any external use."
+    }
+   ],
+   "relevance": true,
+   "status": "operational notice",
+   "summary": "MPFA issued a supervisory directive to ORSO scheme administrators and employers on 27 October 2026, following AFRC disciplinary action against an audit firm and its engagement director over deficiencies in statutory audits of two occupational retirement schemes. MPFA stresses that administrators bear primary responsibility for safeguarding members' interests and must appoint duly qualified, competent auditors and prepare audited financial statements and auditor's reports as required. Employers are reminded to support effective scheme administration and compliance.",
+   "business_implication": "GUM's ORSO employer and trustee guidance should be checked against the directive's auditor appointment and due diligence expectations, since clients may ask how to select or reappoint scheme auditors.",
+   "impact": "Medium",
+   "reason": "Substantive supervisory directive restating binding ORSO obligations on administrators and employers regarding auditor appointment and due diligence; no new deadline or immediate operational disruption identified, so Medium rather than High.",
+   "timing": "unknown",
+   "decision": "include",
+   "review_required": true,
+   "review_note": "Supervisory directive text not included in the record; obtain it to confirm specific due diligence expectations and any deadlines. No dates stated in the press release."
+  },
+  "decision": "include",
+  "routing": "Daily digest · next 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Medium",
+  "line": "ORSO",
+  "summary": "MPFA issued a supervisory directive to ORSO scheme administrators and employers on 27 October 2026, following AFRC disciplinary action against an audit firm and its engagement director over deficiencies in statutory audits of two occupational retirement schemes. MPFA stresses that administrators bear primary responsibility for safeguarding members' interests and must appoint duly qualified, competent auditors and prepare audited financial statements and auditor's reports as required. Employers are reminded to support effective scheme administration and compliance.",
+  "reason": "Substantive supervisory directive restating binding ORSO obligations on administrators and employers regarding auditor appointment and due diligence; no new deadline or immediate operational disruption identified, so Medium rather than High.",
+  "event": "",
+  "deadline": "",
+  "owner": "Consultants, Compliance, Marketing & Research",
+  "action": "Review ORSO employer and trustee guidance on auditor appointment and due diligence against the supervisory directive and update where needed. Obtain the supervisory directive text and confirm whether any client-facing advice or FAQ content requires revision. Prepare a short internal note for ORSO clients on auditor selection and reappointment considerations, for review before any external use.",
+  "quote": "the appointment of duly qualified auditors with the necessary competency and expertise to undertake audit and assurance engagements for occupational retirement schemes, and the preparation of audited financial statements and auditor’s reports in accordance with statutory requirements, are important safeguards",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Consultants",
+   "Compliance",
+   "Marketing & Research"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC77": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism (1) FATF Statement on High-Risk Jurisdictions subject to a Call for Action (2) FATF Statement on Jurisdictions under Increased Monitoring (3) Outcomes from the FATF Plenary, 28-30 October 2026",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC77",
+   "published_date": "2026-11-20",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC77",
+     "locator": null,
+     "quote": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC77",
+     "locator": null,
+     "quote": "Licensed corporations, SFC-licensed virtual asset service providers (licensed firms) and their associated entities are reminded to visit the website of the FATF for the relevant information"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "operational notice",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Addressed to licensed corporations, SFC-licensed virtual asset service providers and their associated entities. GUM is not identified as a licensed firm or associated entity, and the circular creates no duty for GUM. It restates FATF high-risk and increased-monitoring lists and plenary outcomes; no GUM service, employer or member workflow, advice, training or research use is identified.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Addressed to licensed corporations, SFC-licensed virtual asset service providers and their associated entities. GUM is not identified as a licensed firm or associated entity, and the circular creates no duty for GUM. It restates FATF high-risk and increased-monitoring lists and plenary outcomes; no GUM service, employer or member workflow, advice, training or research use is identified.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B48%E6%9C%88%E7%89%A9%E6%A5%AD%E6%8C%89%E6%8F%AD%E8%B2%B8%E6%AC%BE%E7%B5%B1%E8%A8%88/1437": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "Mortgage loans statistics – August 2026",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B48%E6%9C%88%E7%89%A9%E6%A5%AD%E6%8C%89%E6%8F%AD%E8%B2%B8%E6%AC%BE%E7%B5%B1%E8%A8%88/1437",
+   "published_date": "2026-10-15",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B48%E6%9C%88%E7%89%A9%E6%A5%AD%E6%8C%89%E6%8F%AD%E8%B2%B8%E6%AC%BE%E7%B5%B1%E8%A8%88/1437",
+     "locator": null,
+     "quote": "new approvals of residential mortgage loans (RMLs) fell month-on-month whereas those of commercial real estate loans (CRELs) increased in August 2026"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "statistics",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Monthly AMCM banking statistics on residential and commercial mortgage loan approvals and outstanding balances. No MPF, ORSO, insurance, benefits, advisory or training obligation or workflow for GUM, employers or members is identified; Macau relevance is limited to general banking data.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Monthly AMCM banking statistics on residential and commercial mortgage loan approvals and outstanding balances. No MPF, ORSO, insurance, benefits, advisory or training obligation or workflow for GUM, employers or members is identified; Macau relevance is limited to general banking data.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "new approvals of residential mortgage loans (RMLs) fell month-on-month whereas those of commercial real estate loans (CRELs) increased in August 2026",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261206": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "MPFA Chairman’s Blog - Global experts gather in Hong Kong to advance retirement protection",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261206",
+   "published_date": "2026-12-06",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261206",
+     "locator": null,
+     "quote": "the 2026 Global Forum on Private Pensions (Global Forum) will be held in Hong Kong over two days starting this Tuesday (8 December)"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261206",
+     "locator": null,
+     "quote": "MPFA will continue to enhance DIS so that more scheme members can better understand and benefit from it."
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "other_notice",
+   "summary": "MPFA announced that the 2026 Global Forum on Private Pensions, jointly organised with the OECD and IOPS, will be held in Hong Kong on 8-9 December 2026 with about 1,000 participants from 60 jurisdictions. The notice highlights international interest in the eMPF Platform and the Default Investment Strategy, including DIS asset levels and returns, and states MPFA will continue to enhance DIS and use it as a market benchmark.",
+   "business_implication": null,
+   "impact": null,
+   "reason": "Event announcement and promotional blog with no new rules, guidance, deadlines or obligations for employers, trustees or members; no change to GUM services, advice or training content.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": "MPFA announced that the 2026 Global Forum on Private Pensions, jointly organised with the OECD and IOPS, will be held in Hong Kong on 8-9 December 2026 with about 1,000 participants from 60 jurisdictions. The notice highlights international interest in the eMPF Platform and the Default Investment Strategy, including DIS asset levels and returns, and states MPFA will continue to enhance DIS and use it as a market benchmark.",
+  "reason": "Event announcement and promotional blog with no new rules, guidance, deadlines or obligations for employers, trustees or members; no change to GUM services, advice or training content.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "the 2026 Global Forum on Private Pensions (Global Forum) will be held in Hong Kong over two days starting this Tuesday (8 December)",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC83": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Circular to intermediaries SFC and HKMA joint product survey 2026",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC83",
+   "published_date": "2026-12-04",
+   "affected_parties": [
+    "Licensed corporations",
+    "Registered institutions",
+    "Intermediaries Division",
+    "Banking Conduct Department"
+   ],
+   "business_lines": [
+    "Insurance & Benefits"
+   ],
+   "dates": [
+    {
+     "type": "compliance",
+     "date": "2027-01-15",
+     "evidence_id": "E2"
+    },
+    {
+     "type": "compliance",
+     "date": "2027-02-19",
+     "evidence_id": "E2"
+    },
+    {
+     "type": "compliance",
+     "date": "2027-03-05",
+     "evidence_id": "E2"
+    }
+   ],
+   "obligations": [
+    {
+     "party": "Reporting Intermediaries (LCs and RIs licensed or registered for Type 1, Type 4 or both)",
+     "requirement": "Complete Part A of the questionnaire and submit it through WINGS by the applicable deadline.",
+     "evidence_id": "E1"
+    },
+    {
+     "party": "Reporting Intermediaries that sold reportable non-exchange-traded investment products to In-scope Clients during the reporting period",
+     "requirement": "Also complete Part B.",
+     "evidence_id": "E1"
+    },
+    {
+     "party": "Reporting Intermediaries that are LCs with total transaction amounts of HK$1 billion or above, or RIs with total transaction amounts of HK$30 billion or above",
+     "requirement": "Also complete Part C.",
+     "evidence_id": "E1"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC83",
+     "locator": null,
+     "quote": "licensed corporations (LCs) and registered institutions (RIs) that are licensed or registered for Type 1 (dealing in securities), Type 4 (advising on securities) or both regulated activities (collectively, Reporting Intermediaries)"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC83",
+     "locator": null,
+     "quote": "All Reporting Intermediaries should submit the completed questionnaires to the SFC through WINGS on or before the following dates: Reporting Intermediaries completing Part A only 15 January 2027 (Friday) Reporting Intermediaries completing Part A and Part B only 19 February 2027 (Friday) Reporting Intermediaries completing Part A, Part B and Part C 5 March 2027 (Friday)"
+    },
+    {
+     "id": "E3",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC83",
+     "locator": null,
+     "quote": "for the period from 1 January to 31 December 2026"
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Compliance",
+     "recommendation": "Confirm whether GUM or any entity it supports holds a Type 1 or Type 4 licence or registration and is therefore a Reporting Intermediary; record the conclusion."
+    },
+    {
+     "owner": "Consultants",
+     "recommendation": "Identify any non-exchange-traded investment product advisory or distribution activity within the 2026 reporting period that could fall within the survey scope, and flag it to Compliance."
+    },
+    {
+     "owner": "Management",
+     "recommendation": "If a reporting obligation applies, assign an owner for the WINGS submission and diarise the applicable 2027 deadline."
+    }
+   ],
+   "relevance": true,
+   "status": "operational notice",
+   "summary": "The SFC and HKMA will run the 2026 joint survey on the sale of non-exchange-traded investment products by licensed corporations and registered institutions holding Type 1, Type 4 or both licences. Reporting intermediaries must complete Part A, and Part B if they sold reportable products to in-scope clients between 1 January and 31 December 2026. Larger intermediaries must also complete Part C. Submissions go through WINGS by staggered deadlines in January, February and March 2027. The questionnaire has been updated to collect additional selling-activity information.",
+   "business_implication": "GUM should check whether any advisory or distribution activity it supports falls within the survey's scope, and confirm with the relevant licensed or registered entity who is responsible for the WINGS submission.",
+   "impact": "Low",
+   "reason": "The circular imposes a reporting obligation only on licensed corporations and registered institutions holding Type 1 or Type 4 licences; it does not establish a duty on GUM. It is useful information for checking whether any product or advisory activity GUM supports is caught, with no significant operational change for GUM itself.",
+   "timing": "routine",
+   "decision": "include",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "include",
+  "routing": "Weekly digest · Monday 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Low",
+  "line": "Insurance & Benefits",
+  "summary": "The SFC and HKMA will run the 2026 joint survey on the sale of non-exchange-traded investment products by licensed corporations and registered institutions holding Type 1, Type 4 or both licences. Reporting intermediaries must complete Part A, and Part B if they sold reportable products to in-scope clients between 1 January and 31 December 2026. Larger intermediaries must also complete Part C. Submissions go through WINGS by staggered deadlines in January, February and March 2027. The questionnaire has been updated to collect additional selling-activity information.",
+  "reason": "The circular imposes a reporting obligation only on licensed corporations and registered institutions holding Type 1 or Type 4 licences; it does not establish a duty on GUM. It is useful information for checking whether any product or advisory activity GUM supports is caught, with no significant operational change for GUM itself.",
+  "event": "",
+  "deadline": "2027-01-15, 2027-02-19, 2027-03-05",
+  "owner": "Compliance, Consultants, Management",
+  "action": "Confirm whether GUM or any entity it supports holds a Type 1 or Type 4 licence or registration and is therefore a Reporting Intermediary; record the conclusion. Identify any non-exchange-traded investment product advisory or distribution activity within the 2026 reporting period that could fall within the survey scope, and flag it to Compliance. If a reporting obligation applies, assign an owner for the WINGS submission and diarise the applicable 2027 deadline.",
+  "quote": "licensed corporations (LCs) and registered institutions (RIs) that are licensed or registered for Type 1 (dealing in securities), Type 4 (advising on securities) or both regulated activities (collectively, Reporting Intermediaries)",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Compliance",
+   "Consultants",
+   "Management"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Low",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC71": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Circular on Clearing Amendment Rules",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC71",
+   "published_date": "2026-11-06",
+   "affected_parties": [
+    "Licensed Persons"
+   ],
+   "business_lines": [],
+   "dates": [
+    {
+     "type": "effective",
+     "date": "2027-03-01",
+     "evidence_id": "E1"
+    }
+   ],
+   "obligations": [
+    {
+     "party": "Licensed Persons",
+     "requirement": "If average total position in OTC derivatives during a Calculation Period reaches the Clearing Threshold, relevant OTC derivative transactions entered on and after the corresponding Prescribed Day must be centrally cleared in accordance with the Clearing Rules.",
+     "evidence_id": "E2"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC71",
+     "locator": null,
+     "quote": "Subject to negative vetting by the Legislative Council, the Clearing Amendment Rules will be effective on 1 March 2027."
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC71",
+     "locator": null,
+     "quote": "Licensed Persons are reminded that if their average total position in OTC derivatives during a Calculation Period reaches the corresponding Clearing Threshold (Note 4), relevant OTC derivative transactions they enter on and after the corresponding Prescribed Day must be centrally cleared in accordance with the Clearing Rules."
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "final_rules",
+   "summary": "SFC circular on the gazetted Securities and Futures (OTC Derivative Transactions—Clearing and Record Keeping Obligations and Designation of Central Counterparties) (Amendment) Rules 2026. Subject to negative vetting by the Legislative Council, the rules take effect on 1 March 2027 and set standardised annual calculation periods (1 March–31 May and 1 September–30 November) with prescribed days of 1 January and 1 July of the following year. Licensed Persons whose average total OTC derivatives position reaches the USD 20 billion Clearing Threshold must centrally clear relevant transactions.",
+   "business_implication": null,
+   "impact": null,
+   "reason": "Excluded: the change concerns mandatory central clearing of OTC derivative transactions by SFC Licensed Persons and does not affect MPF, ORSO, insurance and benefits, or Macau services, employer or member workflows, advice, training or research.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": "SFC circular on the gazetted Securities and Futures (OTC Derivative Transactions—Clearing and Record Keeping Obligations and Designation of Central Counterparties) (Amendment) Rules 2026. Subject to negative vetting by the Legislative Council, the rules take effect on 1 March 2027 and set standardised annual calculation periods (1 March–31 May and 1 September–30 November) with prescribed days of 1 January and 1 July of the following year. Licensed Persons whose average total OTC derivatives position reaches the USD 20 billion Clearing Threshold must centrally clear relevant transactions.",
+  "reason": "Excluded: the change concerns mandatory central clearing of OTC derivative transactions by SFC Licensed Persons and does not affect MPF, ORSO, insurance and benefits, or Macau services, employer or member workflows, advice, training or research.",
+  "event": "2027-03-01",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "Subject to negative vetting by the Legislative Council, the Clearing Amendment Rules will be effective on 1 March 2027.",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC61": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Circular to Intermediaries Roadmap for Implementing the Hong Kong Investor Identification Regime for the Exchange-traded Derivatives Market",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC61",
+   "published_date": "2026-09-30",
+   "affected_parties": [
+    "Licensed corporations",
+    "Registered institutions",
+    "Relevant Clients"
+   ],
+   "business_lines": [
+    "Insurance & Benefits"
+   ],
+   "dates": [
+    {
+     "type": "effective",
+     "date": null,
+     "evidence_id": "E1"
+    },
+    {
+     "type": "compliance",
+     "date": null,
+     "evidence_id": "E2"
+    }
+   ],
+   "obligations": [
+    {
+     "party": "Relevant Regulated Intermediaries",
+     "requirement": "Ensure a unique BCAN is assigned to each Relevant Client and that up-to-date client identification data is collected and submitted to HKEX's central data repository within the prescribed timeframe.",
+     "evidence_id": "E3"
+    },
+    {
+     "party": "Relevant Regulated Intermediaries",
+     "requirement": "Ensure the Relevant Client's BCAN is included in the order information for each order transmitted to the HKFE Trading System.",
+     "evidence_id": "E4"
+    },
+    {
+     "party": "Relevant Regulated Intermediaries",
+     "requirement": "Obtain written or other express consent from individual Relevant Clients for the collection and transfer of their personal data to HKEX and the SFC.",
+     "evidence_id": "E5"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC61",
+     "locator": null,
+     "quote": "the HKIDR-DM is currently scheduled for implementation in the second quarter of 2028"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC61",
+     "locator": null,
+     "quote": "Submission of BCAN-CID Mapping Files to HKEX’s data repository Q4 2027 – Q1 2028"
+    },
+    {
+     "id": "E3",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC61",
+     "locator": null,
+     "quote": "ensure that up-to-date client identification data (CID) is collected from each Relevant Client and submitted, along with the client’s BCAN"
+    },
+    {
+     "id": "E4",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC61",
+     "locator": null,
+     "quote": "ensure that the Relevant Client’s BCAN is included in the order information for each order transmitted to the HKFE Trading System"
+    },
+    {
+     "id": "E5",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC61",
+     "locator": null,
+     "quote": "RRIs subject to the HKIDR-DM should obtain written or other express consent from Relevant Clients who are individuals"
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Marketing & Research",
+     "recommendation": "Review existing derivatives, client onboarding and data privacy training materials and FAQs for consistency with the HKIDR-DM consent and client identification requirements."
+    },
+    {
+     "owner": "Compliance",
+     "recommendation": "Confirm whether any GUM advisory content or client guidance touches on HKIDR-DM obligations and flag any gaps for review."
+    },
+    {
+     "owner": "Consultants",
+     "recommendation": "Note the Q2 2028 implementation timeline and monitor SFC and HKEX updates, including the Consent Circular and training sessions from Q4 2026."
+    }
+   ],
+   "relevance": true,
+   "status": "final guidance",
+   "summary": "The SFC circular sets out the roadmap for the Hong Kong Investor Identification Regime for the exchange-traded derivatives market (HKIDR-DM). Relevant licensed corporations and registered institutions must assign Broker-to-Client Assigned Numbers, collect and submit client identification data, tag orders, and obtain express consent from individual clients. Implementation is scheduled for Q2 2028, subject to market readiness, with preparatory tasks running from Q3 2026 to Q1 2028.",
+   "business_implication": "GUM should check whether any advisory or training content on derivatives trading, client onboarding or data privacy needs updating to reflect the HKIDR-DM consent and client identification requirements.",
+   "impact": "Medium",
+   "reason": "The circular is final guidance imposing substantive preparation obligations on relevant intermediaries, with a multi-year implementation timeline; it requires review of advice and training content rather than immediate operational change for GUM.",
+   "timing": "unknown",
+   "decision": "include",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "include",
+  "routing": "Daily digest · next 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Medium",
+  "line": "Insurance & Benefits",
+  "summary": "The SFC circular sets out the roadmap for the Hong Kong Investor Identification Regime for the exchange-traded derivatives market (HKIDR-DM). Relevant licensed corporations and registered institutions must assign Broker-to-Client Assigned Numbers, collect and submit client identification data, tag orders, and obtain express consent from individual clients. Implementation is scheduled for Q2 2028, subject to market readiness, with preparatory tasks running from Q3 2026 to Q1 2028.",
+  "reason": "The circular is final guidance imposing substantive preparation obligations on relevant intermediaries, with a multi-year implementation timeline; it requires review of advice and training content rather than immediate operational change for GUM.",
+  "event": "",
+  "deadline": "",
+  "owner": "Marketing & Research, Compliance, Consultants",
+  "action": "Review existing derivatives, client onboarding and data privacy training materials and FAQs for consistency with the HKIDR-DM consent and client identification requirements. Confirm whether any GUM advisory content or client guidance touches on HKIDR-DM obligations and flag any gaps for review. Note the Q2 2028 implementation timeline and monitor SFC and HKEX updates, including the Consent Circular and training sessions from Q4 2026.",
+  "quote": "the HKIDR-DM is currently scheduled for implementation in the second quarter of 2028",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Marketing & Research",
+   "Compliance",
+   "Consultants"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261006": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "MPFA releases provisional data on MPF investment returns",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261006",
+   "published_date": "2026-10-06",
+   "affected_parties": [
+    "MPF scheme members",
+    "Employers"
+   ],
+   "business_lines": [
+    "MPF"
+   ],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261006",
+     "locator": null,
+     "quote": "released the provisional data on MPF investment returns as at the end of September 2026"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261006",
+     "locator": null,
+     "quote": "MPF is a long-term investment spanning more than 40 years. They should avoid adopting a short-term investment approach"
+    },
+    {
+     "id": "E3",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261006",
+     "locator": null,
+     "quote": "the fees of funds under DIS are capped at 0.85% of the net asset value of the funds"
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Marketing & Research",
+     "recommendation": "Note the provisional return figures as background for member education materials, flagging them as provisional and market-wide."
+    },
+    {
+     "owner": "Consultants",
+     "recommendation": "Reinforce in employer and member briefings that aggregate statistics do not reflect individual portfolio risk or returns, and point members to fund fact sheets and the MPF Fund Platform."
+    }
+   ],
+   "relevance": true,
+   "status": "statistics",
+   "summary": "MPFA published provisional MPF investment return data as at end-September 2026. Since inception, Equity and Mixed Assets Funds averaged annualised net returns of 5.1% and 4.7%, above 1.8% inflation. The DIS Core Accumulation Fund averaged 7.1% annualised since its 2017 launch. MPFA reminds members that MPF is a long-term investment, warns against market timing, and encourages regular reviews via eMPF, the MPF Fund Platform and scheme documents. DIS fees are capped at 0.85% of net asset value.",
+   "business_implication": "GUM's member-facing guidance and training should reinforce that market-wide return statistics do not predict individual outcomes, and should direct members to fund-level risk, fee and performance information.",
+   "impact": "Low",
+   "reason": "This is a statistical release with no new binding obligation on GUM, employers or trustees; it is useful background for member education and review messaging only.",
+   "timing": "unknown",
+   "decision": "include",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "include",
+  "routing": "Weekly digest · Monday 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Low",
+  "line": "MPF",
+  "summary": "MPFA published provisional MPF investment return data as at end-September 2026. Since inception, Equity and Mixed Assets Funds averaged annualised net returns of 5.1% and 4.7%, above 1.8% inflation. The DIS Core Accumulation Fund averaged 7.1% annualised since its 2017 launch. MPFA reminds members that MPF is a long-term investment, warns against market timing, and encourages regular reviews via eMPF, the MPF Fund Platform and scheme documents. DIS fees are capped at 0.85% of net asset value.",
+  "reason": "This is a statistical release with no new binding obligation on GUM, employers or trustees; it is useful background for member education and review messaging only.",
+  "event": "",
+  "deadline": "",
+  "owner": "Marketing & Research, Consultants",
+  "action": "Note the provisional return figures as background for member education materials, flagging them as provisional and market-wide. Reinforce in employer and member briefings that aggregate statistics do not reflect individual portfolio risk or returns, and point members to fund fact sheets and the MPF Fund Platform.",
+  "quote": "released the provisional data on MPF investment returns as at the end of September 2026",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Marketing & Research",
+   "Consultants"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E7%A7%BB%E5%8B%95%E6%94%AF%E4%BB%98%E5%92%8C%E6%94%AF%E4%BB%98%E5%8D%A1%E7%B5%B1%E8%A8%88/1447": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "Mobile payment and payment card statistics – 3rd Quarter 2026",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E7%A7%BB%E5%8B%95%E6%94%AF%E4%BB%98%E5%92%8C%E6%94%AF%E4%BB%98%E5%8D%A1%E7%B5%B1%E8%A8%88/1447",
+   "published_date": "2026-11-13",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E7%A7%BB%E5%8B%95%E6%94%AF%E4%BB%98%E5%92%8C%E6%94%AF%E4%BB%98%E5%8D%A1%E7%B5%B1%E8%A8%88/1447",
+     "locator": null,
+     "quote": "According to statistics released today (13 November) by the Monetary Authority of Macao, in the third quarter of 2026, the number and the value of transactions conducted through local mobile payment tools both witnessed growth on an annual basis."
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "statistics",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Quarterly aggregate payment statistics from AMCM with no rule, guidance, obligation or deadline. It concerns Macau mobile payment and card turnover, not MPF, ORSO, employee benefits or insurance advisory work, and no Macau operation or staff workflow of GUM is identified as affected.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Quarterly aggregate payment statistics from AMCM with no rule, guidance, obligation or deadline. It concerns Macau mobile payment and card turnover, not MPF, ORSO, employee benefits or insurance advisory work, and no Macau operation or staff workflow of GUM is identified as affected.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "According to statistics released today (13 November) by the Monetary Authority of Macao, in the third quarter of 2026, the number and the value of transactions conducted through local mobile payment tools both witnessed growth on an annual basis.",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B49%E6%9C%88%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99%E6%95%B8%E5%AD%97%E5%8F%8A%E6%BE%B3%E5%8C%AF%E6%8C%87%E6%95%B8/1438": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "Foreign exchange reserves and nominal effective exchange rate index for the Macao pataca – September 2026",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B49%E6%9C%88%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99%E6%95%B8%E5%AD%97%E5%8F%8A%E6%BE%B3%E5%8C%AF%E6%8C%87%E6%95%B8/1438",
+   "published_date": "2026-10-15",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B49%E6%9C%88%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99%E6%95%B8%E5%AD%97%E5%8F%8A%E6%BE%B3%E5%8C%AF%E6%8C%87%E6%95%B8/1438",
+     "locator": null,
+     "quote": "the preliminary estimate of Macao SAR’s foreign exchange reserves amounted to MOP245.0 billion (USD30.32 billion) at the end of September 2026"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "statistics",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Monthly macroeconomic statistics on Macao SAR foreign exchange reserves and the pataca exchange rate index. It imposes no obligation on employers, trustees, insurers or advisers and does not change any MPF, ORSO, insurance or benefits workflow, advice or training content. No Macau-specific operational or staffing implication for GUM.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Monthly macroeconomic statistics on Macao SAR foreign exchange reserves and the pataca exchange rate index. It imposes no obligation on employers, trustees, insurers or advisers and does not change any MPF, ORSO, insurance or benefits workflow, advice or training content. No Macau-specific operational or staffing implication for GUM.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "the preliminary estimate of Macao SAR’s foreign exchange reserves amounted to MOP245.0 billion (USD30.32 billion) at the end of September 2026",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC59": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Securities and Futures Commission & Securities Commission Malaysia Memorandum of Understanding on Simplified Dual IPO Listing Framework Circular on the Single Submission Arrangement for Dual Listings in Hong Kong",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC59",
+   "published_date": "2026-09-30",
+   "affected_parties": [
+    "Applicants seeking simultaneous primary and secondary listings in Hong Kong and Malaysia",
+    "SFC-licensed sponsors",
+    "Recognised principal advisers",
+    "Reporting accountants"
+   ],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC59",
+     "locator": "Preamble",
+     "quote": "The MoU facilitates cross-listings of equity securities between Hong Kong and Malaysia"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC59",
+     "locator": "Submission Guidance",
+     "quote": "The framework adopts a single submission model, under which all required application materials are submitted through the regulator of the primary listing."
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "operational notice",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Excluded: the circular governs IPO application, prospectus and listing procedures for companies seeking simultaneous primary and secondary listings on SEHK and Bursa Malaysia. It addresses listing applicants, sponsors, principal advisers and reporting accountants, not MPF, ORSO, employee benefits, corporate insurance or GUM's advisory, training or research services.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Excluded: the circular governs IPO application, prospectus and listing procedures for companies seeking simultaneous primary and secondary listings on SEHK and Bursa Malaysia. It addresses listing applicants, sponsors, principal advisers and reporting accountants, not MPF, ORSO, employee benefits, corporate insurance or GUM's advisory, training or research services.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "The MoU facilitates cross-listings of equity securities between Hong Kong and Malaysia",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261125": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "Phase One MPF Full Portability to commence on 21 December Trustees begin issuing notices to MPF scheme members",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261125",
+   "published_date": "2026-11-25",
+   "affected_parties": [
+    "MPF trustees",
+    "MPF scheme members",
+    "employers",
+    "HR teams"
+   ],
+   "business_lines": [
+    "MPF"
+   ],
+   "dates": [
+    {
+     "type": "effective",
+     "date": null,
+     "evidence_id": "E1"
+    },
+    {
+     "type": "effective",
+     "date": "2026-12-21",
+     "evidence_id": "E2"
+    }
+   ],
+   "obligations": [
+    {
+     "party": "MPF trustees",
+     "requirement": "Issue notices to MPF scheme members holding employee contribution accounts providing information on Phase One Full Portability and scheme rule amendments.",
+     "evidence_id": "E3"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261125",
+     "locator": null,
+     "quote": "To prepare for the implementation of Phase One MPF Full Portability on 21 December this year"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261125",
+     "locator": null,
+     "quote": "Starting on 21 December 2026, eligible employees can submit transfer instructions electronically through eMPF TM mobile application or eMPF Web Portal."
+    },
+    {
+     "id": "E3",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261125",
+     "locator": null,
+     "quote": "MPF trustees begin this week issuing notices to MPF scheme members holding employee contribution accounts."
+    },
+    {
+     "id": "E4",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261125",
+     "locator": null,
+     "quote": "Phase One Full Portability will cover employees who entered the job market or started new jobs on or after 1 May 2025."
+    },
+    {
+     "id": "E5",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261125",
+     "locator": null,
+     "quote": "in entire amount once every calendar year"
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Consultants",
+     "recommendation": "Update MPF plan-selection and benchmarking materials and member FAQs to explain Phase One eligibility, the once-per-calendar-year full transfer and the eMPF submission route."
+    },
+    {
+     "owner": "Marketing & Research",
+     "recommendation": "Prepare member-facing guidance and training content on comparing fund choices, features and fees before transferring, aligned with MPFA's thematic website materials."
+    },
+    {
+     "owner": "Compliance",
+     "recommendation": "Confirm that any member communications avoid implying a duty to transfer and reflect the 21 December 2026 commencement date."
+    }
+   ],
+   "relevance": true,
+   "status": "operational notice",
+   "summary": "MPFA announces that Phase One MPF Full Portability commences on 21 December 2026. Trustees are issuing notices to members holding employee contribution accounts, covering the change and scheme rule amendments. Eligible employees are those who entered the job market or started new jobs on or after 1 May 2025. They may transfer employer mandatory-contribution-derived MPF during current employment, plus employee mandatory contributions, to a personal account of their choice, in full, once per calendar year. Transfers can be submitted via eMPF from 21 December 2026 or on Form MPF(S)-P(P).",
+   "business_implication": "Employers and HR teams should expect member queries about eligibility and transfers, and GUM should update MPF advice, FAQs and training to reflect the new transfer right and the eMPF submission route.",
+   "impact": "Medium",
+   "reason": "A confirmed commencement date for a new member transfer right affecting MPF advice, member communications and employer HR queries; it is a substantive change to member operations but not a new binding duty on GUM.",
+   "timing": "unknown",
+   "decision": "include",
+   "review_required": true,
+   "review_note": "Confirm the start date. An opening date is not a response deadline."
+  },
+  "decision": "include",
+  "routing": "Daily digest · next 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Medium",
+  "line": "MPF",
+  "summary": "MPFA announces that Phase One MPF Full Portability commences on 21 December 2026. Trustees are issuing notices to members holding employee contribution accounts, covering the change and scheme rule amendments. Eligible employees are those who entered the job market or started new jobs on or after 1 May 2025. They may transfer employer mandatory-contribution-derived MPF during current employment, plus employee mandatory contributions, to a personal account of their choice, in full, once per calendar year. Transfers can be submitted via eMPF from 21 December 2026 or on Form MPF(S)-P(P).",
+  "reason": "A confirmed commencement date for a new member transfer right affecting MPF advice, member communications and employer HR queries; it is a substantive change to member operations but not a new binding duty on GUM.",
+  "event": "2026-12-21",
+  "deadline": "",
+  "owner": "Consultants, Marketing & Research, Compliance",
+  "action": "Update MPF plan-selection and benchmarking materials and member FAQs to explain Phase One eligibility, the once-per-calendar-year full transfer and the eMPF submission route. Prepare member-facing guidance and training content on comparing fund choices, features and fees before transferring, aligned with MPFA's thematic website materials. Confirm that any member communications avoid implying a duty to transfer and reflect the 21 December 2026 commencement date.",
+  "quote": "To prepare for the implementation of Phase One MPF Full Portability on 21 December this year",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Consultants",
+   "Marketing & Research",
+   "Compliance"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20260928": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "Enhanced measures to protect MPF scheme members Combat false early withdrawal of MPF",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20260928",
+   "published_date": "2026-09-28",
+   "affected_parties": [
+    "MPF scheme members",
+    "eMPF Platform Company Limited",
+    "MPFA",
+    "registered medical practitioners",
+    "registered Chinese medicine practitioners"
+   ],
+   "business_lines": [
+    "MPF"
+   ],
+   "dates": [],
+   "obligations": [
+    {
+     "party": "Claimants applying for early withdrawal",
+     "requirement": "May be required to produce original copies of supporting documents to eMPF for vetting.",
+     "evidence_id": "E1"
+    },
+    {
+     "party": "Claimants applying on grounds of total incapacity or terminal illness",
+     "requirement": "Medical certificates must include a detailed diagnosis by a registered medical practitioner or registered Chinese medicine practitioner.",
+     "evidence_id": "E2"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20260928",
+     "locator": null,
+     "quote": "claimants who applied for early withdrawal, may be required to produce the original copies of supporting documents to eMPF for vetting"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20260928",
+     "locator": null,
+     "quote": "the medical certificates (i.e. Form [MPF(S)-W(M)] or [MPF(S)-W(T)]) have been enhanced to require a detailed diagnosis of the claimant’s medical condition"
+    },
+    {
+     "id": "E3",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20260928",
+     "locator": null,
+     "quote": "The withdrawal claim form (i.e. Form [MPF(S)-W(O)]) has been updated accordingly."
+    },
+    {
+     "id": "E4",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20260928",
+     "locator": null,
+     "quote": "eMPF Company will report any suspicious applications identified to the Police."
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Consultants",
+     "recommendation": "Update employer and member guidance on early withdrawal grounds, the updated forms and the possible need to produce original supporting documents."
+    },
+    {
+     "owner": "Compliance",
+     "recommendation": "Confirm that any GUM materials describing early withdrawal procedures reflect the enhanced vetting and medical certificate requirements."
+    },
+    {
+     "owner": "Marketing & Research",
+     "recommendation": "Prepare a short member FAQ on the enhanced measures and the criminal offence of using false documents."
+    }
+   ],
+   "relevance": true,
+   "status": "operational notice",
+   "summary": "MPFA and eMPF Platform Company Limited have stepped up measures to detect and deter false early withdrawal applications. With all MPF administration centralised on eMPF, the eMPF team can identify suspicious cases across multiple schemes. Claimants may be required to produce original supporting documents, and the withdrawal claim form MPF(S)-W(O) has been updated. Medical certificates for total incapacity or terminal illness now require a detailed diagnosis, and eMPF will verify each certificate with the practitioner. Suspicious applications will be reported to the Police.",
+   "business_implication": "Employer and member guidance on early withdrawal grounds, required documents and the updated forms should be refreshed so that members are not delayed or misled when submitting claims.",
+   "impact": "Medium",
+   "reason": "Operational change to the MPF early withdrawal workflow and forms, requiring review of member guidance; no new duty is placed on GUM and no deadline is stated.",
+   "timing": "unknown",
+   "decision": "include",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "include",
+  "routing": "Daily digest · next 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Medium",
+  "line": "MPF",
+  "summary": "MPFA and eMPF Platform Company Limited have stepped up measures to detect and deter false early withdrawal applications. With all MPF administration centralised on eMPF, the eMPF team can identify suspicious cases across multiple schemes. Claimants may be required to produce original supporting documents, and the withdrawal claim form MPF(S)-W(O) has been updated. Medical certificates for total incapacity or terminal illness now require a detailed diagnosis, and eMPF will verify each certificate with the practitioner. Suspicious applications will be reported to the Police.",
+  "reason": "Operational change to the MPF early withdrawal workflow and forms, requiring review of member guidance; no new duty is placed on GUM and no deadline is stated.",
+  "event": "",
+  "deadline": "",
+  "owner": "Consultants, Compliance, Marketing & Research",
+  "action": "Update employer and member guidance on early withdrawal grounds, the updated forms and the possible need to produce original supporting documents. Confirm that any GUM materials describing early withdrawal procedures reflect the enhanced vetting and medical certificate requirements. Prepare a short member FAQ on the enhanced measures and the criminal offence of using false documents.",
+  "quote": "claimants who applied for early withdrawal, may be required to produce the original copies of supporting documents to eMPF for vetting",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Consultants",
+   "Compliance",
+   "Marketing & Research"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261202": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "HKMA, SFC, IA and MPFA urge public to guard against scams and frauds following data breaches",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261202",
+   "published_date": "2026-12-02",
+   "affected_parties": [
+    "Employers",
+    "Employees",
+    "Scheme members",
+    "Trustees",
+    "Insurers"
+   ],
+   "business_lines": [
+    "MPF",
+    "ORSO",
+    "Insurance & Benefits"
+   ],
+   "dates": [],
+   "obligations": [
+    {
+     "party": "Regulated financial institutions",
+     "requirement": "Maintain robust, multi-layered cybersecurity controls, effective identity verification and authentication for online services, and adequate customer support and fraud-reporting channels.",
+     "evidence_id": "E1"
+    },
+    {
+     "party": "Regulated financial institutions",
+     "requirement": "Treat customers fairly when handling such cases and provide prompt, appropriate assistance in a reasonable and pragmatic manner.",
+     "evidence_id": "E2"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261202",
+     "locator": null,
+     "quote": "regulated financial institutions are required to maintain robust, multi-layered cybersecurity controls, implement effective identity verification and authentication processes for their online services, and provide adequate channels for customer support and reporting of suspected frauds."
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261202",
+     "locator": null,
+     "quote": "financial institutions should treat customers fairly when handling such cases, and provide prompt and appropriate assistance to the concerned customers in a reasonable and pragmatic manner."
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Marketing & Research",
+     "recommendation": "Prepare a short member FAQ on verifying unsolicited contacts and reporting suspected fraud, aligned with the regulators' precautions."
+    },
+    {
+     "owner": "Consultants",
+     "recommendation": "Remind employer HR teams of the precautions and confirm the route for members to report suspected fraud or unauthorised transactions."
+    },
+    {
+     "owner": "Compliance",
+     "recommendation": "Review internal fraud-reporting and customer-assistance procedures against the restated supervisory expectations."
+    }
+   ],
+   "relevance": true,
+   "status": "guidance",
+   "summary": "Four financial regulators jointly urge the public to guard against scams and frauds after global data breaches. They advise strong cybersecurity habits, verifying unsolicited communications, acting on verified breach alerts, limiting personal data sharing and reporting suspicious activity to institutions and police. The release restates existing supervisory expectations that regulated institutions maintain multi-layered cybersecurity controls, effective identity verification and customer reporting channels, and treat customers fairly. It also encourages cross-sector intelligence sharing through the Cyber Intelligence Sharing Platform.",
+   "business_implication": "GUM should refresh member-facing scam-prevention guidance and check that employer and member reporting routes for suspected fraud are clear, since members may contact GUM after a breach alert.",
+   "impact": "Low",
+   "reason": "Joint public advisory restating existing supervisory expectations; no new binding duty or deadline for GUM, but useful for member guidance and fraud-reporting workflows.",
+   "timing": "unknown",
+   "decision": "include",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "include",
+  "routing": "Weekly digest · Monday 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Low",
+  "line": "MPF / ORSO / Insurance & Benefits",
+  "summary": "Four financial regulators jointly urge the public to guard against scams and frauds after global data breaches. They advise strong cybersecurity habits, verifying unsolicited communications, acting on verified breach alerts, limiting personal data sharing and reporting suspicious activity to institutions and police. The release restates existing supervisory expectations that regulated institutions maintain multi-layered cybersecurity controls, effective identity verification and customer reporting channels, and treat customers fairly. It also encourages cross-sector intelligence sharing through the Cyber Intelligence Sharing Platform.",
+  "reason": "Joint public advisory restating existing supervisory expectations; no new binding duty or deadline for GUM, but useful for member guidance and fraud-reporting workflows.",
+  "event": "",
+  "deadline": "",
+  "owner": "Marketing & Research, Consultants, Compliance",
+  "action": "Prepare a short member FAQ on verifying unsolicited contacts and reporting suspected fraud, aligned with the regulators' precautions. Remind employer HR teams of the precautions and confirm the route for members to report suspected fraud or unauthorised transactions. Review internal fraud-reporting and customer-assistance procedures against the restated supervisory expectations.",
+  "quote": "regulated financial institutions are required to maintain robust, multi-layered cybersecurity controls, implement effective identity verification and authentication processes for their online services, and provide adequate channels for customer support and reporting of suspected frauds.",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Marketing & Research",
+   "Consultants",
+   "Compliance"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B49%E6%9C%88%E8%B2%A8%E5%B9%A3%E5%8F%8A%E9%87%91%E8%9E%8D%E7%B5%B1%E8%A8%88/1444": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "Monetary and financial statistics – September 2026",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B49%E6%9C%88%E8%B2%A8%E5%B9%A3%E5%8F%8A%E9%87%91%E8%9E%8D%E7%B5%B1%E8%A8%88/1444",
+   "published_date": "2026-11-03",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B49%E6%9C%88%E8%B2%A8%E5%B9%A3%E5%8F%8A%E9%87%91%E8%9E%8D%E7%B5%B1%E8%A8%88/1444",
+     "locator": null,
+     "quote": "resident deposits fell from a month ago whereas loans to residents posted an increase in September 2026"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "statistics",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Monthly AMCM banking statistics on resident deposits and loans; no MPF, ORSO, insurance, benefits or advisory workflow is affected, and no Macau staffing or operations consequence is identified.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Monthly AMCM banking statistics on resident deposits and loans; no MPF, ORSO, insurance, benefits or advisory workflow is affected, and no Macau staffing or operations consequence is identified.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "resident deposits fell from a month ago whereas loans to residents posted an increase in September 2026",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/DAP_20261021_DEE%20IMF/1442": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "The AMCM Participates in the 2026 Annual Meetings of the International Monetary Fund and the World Bank Group",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/DAP_20261021_DEE%20IMF/1442",
+   "published_date": "2026-10-21",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/DAP_20261021_DEE%20IMF/1442",
+     "locator": null,
+     "quote": "representatives from the Monetary Authority of Macao (AMCM), as members of the China delegation, participated in the 2026 Annual Meetings of the International Monetary Fund and the World Bank Group"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "other_notice",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "AMCM statement reporting its delegation's attendance at the 2026 IMF/World Bank Group Annual Meetings and bilateral meetings with Portuguese-speaking central banks, Clearstream and Euroclear. It contains no rule, guidance, obligation, deadline or supervisory expectation affecting MPF, ORSO, insurance and benefits, or Macau employer or member workflows.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "AMCM statement reporting its delegation's attendance at the 2026 IMF/World Bank Group Annual Meetings and bilateral meetings with Portuguese-speaking central banks, Clearstream and Euroclear. It contains no rule, guidance, obligation, deadline or supervisory expectation affecting MPF, ORSO, insurance and benefits, or Macau employer or member workflows.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "representatives from the Monetary Authority of Macao (AMCM), as members of the China delegation, participated in the 2026 Annual Meetings of the International Monetary Fund and the World Bank Group",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B46%E6%9C%88%E8%AD%89%E5%88%B8%E6%8A%95%E8%B3%87%E8%AA%BF%E6%9F%A5%E7%B5%90%E6%9E%9C/1452": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "Coordinated Portfolio Investment Survey - June 2026",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B46%E6%9C%88%E8%AD%89%E5%88%B8%E6%8A%95%E8%B3%87%E8%AA%BF%E6%9F%A5%E7%B5%90%E6%9E%9C/1452",
+   "published_date": "2026-11-27",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B46%E6%9C%88%E8%AD%89%E5%88%B8%E6%8A%95%E8%B3%87%E8%AA%BF%E6%9F%A5%E7%B5%90%E6%9E%9C/1452",
+     "locator": null,
+     "quote": "According to the statistics released today (27 November) by the Monetary Authority of Macao, on 30 June 2026, investment of Macao residents in securities issued by unrelated non-residents reached MOP1,478.1 billion at current market value."
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "statistics",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "AMCM statistical release on Macao residents' portfolio investment in non-resident securities as at 30 June 2026. It imposes no obligation, changes no rule and does not affect any GUM service, employer or member workflow, advice, training or research use; no Macau operations or staff implication is identified.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "AMCM statistical release on Macao residents' portfolio investment in non-resident securities as at 30 June 2026. It imposes no obligation, changes no rule and does not affect any GUM service, employer or member workflow, advice, training or research use; no Macau operations or staff implication is identified.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "According to the statistics released today (27 November) by the Monetary Authority of Macao, on 30 June 2026, investment of Macao residents in securities issued by unrelated non-residents reached MOP1,478.1 billion at current market value.",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261210": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "About 100 pension supervisors and regulators around the world participate in thematic workshop on eMPF™ Platform",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261210",
+   "published_date": "2026-12-10",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [],
+   "actions": [],
+   "relevance": false,
+   "status": "other_notice",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "International engagement notice: MPFA hosted a workshop for overseas pension supervisors and regulators on eMPF's design and achievements. It announces no rule change, guidance, deadline, enforcement action or new operational requirement for employers, trustees or members, so it does not affect GUM's services, advice or training content.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "International engagement notice: MPFA hosted a workshop for overseas pension supervisors and regulators on eMPF's design and achievements. It announces no rule change, guidance, deadline, enforcement action or new operational requirement for employers, trustees or members, so it does not affect GUM's services, advice or training content.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261203": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "MPFA welcomes court ruling on unregistered MPF marketing",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261203",
+   "published_date": "2026-12-03",
+   "affected_parties": [
+    "MPF intermediaries",
+    "MPF scheme members",
+    "Employers"
+   ],
+   "business_lines": [
+    "MPF"
+   ],
+   "dates": [],
+   "obligations": [
+    {
+     "party": "Persons engaging in MPF regulated activities",
+     "requirement": "Must be registered as an MPF intermediary before inviting or inducing another person to make specific MPF management decisions, or advising on such decisions.",
+     "evidence_id": "E1"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261203",
+     "locator": null,
+     "quote": "all persons who engage in MPF regulated activities, including inviting or inducing another person to make specific decisions on managing his/her MPF or giving advice to another person about making such decisions, are required to register as an MPF intermediary."
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261203",
+     "locator": null,
+     "quote": "any person who engages in or holds himself/herself out as carrying on MPF regulated activities without registration commits a criminal offence and may be prosecuted."
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Compliance",
+     "recommendation": "Remind staff and associates that only registered MPF intermediaries may give regulated MPF advice or invite specific MPF decisions, and confirm registration status where relevant."
+    },
+    {
+     "owner": "Consultants",
+     "recommendation": "Check member-facing MPF materials and seminar content so unregistered persons are not presented as able to give regulated MPF advice."
+    }
+   ],
+   "relevance": true,
+   "status": "enforcement",
+   "summary": "MPFA welcomed a Kwun Tong Magistrates' Court ruling convicting an individual of holding himself out as carrying on MPF regulated activities without registration as an MPF subsidiary intermediary, with a $6,000 fine. MPFA restated that anyone inviting or inducing another person to make specific MPF management decisions, or advising on such decisions, must be registered. It said it has zero tolerance and will bring criminal proceedings where appropriate, and reminded the public to verify registration status on the Public Register.",
+   "business_implication": "GUM should confirm that any staff or associates who discuss or recommend specific MPF decisions are properly registered, and that member-facing materials do not present unregistered persons as able to give regulated MPF advice.",
+   "impact": "Low",
+   "reason": "This is an enforcement notice confirming existing registration requirements rather than a new rule. It creates no new duty for GUM, but is useful for checking that member-facing MPF advice and marketing are delivered only by registered intermediaries.",
+   "timing": "unknown",
+   "decision": "include",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "include",
+  "routing": "Weekly digest · Monday 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Low",
+  "line": "MPF",
+  "summary": "MPFA welcomed a Kwun Tong Magistrates' Court ruling convicting an individual of holding himself out as carrying on MPF regulated activities without registration as an MPF subsidiary intermediary, with a $6,000 fine. MPFA restated that anyone inviting or inducing another person to make specific MPF management decisions, or advising on such decisions, must be registered. It said it has zero tolerance and will bring criminal proceedings where appropriate, and reminded the public to verify registration status on the Public Register.",
+  "reason": "This is an enforcement notice confirming existing registration requirements rather than a new rule. It creates no new duty for GUM, but is useful for checking that member-facing MPF advice and marketing are delivered only by registered intermediaries.",
+  "event": "",
+  "deadline": "",
+  "owner": "Compliance, Consultants",
+  "action": "Remind staff and associates that only registered MPF intermediaries may give regulated MPF advice or invite specific MPF decisions, and confirm registration status where relevant. Check member-facing MPF materials and seminar content so unregistered persons are not presented as able to give regulated MPF advice.",
+  "quote": "all persons who engage in MPF regulated activities, including inviting or inducing another person to make specific decisions on managing his/her MPF or giving advice to another person about making such decisions, are required to register as an MPF intermediary.",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Compliance",
+   "Consultants"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261025": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "MPFA Chairman’s Blog - A New Chapter for MPF Full Portability",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261025",
+   "published_date": "2026-10-25",
+   "affected_parties": [
+    "Employers",
+    "Employees",
+    "Scheme members",
+    "Trustees"
+   ],
+   "business_lines": [
+    "MPF"
+   ],
+   "dates": [
+    {
+     "type": "effective",
+     "date": "2026-12-21",
+     "evidence_id": "E1"
+    },
+    {
+     "type": "compliance",
+     "date": null,
+     "evidence_id": "E2"
+    },
+    {
+     "type": "compliance",
+     "date": null,
+     "evidence_id": "E2"
+    }
+   ],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261025",
+     "locator": null,
+     "quote": "Phase One MPF Full Portability is scheduled for implementation on 21 December 2026"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261025",
+     "locator": null,
+     "quote": "scheme members can initiate their transfers for 2026 calendar year from 21 to 31 December this year"
+    },
+    {
+     "id": "E3",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261025",
+     "locator": null,
+     "quote": "Phase One, which will be launched in December this year, will cover about 1 million employees who entered the job market or changed jobs on or after 1 May 2025"
+    },
+    {
+     "id": "E4",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261025",
+     "locator": null,
+     "quote": "The implementation of Full Portability will not change the existing arrangements for employer contributions."
+    },
+    {
+     "id": "E5",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261025",
+     "locator": null,
+     "quote": "Phase Two Full Portability will cover employees who commenced their current employment before 1 May 2025"
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Consultants",
+     "recommendation": "Update employer and member briefing materials on Phase One eligibility, the ERMC transfer option and the 21–31 December 2026 transfer window."
+    },
+    {
+     "owner": "Compliance",
+     "recommendation": "Review member guidance to confirm it reflects the unchanged employer contribution arrangements and the Phase Two legislative dependency."
+    },
+    {
+     "owner": "Marketing & Research",
+     "recommendation": "Prepare a member FAQ on comparing fund choices, performance and fees before transferring."
+    }
+   ],
+   "relevance": true,
+   "status": "final",
+   "summary": "MPFA announced that Phase One MPF Full Portability is scheduled to start on 21 December 2026, following the Government's Gazette notice. It covers about one million employees who entered the job market or changed jobs on or after 1 May 2025. Eligible members may transfer employer mandatory contributions (ERMC) as well as employee mandatory contributions to an MPF scheme of their choice once per calendar year. Employer contribution arrangements are unchanged. Phase Two, for employees who started current employment before 1 May 2025, requires further legislative amendments.",
+   "business_implication": "GUM should update employer and member guidance on the new transfer option and the 21–31 December 2026 window before the 21 December 2026 start date.",
+   "impact": "Medium",
+   "reason": "A confirmed operational change to member transfer rights from 21 December 2026 requires review of GUM's MPF advice and member guidance, but employer contribution duties are unchanged and no new employer obligation is created.",
+   "timing": "unknown",
+   "decision": "include",
+   "review_required": true,
+   "review_note": "Timing is urgent: the 21 December 2026 start date and transfer window open within 2 days of as_of_hkt. Confirm the Gazette notice and the Chinese-only blog before external use."
+  },
+  "decision": "include",
+  "routing": "Daily digest · next 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Medium",
+  "line": "MPF",
+  "summary": "MPFA announced that Phase One MPF Full Portability is scheduled to start on 21 December 2026, following the Government's Gazette notice. It covers about one million employees who entered the job market or changed jobs on or after 1 May 2025. Eligible members may transfer employer mandatory contributions (ERMC) as well as employee mandatory contributions to an MPF scheme of their choice once per calendar year. Employer contribution arrangements are unchanged. Phase Two, for employees who started current employment before 1 May 2025, requires further legislative amendments.",
+  "reason": "A confirmed operational change to member transfer rights from 21 December 2026 requires review of GUM's MPF advice and member guidance, but employer contribution duties are unchanged and no new employer obligation is created.",
+  "event": "2026-12-21",
+  "deadline": "",
+  "owner": "Consultants, Compliance, Marketing & Research",
+  "action": "Update employer and member briefing materials on Phase One eligibility, the ERMC transfer option and the 21–31 December 2026 transfer window. Review member guidance to confirm it reflects the unchanged employer contribution arrangements and the Phase Two legislative dependency. Prepare a member FAQ on comparing fund choices, performance and fees before transferring.",
+  "quote": "Phase One MPF Full Portability is scheduled for implementation on 21 December 2026",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Consultants",
+   "Compliance",
+   "Marketing & Research"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC84": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Circular to intermediaries Infrastructure migration of HKEX Access Management Portal for ECP",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC84",
+   "published_date": "2026-12-11",
+   "affected_parties": [
+    "SFC-licensed corporations and SFC-registered institutions subject to HKIDR-S and HKIDR-DM"
+   ],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC84",
+     "locator": null,
+     "quote": "regarding the planned migration of the HKEX Access Management Portal to a new infrastructure in mid-2027"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC84",
+     "locator": null,
+     "quote": "RRIs are advised to refer to HKEX’s circular for details of the migration arrangements"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "operational notice",
+   "summary": "SFC circular drawing intermediaries' attention to HKEX's 11 December 2026 circular on migrating the HKEX Access Management Portal to new infrastructure in mid-2027, covering applications including the Electronic Communication Platform (ECP). Relevant Regulated Intermediaries are advised to note the migration, particularly for submitting BCAN-CID Mapping Files and other reporting files under HKIDR-S and HKIDR-DM, and to follow HKEX's circular and later communications on timeline, technical arrangements and user actions.",
+   "business_implication": null,
+   "impact": null,
+   "reason": "Excluded: the notice concerns HKEX trading-infrastructure and investor-identification reporting systems used by SFC-licensed intermediaries; it does not affect MPF, ORSO, employee benefits, corporate insurance or GUM's advisory, training or research services.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": "SFC circular drawing intermediaries' attention to HKEX's 11 December 2026 circular on migrating the HKEX Access Management Portal to new infrastructure in mid-2027, covering applications including the Electronic Communication Platform (ECP). Relevant Regulated Intermediaries are advised to note the migration, particularly for submitting BCAN-CID Mapping Files and other reporting files under HKIDR-S and HKIDR-DM, and to follow HKEX's circular and later communications on timeline, technical arrangements and user actions.",
+  "reason": "Excluded: the notice concerns HKEX trading-infrastructure and investor-identification reporting systems used by SFC-licensed intermediaries; it does not affect MPF, ORSO, employee benefits, corporate insurance or GUM's advisory, training or research services.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "regarding the planned migration of the HKEX Access Management Portal to a new infrastructure in mid-2027",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC82": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Online Seminar on the Uncertificated Securities Market (USM) Regime",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC82",
+   "published_date": "2026-12-03",
+   "affected_parties": [
+    "brokerage industry operations personnel"
+   ],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC82",
+     "locator": null,
+     "quote": "You are invited to nominate relevant operations personnel to attend the online seminar."
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC82",
+     "locator": null,
+     "quote": "You may register for the seminar via the following link on or before 9 December 2026."
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "operational notice",
+   "summary": "SFC circular announcing an online seminar on the Uncertificated Securities Market regime on 15 December 2026, 16:30-18:00, in Cantonese, aimed at reinforcing understanding within the brokerage industry. SFC, HKEX and the Federation of Share Registrars will present. Firms may nominate up to two operations representatives, registering on or before 9 December 2026; successful applicants notified by 11 December 2026.",
+   "business_implication": null,
+   "impact": null,
+   "reason": "Excluded: the notice is a training seminar invitation addressed to brokerage industry operations personnel, not to GUM. It creates no obligation or change affecting MPF, ORSO, insurance and benefits, or Macau services, advice or research workflows.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": true,
+   "review_note": "Check the event invitation. Registration is not a regulatory response deadline."
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": "SFC circular announcing an online seminar on the Uncertificated Securities Market regime on 15 December 2026, 16:30-18:00, in Cantonese, aimed at reinforcing understanding within the brokerage industry. SFC, HKEX and the Federation of Share Registrars will present. Firms may nominate up to two operations representatives, registering on or before 9 December 2026; successful applicants notified by 11 December 2026.",
+  "reason": "Excluded: the notice is a training seminar invitation addressed to brokerage industry operations personnel, not to GUM. It creates no obligation or change affecting MPF, ORSO, insurance and benefits, or Macau services, advice or research workflows.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "You are invited to nominate relevant operations personnel to attend the online seminar.",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B410%E6%9C%88%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99%E6%95%B8%E5%AD%97%E5%8F%8A%E6%BE%B3%E5%8C%AF%E6%8C%87%E6%95%B8/1448": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "Foreign exchange reserves and nominal effective exchange rate index for the Macao pataca – October 2026",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B410%E6%9C%88%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99%E6%95%B8%E5%AD%97%E5%8F%8A%E6%BE%B3%E5%8C%AF%E6%8C%87%E6%95%B8/1448",
+   "published_date": "2026-11-13",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B410%E6%9C%88%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99%E6%95%B8%E5%AD%97%E5%8F%8A%E6%BE%B3%E5%8C%AF%E6%8C%87%E6%95%B8/1448",
+     "locator": null,
+     "quote": "The Monetary Authority of Macao announced today (13 November) that the preliminary estimate of Macao SAR’s foreign exchange reserves amounted to MOP250.2 billion (USD30.96 billion) at the end of October 2026."
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "statistics",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Monthly macroeconomic statistics on Macao SAR foreign exchange reserves and the pataca exchange rate index. It imposes no obligation, changes no scheme or product rule, and does not affect any GUM service, employer or member workflow, advice, training or research use. No Macau-specific operational or staff implication is identified.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Monthly macroeconomic statistics on Macao SAR foreign exchange reserves and the pataca exchange rate index. It imposes no obligation, changes no scheme or product rule, and does not affect any GUM service, employer or member workflow, advice, training or research use. No Macau-specific operational or staff implication is identified.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "The Monetary Authority of Macao announced today (13 November) that the preliminary estimate of Macao SAR’s foreign exchange reserves amounted to MOP250.2 billion (USD30.96 billion) at the end of October 2026.",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261123": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "MPFA Releases the September 2026 Issue of the Mandatory Provident Fund Schemes Statistical Digest Quarterly Report",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261123",
+   "published_date": "2026-11-23",
+   "affected_parties": [
+    "employers",
+    "scheme members",
+    "trustees"
+   ],
+   "business_lines": [
+    "MPF"
+   ],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261123",
+     "locator": null,
+     "quote": "As at the end of September 2026, total MPF assets value amounted to around $1,680 billion, increasing by 157% over the past 10 years."
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261123",
+     "locator": null,
+     "quote": "there were 3.79 million accounts with MPF investing in funds under the Default Investment Strategy (DIS)"
+    },
+    {
+     "id": "E3",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261123",
+     "locator": null,
+     "quote": "the number of tax-deductible voluntary contributions (TVC) accounts was 107 000 which grew by 20% year-on-year."
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Marketing & Research",
+     "recommendation": "Add the September 2026 asset, return and DIS/TVC figures to the internal benchmarking reference pack for consultant use."
+    },
+    {
+     "owner": "Consultants",
+     "recommendation": "Use the DIS and TVC uptake data as background in employer plan reviews and member education materials, without presenting them as advice or a regulatory requirement."
+    }
+   ],
+   "relevance": true,
+   "status": "statistics",
+   "summary": "The MPFA published the September 2026 issue of its quarterly MPF Statistical Digest, covering data to end-September 2026. Total MPF assets were about $1,680 billion, up 157% over ten years. Equity and Mixed Assets Funds, 81% of assets, returned 5.1% and 4.7% annualised since 2000 against 1.8% inflation. DIS accounts numbered 3.79 million holding $192.6 billion, with Core Accumulation and Age 65 Plus Funds returning 7.1% and 2.4% since April 2017. TVC accounts reached 107,000, up 20% year-on-year, with $16.6 billion cumulative contributions.",
+   "business_implication": "Consultants can use these benchmark returns and DIS and TVC uptake figures in employer plan reviews and member education, but the digest is statistical only and creates no new duty for GUM or trustees.",
+   "impact": "Low",
+   "reason": "Low: the MPFA publication is a statistical digest with no new rules, guidance or deadlines; it is useful reference data for benchmarking and member communication only.",
+   "timing": "unknown",
+   "decision": "include",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "include",
+  "routing": "Weekly digest · Monday 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Low",
+  "line": "MPF",
+  "summary": "The MPFA published the September 2026 issue of its quarterly MPF Statistical Digest, covering data to end-September 2026. Total MPF assets were about $1,680 billion, up 157% over ten years. Equity and Mixed Assets Funds, 81% of assets, returned 5.1% and 4.7% annualised since 2000 against 1.8% inflation. DIS accounts numbered 3.79 million holding $192.6 billion, with Core Accumulation and Age 65 Plus Funds returning 7.1% and 2.4% since April 2017. TVC accounts reached 107,000, up 20% year-on-year, with $16.6 billion cumulative contributions.",
+  "reason": "Low: the MPFA publication is a statistical digest with no new rules, guidance or deadlines; it is useful reference data for benchmarking and member communication only.",
+  "event": "",
+  "deadline": "",
+  "owner": "Marketing & Research, Consultants",
+  "action": "Add the September 2026 asset, return and DIS/TVC figures to the internal benchmarking reference pack for consultant use. Use the DIS and TVC uptake data as background in employer plan reviews and member education materials, without presenting them as advice or a regulatory requirement.",
+  "quote": "As at the end of September 2026, total MPF assets value amounted to around $1,680 billion, increasing by 157% over the past 10 years.",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Marketing & Research",
+   "Consultants"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B48%E6%9C%88%E8%B2%A8%E5%B9%A3%E5%8F%8A%E9%87%91%E8%9E%8D%E7%B5%B1%E8%A8%88/1435": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "Monetary and financial statistics – August 2026",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B48%E6%9C%88%E8%B2%A8%E5%B9%A3%E5%8F%8A%E9%87%91%E8%9E%8D%E7%B5%B1%E8%A8%88/1435",
+   "published_date": "2026-10-06",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B48%E6%9C%88%E8%B2%A8%E5%B9%A3%E5%8F%8A%E9%87%91%E8%9E%8D%E7%B5%B1%E8%A8%88/1435",
+     "locator": null,
+     "quote": "resident deposits rose from a month ago whereas loans to residents posted a decline in August 2026"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "statistics",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "AMCM monthly monetary and financial statistics reporting aggregate resident deposits and loans; no rule, guidance, obligation or deadline affecting MPF, ORSO, insurance and benefits, or Macau operations or staff.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "AMCM monthly monetary and financial statistics reporting aggregate resident deposits and loans; no rule, guidance, obligation or deadline affecting MPF, ORSO, insurance and benefits, or Macau operations or staff.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "resident deposits rose from a month ago whereas loans to residents posted a decline in August 2026",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261208": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "2026 Global Forum on Private Pensions Opens",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261208",
+   "published_date": "2026-12-08",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261208",
+     "locator": null,
+     "quote": "The 2026 Global Forum on Private Pensions (Global Forum), jointly organised by the Organisation for Economic Co-operation and Development (OECD), the International Organisation of Pension Supervisors (IOPS) and MPFA, opened in Hong Kong today (8 December)."
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261208",
+     "locator": null,
+     "quote": "The two-day forum covers a range of topics of common concern in the field of private pensions."
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "other_notice",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Event announcement only: reports the opening of a two-day OECD/IOPS/MPFA conference and panel topics (voluntary contributions, eMPF digitalisation, default life-cycle strategies). It imposes no duty, sets no rule or deadline, and changes no employer, member or adviser workflow, so it is not relevant to GUM's services, advice or training.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Event announcement only: reports the opening of a two-day OECD/IOPS/MPFA conference and panel topics (voluntary contributions, eMPF digitalisation, default life-cycle strategies). It imposes no duty, sets no rule or deadline, and changes no employer, member or adviser workflow, so it is not relevant to GUM's services, advice or training.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "The 2026 Global Forum on Private Pensions (Global Forum), jointly organised by the Organisation for Economic Co-operation and Development (OECD), the International Organisation of Pension Supervisors (IOPS) and MPFA, opened in Hong Kong today (8 December).",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/DAP_20260930_DEE/1433": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "IMF Publishes the Article IV Consultation Staff Report Today Macao SAR’s Economy is Envisaged to Maintain Robust Growth",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/DAP_20260930_DEE/1433",
+   "published_date": "2026-09-30",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/DAP_20260930_DEE/1433",
+     "locator": null,
+     "quote": "the IMF published today (29 September, US time) a more detailed Staff Report for the 2026 Article IV Consultation with the Macao Special Administrative Region"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/DAP_20260930_DEE/1433",
+     "locator": null,
+     "quote": "the IMF recommended the SAR Government to deploy appropriate fiscal policies to stimulate domestic demand"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "other_notice",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Macroeconomic Article IV staff report notice addressed to the Macao SAR Government; it sets no obligation, deadline or operational change for employers, trustees, insurers or scheme members, and does not touch MPF, ORSO, insurance or benefits workflows.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Macroeconomic Article IV staff report notice addressed to the Macao SAR Government; it sets no obligation, deadline or operational change for employers, trustees, insurers or scheme members, and does not touch MPF, ORSO, insurance or benefits workflows.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "the IMF published today (29 September, US time) a more detailed Staff Report for the 2026 Article IV Consultation with the Macao Special Administrative Region",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC86": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Circular to licensed corporations, SFC-licensed virtual asset service providers and associated entities – Protection of client information and handling of data breaches",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC86",
+   "published_date": "2026-12-15",
+   "affected_parties": [
+    "SFC-licensed corporations",
+    "SFC-licensed virtual asset service providers",
+    "associated entities",
+    "affected clients"
+   ],
+   "business_lines": [
+    "Insurance & Benefits"
+   ],
+   "dates": [],
+   "obligations": [
+    {
+     "party": "Licensed firms",
+     "requirement": "Report to the SFC immediately upon becoming aware of any actual or suspected data breach involving client information.",
+     "evidence_id": "E1"
+    },
+    {
+     "party": "Licensed firms",
+     "requirement": "Report to other regulatory authorities, including the PCPD and the Hong Kong Police Force where applicable, as soon as practicable.",
+     "evidence_id": "E2"
+    },
+    {
+     "party": "Licensed firms",
+     "requirement": "Notify affected clients promptly with the specified content and update them as soon as practicable.",
+     "evidence_id": "E3"
+    },
+    {
+     "party": "Licensed firms",
+     "requirement": "Remain responsible for client information held or accessible by third-party service providers and put written agreements and breach-notification arrangements in place.",
+     "evidence_id": "E4"
+    },
+    {
+     "party": "Licensed firms",
+     "requirement": "Establish and implement a documented data breach response plan approved by the MIC of OMO and the MIC of IT, and test and update it periodically.",
+     "evidence_id": "E5"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC86",
+     "locator": null,
+     "quote": "Licensed firms should report to the SFC immediately upon becoming aware of any actual or suspected data breaches involving client information as required under paragraph 12.5 of the Code of Conduct5 and paragraph 16.7 of the VATP Guidelines6."
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC86",
+     "locator": null,
+     "quote": "Licensed firms should also report to other regulatory authorities, including the PCPD and the Hong Kong Police Force (where applicable) as soon as practicable."
+    },
+    {
+     "id": "E3",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC86",
+     "locator": null,
+     "quote": "Licensed firms should notify affected clients promptly and the initial notice should clearly specify:"
+    },
+    {
+     "id": "E4",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC86",
+     "locator": null,
+     "quote": "A licensed firm remains responsible for client information that its service providers hold or can access."
+    },
+    {
+     "id": "E5",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC86",
+     "locator": null,
+     "quote": "Licensed firms should establish and implement a documented plan, which is reviewed and approved by, amongst others, the Manager-in-Charge (MIC) of Overall Management Oversight (OMO) and the MIC of Information and Technology (IT), for responding to suspected or confirmed data breaches and test and update the plan periodically."
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Compliance",
+     "recommendation": "Confirm whether any GUM activity is carried out by an SFC-licensed corporation or associated entity, and if so map current client-data controls and breach reporting against paragraphs 8 to 22."
+    },
+    {
+     "owner": "Consultants",
+     "recommendation": "Review client-facing guidance and FAQs on data breach notification and third-party data handling for consistency with the circular's expected standards."
+    },
+    {
+     "owner": "Management",
+     "recommendation": "If in scope, confirm a documented breach response plan exists with named senior approval and periodic testing."
+    }
+   ],
+   "relevance": true,
+   "status": "guidance",
+   "summary": "The SFC circular reminds licensed corporations, SFC-licensed virtual asset service providers and associated entities to review and enhance controls protecting client information, following a sharp rise in Hong Kong data breaches. It restates the duty to report actual or suspected breaches to the SFC immediately under the Code of Conduct and VATP Guidelines, to notify other regulators and affected clients promptly, and sets out practical measures on data inventories, encryption, access control, logging, third-party management and breach response plans.",
+   "business_implication": "GUM should check whether any advisory or intermediary activity it conducts falls within the circular's scope and, if so, whether its client-data controls, third-party agreements and breach response plan meet the standards described.",
+   "impact": "Medium",
+   "reason": "The circular is addressed to SFC-licensed firms, not to GUM as such; it restates existing reporting duties and sets out expected standards, so the consequence is a substantive review of advice and controls rather than a new binding obligation on GUM. Relevance is limited to any identifiable SFC-licensed or advisory activity.",
+   "timing": "unknown",
+   "decision": "include",
+   "review_required": true,
+   "review_note": "Scope question for Compliance: does GUM or any associated entity hold an SFC licence or carry out regulated activity that brings it within the circular's addressees? If not, the item may be archived as not applicable to GUM's business lines."
+  },
+  "decision": "include",
+  "routing": "Daily digest · next 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Medium",
+  "line": "Insurance & Benefits",
+  "summary": "The SFC circular reminds licensed corporations, SFC-licensed virtual asset service providers and associated entities to review and enhance controls protecting client information, following a sharp rise in Hong Kong data breaches. It restates the duty to report actual or suspected breaches to the SFC immediately under the Code of Conduct and VATP Guidelines, to notify other regulators and affected clients promptly, and sets out practical measures on data inventories, encryption, access control, logging, third-party management and breach response plans.",
+  "reason": "The circular is addressed to SFC-licensed firms, not to GUM as such; it restates existing reporting duties and sets out expected standards, so the consequence is a substantive review of advice and controls rather than a new binding obligation on GUM. Relevance is limited to any identifiable SFC-licensed or advisory activity.",
+  "event": "",
+  "deadline": "",
+  "owner": "Compliance, Consultants, Management",
+  "action": "Confirm whether any GUM activity is carried out by an SFC-licensed corporation or associated entity, and if so map current client-data controls and breach reporting against paragraphs 8 to 22. Review client-facing guidance and FAQs on data breach notification and third-party data handling for consistency with the circular's expected standards. If in scope, confirm a documented breach response plan exists with named senior approval and periodic testing.",
+  "quote": "Licensed firms should report to the SFC immediately upon becoming aware of any actual or suspected data breaches involving client information as required under paragraph 12.5 of the Code of Conduct5 and paragraph 16.7 of the VATP Guidelines6.",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Compliance",
+   "Consultants",
+   "Management"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B411%E6%9C%88%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99%E6%95%B8%E5%AD%97%E5%8F%8A%E6%BE%B3%E5%8C%AF%E6%8C%87%E6%95%B8/1463": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "Foreign exchange reserves and nominal effective exchange rate index for the Macao pataca – November 2026",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B411%E6%9C%88%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99%E6%95%B8%E5%AD%97%E5%8F%8A%E6%BE%B3%E5%8C%AF%E6%8C%87%E6%95%B8/1463",
+   "published_date": "2026-12-15",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B411%E6%9C%88%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99%E6%95%B8%E5%AD%97%E5%8F%8A%E6%BE%B3%E5%8C%AF%E6%8C%87%E6%95%B8/1463",
+     "locator": null,
+     "quote": "the preliminary estimate of Macao SAR’s foreign exchange reserves amounted to MOP244.3 billion (USD30.29 billion) at the end of November 2026"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "statistics",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Monthly macroeconomic statistics on Macao SAR foreign exchange reserves and the pataca exchange rate index. No rule, guidance, obligation, deadline or operational change affecting MPF, ORSO, insurance and benefits, or Macau employer or member workflows.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Monthly macroeconomic statistics on Macao SAR foreign exchange reserves and the pataca exchange rate index. No rule, guidance, obligation, deadline or operational change affecting MPF, ORSO, insurance and benefits, or Macau employer or member workflows.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "the preliminary estimate of Macao SAR’s foreign exchange reserves amounted to MOP244.3 billion (USD30.29 billion) at the end of November 2026",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261013": {
+  "brief": {
+   "regulator": "MPFA",
+   "title": "MPFA and eMPF Company Chairman encourages employers to take a long-term view to strengthen employees’ retirement protection",
+   "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261013",
+   "published_date": "2026-10-13",
+   "affected_parties": [
+    "Employers",
+    "Employees",
+    "Scheme members"
+   ],
+   "business_lines": [
+    "MPF"
+   ],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261013",
+     "locator": null,
+     "quote": "She also encouraged employers to invest in their employees’ long-term financial well-being by considering making voluntary MPF contributions on top of mandatory contributions."
+    },
+    {
+     "id": "E2",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261013",
+     "locator": null,
+     "quote": "eMPF has successfully integrated the administration systems previously operated by individual MPF trustees, standardizing, streamlining and automating the MPF administration functions and procedures"
+    },
+    {
+     "id": "E3",
+     "source_url": "https://www.mpfa.org.hk/en/info-centre/press-releases/20261013",
+     "locator": null,
+     "quote": "With MPF data now centralised and processed through eMPF, suspicious cases can be identified and addressed earlier and easier, protecting MPF scheme members’ interests more effectively."
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Marketing & Research",
+     "recommendation": "Prepare an employer FAQ or seminar note on voluntary MPF contributions as a retention and retirement-benefit option, using the speech's statistics; frame as guidance, not a requirement."
+    },
+    {
+     "owner": "Consultants",
+     "recommendation": "Brief employer HR and finance contacts on eMPF's centralised administration and earlier detection of suspected fraudulent withdrawal claims, and what it means for their scheme workflows."
+    },
+    {
+     "owner": "Compliance",
+     "recommendation": "Confirm that any employer-facing material on voluntary contributions and eMPF describes the speech as encouragement only and does not imply a legal duty or deadline."
+    }
+   ],
+   "relevance": true,
+   "status": "other_notice",
+   "summary": "A speech by the MPFA and eMPF Company Chairman at the HKMA Quality Award ceremony, not a regulatory instrument. She encouraged business leaders to take a long-term view, institutionalise knowledge and strengthen employees' long-term protection. She cited eMPF as centralising MPF administration, standardising and automating trustee functions and enabling earlier detection of suspected fraudulent withdrawal claims. She encouraged employers to consider voluntary MPF contributions on top of mandatory contributions, noting voluntary contributions are about a quarter of total MPF contributions.",
+   "business_implication": "Employers may ask GUM how voluntary MPF contributions can be structured as a retention and retirement-benefit tool, and how eMPF changes administration and fraud-claim handling; this is a prompt for advisory content, not a new duty.",
+   "impact": "Low",
+   "reason": "Soft advocacy and information only: no binding rule, no new obligation on GUM, employers or trustees, and no deadline. Useful for employer-facing guidance on voluntary contributions and eMPF administration, so Low rather than Medium.",
+   "timing": "unknown",
+   "decision": "include",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "include",
+  "routing": "Weekly digest · Monday 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Low",
+  "line": "MPF",
+  "summary": "A speech by the MPFA and eMPF Company Chairman at the HKMA Quality Award ceremony, not a regulatory instrument. She encouraged business leaders to take a long-term view, institutionalise knowledge and strengthen employees' long-term protection. She cited eMPF as centralising MPF administration, standardising and automating trustee functions and enabling earlier detection of suspected fraudulent withdrawal claims. She encouraged employers to consider voluntary MPF contributions on top of mandatory contributions, noting voluntary contributions are about a quarter of total MPF contributions.",
+  "reason": "Soft advocacy and information only: no binding rule, no new obligation on GUM, employers or trustees, and no deadline. Useful for employer-facing guidance on voluntary contributions and eMPF administration, so Low rather than Medium.",
+  "event": "",
+  "deadline": "",
+  "owner": "Marketing & Research, Consultants, Compliance",
+  "action": "Prepare an employer FAQ or seminar note on voluntary MPF contributions as a retention and retirement-benefit option, using the speech's statistics; frame as guidance, not a requirement. Brief employer HR and finance contacts on eMPF's centralised administration and earlier detection of suspected fraudulent withdrawal claims, and what it means for their scheme workflows. Confirm that any employer-facing material on voluntary contributions and eMPF describes the speech as encouragement only and does not imply a legal duty or deadline.",
+  "quote": "She also encouraged employers to invest in their employees’ long-term financial well-being by considering making voluntary MPF contributions on top of mandatory contributions.",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Marketing & Research",
+   "Consultants",
+   "Compliance"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC60": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Circular to intermediaries Obtaining client consent under the Hong Kong Investor Identification Regime for the exchange-traded derivatives market (HKIDR-DM)",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC60",
+   "published_date": "2026-09-30",
+   "affected_parties": [
+    "SFC-licensed corporations and registered institutions subject to HKIDR-DM",
+    "individual (natural person) exchange-traded derivatives clients"
+   ],
+   "business_lines": [
+    "Insurance & Benefits"
+   ],
+   "dates": [
+    {
+     "type": "effective",
+     "date": null,
+     "evidence_id": "E2"
+    }
+   ],
+   "obligations": [
+    {
+     "party": "Relevant Regulated Intermediaries (SFC-licensed corporations and registered institutions)",
+     "requirement": "Obtain express consent from individual clients for collection and transfer of personal data to the SFC and HKEX under HKIDR-DM; consent must not be implied from conduct, silence or omission.",
+     "evidence_id": "E1"
+    },
+    {
+     "party": "Relevant Regulated Intermediaries",
+     "requirement": "Explain the purpose of consent and consequences of not providing it before or when obtaining consent, and implement procedures for doing so.",
+     "evidence_id": "E3"
+    },
+    {
+     "party": "Relevant Regulated Intermediaries",
+     "requirement": "No order or trade to open new positions without express consent; if consent cannot be obtained, only closing-out orders may be input and the client's BCAN/CID must not be submitted to HKEX.",
+     "evidence_id": "E4"
+    },
+    {
+     "party": "Relevant Regulated Intermediaries",
+     "requirement": "Properly authenticate and validate client identity; where identity is in doubt, make further enquiries through a different communication channel.",
+     "evidence_id": "E5"
+    },
+    {
+     "party": "Relevant Regulated Intermediaries",
+     "requirement": "Consent must expressly cover the specified purposes of use (disclosure/transfer to HKEX and SFC; HKEX and SFC use for surveillance, monitoring, enforcement and disclosure to regulators/law enforcement).",
+     "evidence_id": "E6"
+    },
+    {
+     "party": "Relevant Regulated Intermediaries",
+     "requirement": "Retain records of all consents and withdrawals, maintain a written log with client name, date and means, and keep records for the client relationship plus at least two years after it ends, centrally and securely.",
+     "evidence_id": "E7"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC60",
+     "locator": null,
+     "quote": "Consent must not be implied from the client's conduct, silence or omission."
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC60",
+     "locator": null,
+     "quote": "These additions to the Code of Conduct will be published in the Government Gazette in due course and become effective on a date consistent with the implementation timeline as set out in the consultation conclusions."
+    },
+    {
+     "id": "E3",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC60",
+     "locator": null,
+     "quote": "Before or when obtaining client consent, an RRI should explain to the client the purpose for such consent and the consequences of not providing it."
+    },
+    {
+     "id": "E4",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC60",
+     "locator": null,
+     "quote": "No order or trade to open new positions shall be permitted without obtaining the client’s express consent under the HKIDR-DM."
+    },
+    {
+     "id": "E5",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC60",
+     "locator": null,
+     "quote": "Where there is any doubt as to the client’s identity, the RRI should make further enquiries and verify through a communication channel different from the previous one."
+    },
+    {
+     "id": "E6",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC60",
+     "locator": null,
+     "quote": "client consent must expressly cover the following purposes of use of personal data"
+    },
+    {
+     "id": "E7",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC60",
+     "locator": null,
+     "quote": "for as long as the relevant person remains a client of the RRI and for a period of not less than two years after the person ceases to be a client of the RRI."
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Compliance",
+     "recommendation": "Confirm whether any GUM-advised intermediaries or client-facing materials fall within HKIDR-DM scope and flag the consent, authentication and record-retention requirements for review."
+    },
+    {
+     "owner": "Consultants",
+     "recommendation": "Review any exchange-traded derivatives onboarding or client data-handling guidance for alignment with the circular's consent content and closing-out-only fallback."
+    },
+    {
+     "owner": "Marketing & Research",
+     "recommendation": "Note the Q2 2028 launch timeline and monitor the Government Gazette publication and effective date of the Code of Conduct amendments."
+    }
+   ],
+   "relevance": true,
+   "status": "final guidance",
+   "summary": "The SFC circular sets out how Relevant Regulated Intermediaries must obtain express consent from individual clients before collecting and transferring their personal data (including CID and BCAN) to the SFC and HKEX under the HKIDR-DM, scheduled for launch in Q2 2028. It covers explicit consent, explanation of purpose and consequences, identity authentication, minimum consent content, record-keeping and reliance on existing consent. Without consent, only closing-out orders may be accepted. The circular is not legal advice on data privacy law.",
+   "business_implication": "Any GUM advisory or client-facing material touching exchange-traded derivatives onboarding, client data handling or intermediary consent workflows should be checked against these consent, authentication and record-retention expectations before the Q2 2028 launch.",
+   "impact": "Medium",
+   "reason": "Substantive SFC guidance imposing consent, authentication and record-keeping requirements on RRIs, with a direct effect on client onboarding and order handling for exchange-traded derivatives; the launch is in Q2 2028, so no immediate operational disruption.",
+   "timing": "unknown",
+   "decision": "include",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "include",
+  "routing": "Daily digest · next 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Medium",
+  "line": "Insurance & Benefits",
+  "summary": "The SFC circular sets out how Relevant Regulated Intermediaries must obtain express consent from individual clients before collecting and transferring their personal data (including CID and BCAN) to the SFC and HKEX under the HKIDR-DM, scheduled for launch in Q2 2028. It covers explicit consent, explanation of purpose and consequences, identity authentication, minimum consent content, record-keeping and reliance on existing consent. Without consent, only closing-out orders may be accepted. The circular is not legal advice on data privacy law.",
+  "reason": "Substantive SFC guidance imposing consent, authentication and record-keeping requirements on RRIs, with a direct effect on client onboarding and order handling for exchange-traded derivatives; the launch is in Q2 2028, so no immediate operational disruption.",
+  "event": "",
+  "deadline": "",
+  "owner": "Compliance, Consultants, Marketing & Research",
+  "action": "Confirm whether any GUM-advised intermediaries or client-facing materials fall within HKIDR-DM scope and flag the consent, authentication and record-retention requirements for review. Review any exchange-traded derivatives onboarding or client data-handling guidance for alignment with the circular's consent content and closing-out-only fallback. Note the Q2 2028 launch timeline and monitor the Government Gazette publication and effective date of the Code of Conduct amendments.",
+  "quote": "Consent must not be implied from the client's conduct, silence or omission.",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Compliance",
+   "Consultants",
+   "Marketing & Research"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/DAP_20260930_MCSD/1432": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "Macao institutions subscribe to the Hong Kong Digital Green Bonds via mBridge and the Hong Kong–Macao Bond Market Infrastructure linkage service for the first time",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/DAP_20260930_MCSD/1432",
+   "published_date": "2026-09-30",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/DAP_20260930_MCSD/1432",
+     "locator": null,
+     "quote": "This transaction marks the first occasion on which Macao institutions utilise mBridge in the cross-border settlement for bond investments."
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "other_notice",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Operational notice on a first cross-border bond settlement by Macao banks via the CSD–CMU linkage and mBridge. It imposes no obligation on employers, trustees or insurers and does not affect MPF, ORSO, employee benefits or insurance advisory workflows; no Macau staffing or operations implication for GUM is identified.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Operational notice on a first cross-border bond settlement by Macao banks via the CSD–CMU linkage and mBridge. It imposes no obligation on employers, trustees or insurers and does not affect MPF, ORSO, employee benefits or insurance advisory workflows; no Macau staffing or operations implication for GUM is identified.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "This transaction marks the first occasion on which Macao institutions utilise mBridge in the cross-border settlement for bond investments.",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B49%E6%9C%88%E7%89%A9%E6%A5%AD%E6%8C%89%E6%8F%AD%E8%B2%B8%E6%AC%BE%E7%B5%B1%E8%A8%88/1446": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "Mortgage loans statistics – September 2026",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B49%E6%9C%88%E7%89%A9%E6%A5%AD%E6%8C%89%E6%8F%AD%E8%B2%B8%E6%AC%BE%E7%B5%B1%E8%A8%88/1446",
+   "published_date": "2026-11-13",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B49%E6%9C%88%E7%89%A9%E6%A5%AD%E6%8C%89%E6%8F%AD%E8%B2%B8%E6%AC%BE%E7%B5%B1%E8%A8%88/1446",
+     "locator": null,
+     "quote": "new approvals of residential mortgage loans (RMLs) rose month-on-month whereas those of commercial real estate loans (CRELs) decreased in September 2026"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "statistics",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Monthly AMCM banking statistics on residential and commercial real estate mortgage approvals and outstanding balances. No MPF, ORSO, insurance, benefits, advisory or training obligation or workflow is engaged, and no Macau staffing or operations consequence is identified.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Monthly AMCM banking statistics on residential and commercial real estate mortgage approvals and outstanding balances. No MPF, ORSO, insurance, benefits, advisory or training obligation or workflow is engaged, and no Macau staffing or operations consequence is identified.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "new approvals of residential mortgage loans (RMLs) rose month-on-month whereas those of commercial real estate loans (CRELs) decreased in September 2026",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC62": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Circular to licensed corporations carrying out sponsor work and engaging in bookbuilding and placing activities",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC62",
+   "published_date": "2026-10-13",
+   "affected_parties": [
+    "Sponsors",
+    "Overall coordinators",
+    "Capital market intermediaries"
+   ],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC62",
+     "locator": null,
+     "quote": "Circular to licensed corporations carrying out sponsor work and engaging in bookbuilding and placing activities"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC62",
+     "locator": null,
+     "quote": "Sponsors, OCs and CMIs play a critical gatekeeping role in safeguarding the integrity of Hong Kong’s IPO market"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "guidance",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "The circular is addressed to SFC-licensed corporations carrying out sponsor work, bookbuilding and placing activities. It sets supervisory expectations on Principal capacity, listing application quality and dubious IPO arrangements. It does not address MPF, ORSO, employee benefits, corporate insurance or any identifiable GUM advisory, training or research activity, so it is excluded as unrelated to GUM's business lines.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "The circular is addressed to SFC-licensed corporations carrying out sponsor work, bookbuilding and placing activities. It sets supervisory expectations on Principal capacity, listing application quality and dubious IPO arrangements. It does not address MPF, ORSO, employee benefits, corporate insurance or any identifiable GUM advisory, training or research activity, so it is excluded as unrelated to GUM's business lines.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "Circular to licensed corporations carrying out sponsor work and engaging in bookbuilding and placing activities",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC68": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Circular to applicants seeking SFC authorisation of unit trusts and mutual funds - Launch of a new Fund Authorisation Simple Track (FASTrack)",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC68",
+   "published_date": "2026-10-28",
+   "affected_parties": [
+    "fund applicants",
+    "management companies",
+    "investment delegates"
+   ],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [],
+   "actions": [],
+   "relevance": false,
+   "status": "operational notice",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Excluded: the circular addresses applicants seeking SFC authorisation of unit trusts and mutual funds (fund managers and investment delegates). It does not affect MPF, ORSO, employee benefits, corporate insurance or Macau operations, and no GUM service, advice or training use is identified.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Excluded: the circular addresses applicants seeking SFC authorisation of unit trusts and mutual funds (fund managers and investment delegates). It does not affect MPF, ORSO, employee benefits, corporate insurance or Macau operations, and no GUM service, advice or training use is identified.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC70": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Circular to intermediaries HKEX annual rehearsal for trading system recovery",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC70",
+   "published_date": "2026-10-30",
+   "affected_parties": [
+    "Relevant Regulated Intermediaries (SFC-licensed corporations and SFC-registered institutions subject to HKIDR)",
+    "RRIs that are SEHK Exchange Participants"
+   ],
+   "business_lines": [],
+   "dates": [
+    {
+     "type": "effective",
+     "date": "2026-11-21",
+     "evidence_id": "E1"
+    }
+   ],
+   "obligations": [
+    {
+     "party": "RRIs that are Exchange Participants",
+     "requirement": "Submit the Notification Form for Participation in the 2026 Market Rehearsal prior to the rehearsal and the Rehearsal Evaluation Reply Form upon completion.",
+     "evidence_id": "E2"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC70",
+     "locator": null,
+     "quote": "from 11:00 am to 3:10 pm on 21 November 2026 (Saturday)"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC70",
+     "locator": null,
+     "quote": "only RRIs that are EPs are required to submit the Notification Form for Participation in the 2026 Market Rehearsal prior to the rehearsal, and the Rehearsal Evaluation Reply Form upon completion of the rehearsal"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "operational notice",
+   "summary": "SFC circular reminding intermediaries that HKEX will hold its annual rehearsal for emergency trading system recovery on 21 November 2026, 11:00 am to 3:10 pm. The rehearsal covers HKIDR processes: submission of the BCAN-CID Mapping File and Reporting Forms to the SEHK data repository (all RRIs), and BCAN tagging for order submission (RRIs that are Exchange Participants only). All RRIs are encouraged to take part; only EP RRIs must submit the participation Notification Form and the Rehearsal Evaluation Reply Form.",
+   "business_implication": null,
+   "impact": null,
+   "reason": "Excluded: the circular addresses SFC-licensed or registered intermediaries' own HKIDR trading-system and BCAN reporting operations. It does not affect MPF, ORSO, insurance and benefits, or Macau services, employer or member workflows, or GUM advisory, training or research outputs.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": "SFC circular reminding intermediaries that HKEX will hold its annual rehearsal for emergency trading system recovery on 21 November 2026, 11:00 am to 3:10 pm. The rehearsal covers HKIDR processes: submission of the BCAN-CID Mapping File and Reporting Forms to the SEHK data repository (all RRIs), and BCAN tagging for order submission (RRIs that are Exchange Participants only). All RRIs are encouraged to take part; only EP RRIs must submit the participation Notification Form and the Rehearsal Evaluation Reply Form.",
+  "reason": "Excluded: the circular addresses SFC-licensed or registered intermediaries' own HKIDR trading-system and BCAN reporting operations. It does not affect MPF, ORSO, insurance and benefits, or Macau services, employer or member workflows, or GUM advisory, training or research outputs.",
+  "event": "2026-11-21",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "from 11:00 am to 3:10 pm on 21 November 2026 (Saturday)",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B410%E6%9C%88%E8%B2%A8%E5%B9%A3%E5%8F%8A%E9%87%91%E8%9E%8D%E7%B5%B1%E8%A8%88/1454": {
+  "brief": {
+   "regulator": "AMCM",
+   "title": "Monetary and financial statistics – October 2026",
+   "url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B410%E6%9C%88%E8%B2%A8%E5%B9%A3%E5%8F%8A%E9%87%91%E8%9E%8D%E7%B5%B1%E8%A8%88/1454",
+   "published_date": "2026-12-03",
+   "affected_parties": [],
+   "business_lines": [],
+   "dates": [],
+   "obligations": [],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B410%E6%9C%88%E8%B2%A8%E5%B9%A3%E5%8F%8A%E9%87%91%E8%9E%8D%E7%B5%B1%E8%A8%88/1454",
+     "locator": null,
+     "quote": "both resident deposits and loans decreased from a month earlier in October 2026"
+    }
+   ],
+   "actions": [],
+   "relevance": false,
+   "status": "statistics",
+   "summary": null,
+   "business_implication": null,
+   "impact": null,
+   "reason": "Monthly aggregate banking statistics from AMCM reporting that resident deposits and loans fell month-on-month in October 2026. It is a statistical release with no rule, guidance, obligation or deadline, and it does not touch MPF, ORSO, insurance, benefits or any GUM advisory, training or research workflow. No Macau operational consequence is identified.",
+   "timing": "unknown",
+   "decision": "archive",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "archive",
+  "routing": "Archive · sample for quality review",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": null,
+  "line": "",
+  "summary": null,
+  "reason": "Monthly aggregate banking statistics from AMCM reporting that resident deposits and loans fell month-on-month in October 2026. It is a statistical release with no rule, guidance, obligation or deadline, and it does not touch MPF, ORSO, insurance, benefits or any GUM advisory, training or research workflow. No Macau operational consequence is identified.",
+  "event": "",
+  "deadline": "",
+  "owner": "",
+  "action": "",
+  "quote": "both resident deposits and loans decreased from a month earlier in October 2026",
+  "basis": "Saved excerpt",
+  "routes": [],
+  "relevance": "Irrelevant",
+  "urgency": "Unclear",
+  "sample": true
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC67": {
+  "brief": {
+   "regulator": "SFC",
+   "title": "Supplemental circular to management companies of SFC-authorised funds on liquidity risk management",
+   "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC67",
+   "published_date": "2026-10-28",
+   "affected_parties": [
+    "SFC-licensed or registered fund managers",
+    "SFC-authorised open-ended funds",
+    "ETF and MMF managers",
+    "investors"
+   ],
+   "business_lines": [
+    "Insurance & Benefits"
+   ],
+   "dates": [
+    {
+     "type": "compliance",
+     "date": "2027-10-31",
+     "evidence_id": "E1"
+    }
+   ],
+   "obligations": [
+    {
+     "party": "Managers licensed by or registered with the SFC",
+     "requirement": "Enhance liquidity risk management policies and procedures to implement the circular as soon as practicable and no later than 31 October 2027.",
+     "evidence_id": "E1"
+    },
+    {
+     "party": "Managers of SFC-authorised OEFs",
+     "requirement": "Demonstrate compliance with regulatory expectations in the UT Code, this circular and the 2016 Circular, including assessment of asset liquidity and redemption terms and design and use of liquidity management tools.",
+     "evidence_id": "E2"
+    },
+    {
+     "party": "Managers",
+     "requirement": "Immediately report to the SFC when quantitative-based LMTs and other liquidity management measures, except borrowing and credit facilities, are activated.",
+     "evidence_id": "E3"
+    }
+   ],
+   "evidence": [
+    {
+     "id": "E1",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC67",
+     "locator": null,
+     "quote": "Managers licensed by or registered with the SFC should enhance their liquidity risk management policies and procedures to implement this circular when managing SFC- authorised funds as soon as practicable, and in any event no later than 31 October 2027"
+    },
+    {
+     "id": "E2",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC67",
+     "locator": null,
+     "quote": "Managers should be able to demonstrate, to the satisfaction of the SFC, that they comply with the regulatory expectations set out in the UT Code, this circular and the 2016 Circular when managing their funds"
+    },
+    {
+     "id": "E3",
+     "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC67",
+     "locator": null,
+     "quote": "Managers should immediately report to the SFC when quantitative-based LMTs and other liquidity management measures, except borrowing and credit facilities, are activated."
+    }
+   ],
+   "actions": [
+    {
+     "owner": "Marketing & Research",
+     "recommendation": "Review any fund-related research, comparisons or training materials that reference SFC-authorised fund liquidity terms, anti-dilution tools or redemption restrictions and update them to reflect the enhanced guidance."
+    },
+    {
+     "owner": "Consultants",
+     "recommendation": "Check whether client advice or employer/member communications touch on SFC-authorised fund liquidity risk management and flag any content needing revision."
+    },
+    {
+     "owner": "Compliance",
+     "recommendation": "Confirm whether GUM's own activities fall within the circular's scope and record the conclusion; no external communication without approval."
+    }
+   ],
+   "relevance": true,
+   "status": "guidance",
+   "summary": "The SFC issued a supplemental circular setting out enhanced liquidity risk management guidance for managers of SFC-authorised open-ended funds, aligning with revised FSB and IOSCO standards. It covers consistency between asset liquidity and redemption terms, asset liquidity classification, anti-dilution tools, quantitative-based liquidity management tools, governance, activation thresholds, post-activation review and investor disclosure. Managers are expected to comply and must enhance policies and procedures by 31 October 2027.",
+   "business_implication": "GUM should check whether any client-facing fund guidance, product comparisons or training materials touch on SFC-authorised fund liquidity terms, anti-dilution tools or redemption restrictions, and update them to reflect the enhanced expectations.",
+   "impact": "Medium",
+   "reason": "Substantive guidance requiring SFC-authorised fund managers to review and enhance liquidity risk management policies, tools and disclosures; no immediate operational disruption for GUM but relevant to any fund-related advice or research.",
+   "timing": "routine",
+   "decision": "include",
+   "review_required": false,
+   "review_note": null
+  },
+  "decision": "include",
+  "routing": "Daily digest · next 09:00 HKT",
+  "prompt_id": "e73a777c7447",
+  "as_of": "2026-12-19",
+  "engine": "deepseek-v4.1-flash-1214",
+  "level": "Medium",
+  "line": "Insurance & Benefits",
+  "summary": "The SFC issued a supplemental circular setting out enhanced liquidity risk management guidance for managers of SFC-authorised open-ended funds, aligning with revised FSB and IOSCO standards. It covers consistency between asset liquidity and redemption terms, asset liquidity classification, anti-dilution tools, quantitative-based liquidity management tools, governance, activation thresholds, post-activation review and investor disclosure. Managers are expected to comply and must enhance policies and procedures by 31 October 2027.",
+  "reason": "Substantive guidance requiring SFC-authorised fund managers to review and enhance liquidity risk management policies, tools and disclosures; no immediate operational disruption for GUM but relevant to any fund-related advice or research.",
+  "event": "",
+  "deadline": "2027-10-31",
+  "owner": "Marketing & Research, Consultants, Compliance",
+  "action": "Review any fund-related research, comparisons or training materials that reference SFC-authorised fund liquidity terms, anti-dilution tools or redemption restrictions and update them to reflect the enhanced guidance. Check whether client advice or employer/member communications touch on SFC-authorised fund liquidity risk management and flag any content needing revision. Confirm whether GUM's own activities fall within the circular's scope and record the conclusion; no external communication without approval.",
+  "quote": "Managers licensed by or registered with the SFC should enhance their liquidity risk management policies and procedures to implement this circular when managing SFC- authorised funds as soon as practicable, and in any event no later than 31 October 2027",
+  "basis": "Saved excerpt",
+  "routes": [
+   "Marketing & Research",
+   "Consultants",
+   "Compliance"
+  ],
+  "relevance": "Relevant",
+  "urgency": "Low",
+  "sample": true
+ }
+}

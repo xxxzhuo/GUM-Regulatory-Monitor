@@ -1,0 +1,2933 @@
+{
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261125": {
+  "title": "Phase One MPF Full Portability to commence on 21 December Trustees begin issuing notices to MPF scheme members",
+  "day": "2026-11-25",
+  "bodyhash": "490e63f9b81572662d10345bdb99419a8419121f3589d234e2f780d8ec1bad81",
+  "output": {
+   "line": "MPF",
+   "level": "Medium",
+   "summary": "MPFA announces that Phase One MPF Full Portability commences on 21 December 2026 and that trustees are issuing notices to employee contribution account members on the change and scheme rule amendments. Eligible employees who entered the job market or started new jobs on or after 1 May 2025 may transfer employer mandatory contribution derived MPF during current employment once every calendar year.",
+   "scope": "Indirect",
+   "reason": "GUM is not the addressee; trustees bear the notice and rule amendment duties, but GUM's employer MPF comparison, member support and guidance services will face eligibility and transfer questions, and member communications may need updating.",
+   "action": "Obtain and review the MPFA notice and sample trustee member notices, map eligibility and the once-per-calendar-year limit into approved employer and member FAQ content, and confirm eMPF transfer steps before 21 December 2026.",
+   "owner": "Compliance",
+   "event": "21 December 2026",
+   "deadline": "Unverified",
+   "quote": "Phase One Full Portability will cover employees who entered the job market or started new jobs on or after 1 May 2025.",
+   "kind": "Operational Update",
+   "applicable": "MPF trustees (issuing notices and amending scheme governing rules) and MPF scheme members holding employee contribution accounts, in particular employees who entered the job market or started new jobs on or after 1 May 2025.",
+   "requirement": "MPF trustees are issuing notices to employee contribution account members on Phase One Full Portability and scheme governing rule amendments, while eligible employees may from 21 December 2026 transfer employer mandatory contribution derived MPF during current employment to a personal account once every calendar year.",
+   "relevance": "Relevant",
+   "urgency": "Medium",
+   "timing": "The 21 December 2026 commencement is a few days after the 19 December 2026 review date, so member-facing readiness and employer FAQ preparation should be confirmed now.",
+   "research": "Medium",
+   "impacts": [
+    "Client Compliance",
+    "Operational",
+    "Advisory",
+    "Communication",
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "Prepare employer and member briefing points on eligibility (job start on or after 1 May 2025), the once-per-calendar-year limit and transfer considerations, for approval before use.",
+    "Compliance": "Verify the current MPFA notice and trustee notices, confirm which GUM entities and services touch transfer guidance, and check scope before any member communication.",
+    "Management": "Decide resourcing for member support and employer queries around the 21 December 2026 start, without assuming client exposure.",
+    "Marketing & Research": "Review MPFA thematic website, videos and eMPF tutorials for accurate FAQ content; consider whether transfer flow data supports future research."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC64": {
+  "title": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism Anti-Money Laundering and Counter-Financing of Terrorism Webinar",
+  "day": "2026-10-13",
+  "bodyhash": "41a09cf7b906057f81f5f7761000ec2d6403c749e51c26e3afd6fdc7ebd79359",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "The SFC will host two AML/CFT webinar sessions on 12 and 13 November 2026 via Zoom, covering regulatory developments, supervisory observations, scam trends and suspicious transaction reporting. Firms may nominate up to two representatives, with one enrolment form per firm due on or before 27 October 2026; 2.5 CPT hours are offered for full attendance.",
+   "scope": "Indirect",
+   "reason": "The notice is addressed to SFC-licensed corporations and virtual asset service providers, not to GUM as a brand; only Gain Miles Financial Planning Consultants Limited holds disclosed SFC Type 1 and Type 4 licences, so any exposure is limited to that entity's optional participation and CPT record-keeping.",
+   "action": "Check whether Gain Miles Financial Planning Consultants Limited enrolled before the 27 October 2026 deadline and, if so, confirm attendance and CPT records; reopen only if the SFC issues a follow-up circular or a new webinar with a future deadline.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "on or before 27 October 2026",
+   "quote": "Each firm should only submit one enrolment form via the following link on or before 27 October 2026",
+   "kind": "Operational Update",
+   "applicable": "SFC-licensed corporations, SFC-licensed virtual asset service providers and their associated entities, which are invited to nominate relevant management or supervisory personnel and compliance officers.",
+   "requirement": "No explicit duty; the SFC invites firms to nominate up to two representatives per firm to attend a free AML/CFT webinar, with enrolment due on or before 27 October 2026.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The enrolment deadline of 27 October 2026 has already passed as of the 19 December 2026 review date, so no immediate action is available.",
+   "research": "Low",
+   "impacts": [
+    "Advisory",
+    "Operational"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Confirm whether Gain Miles Financial Planning Consultants Limited, as an SFC-licensed entity, submitted an enrolment and whether any nominee attended; retain attendance records for CPT purposes.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E6%BE%B3%E9%96%80%E7%B6%9C%E5%90%88%E5%88%A9%E7%8E%87/1451": {
+  "title": "Macao’s composite interest rates – 3rd Quarter 2026",
+  "day": "2026-11-27",
+  "bodyhash": "61ac7ec1b00c2b9a86dfc9cd0023ac8c717281e7ecdf582d0fef62e637c53fc3",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "AMCM statistics released on 27 November state that Macao banking-sector funding costs generally increased in the third quarter of 2026. The notice contains no rule, duty, eligibility condition or deadline and is relevant only as background market data for Macau research.",
+   "scope": "None",
+   "reason": "The notice is a statistical release addressed to the public rather than to GUM or its Macau branch, and it imposes no operational or advisory obligation. Its only plausible use is background research on Macau funding conditions.",
+   "action": "No immediate action; reopen if AMCM publishes further rate data or guidance that could affect Macau insurance or benefits commentary.",
+   "owner": "Marketing & Research",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "funding costs of the banking sector in Macao generally increased in the third quarter of 2026.",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty; AMCM reports that banking-sector funding costs in Macao generally increased in the third quarter of 2026.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The statistics were released on 27 November 2026, before the review date, so no action deadline arises.",
+   "research": "Medium",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Consider the Q3 2026 funding-cost trend for Macau market commentary, without inferring product pricing or client exposure."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B410%E6%9C%88%E7%89%A9%E6%A5%AD%E6%8C%89%E6%8F%AD%E8%B2%B8%E6%AC%BE%E7%B5%B1%E8%A8%88/1462": {
+  "title": "Mortgage loans statistics – October 2026",
+  "day": "2026-12-15",
+  "bodyhash": "c5bdfd853c5cf14f8f6cd657d7cffa711a6162ce170c3a5ea8f047b6f6bd8f3f",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "The Monetary Authority of Macao released October 2026 statistics showing month-on-month decreases in new approvals of residential mortgage loans and commercial real estate loans, and monthly declines in both outstanding balances.",
+   "scope": "None",
+   "reason": "This is a statistical release addressed to the public rather than a rule or supervisory action; it has no direct effect on GUM's Macau branch or advisory services, though it may inform market research.",
+   "action": "No compliance action required; reopen if AMCM issues related supervisory guidance or if the data is needed for a Macau market report.",
+   "owner": "Marketing & Research",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "new approvals of residential mortgage loans (RMLs) and commercial real estate loans (CRELs) decreased month-on-month in October 2026.",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The statistics were released on 15 December 2026, with no action date or deadline.",
+   "research": "Medium",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Consider the Macau mortgage lending data for market commentary or research, subject to approval."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC81": {
+  "title": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism Webinar Materials",
+  "day": "2026-12-02",
+  "bodyhash": "9b096198fa44ec17935143a0db3e7465f741a3fb8d2ac53dd51713e9742e2d23",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "The SFC circular announces that presentation materials from the Anti-Money Laundering and Counter-Financing of Terrorism Webinar, held on 12 and 13 November 2026 and delivered with the Financial Intelligence and Investigation Bureau, are now on the SFC website. Licensed corporations, SFC-licensed virtual asset service providers and associated entities are encouraged to use them for internal training.",
+   "scope": "Indirect",
+   "reason": "The notice is addressed to SFC-licensed intermediaries, not to GUM entities generally; only Gain Miles Financial Planning Consultants Limited discloses SFC Type 1 and Type 4 roles, so any effect is a possible training-content review for that entity, subject to register verification.",
+   "action": "Compliance to verify the current SFC licence status of Gain Miles Financial Planning Consultants Limited and review the posted materials against existing AML/CFT training; reopen if the SFC issues further guidance or a training expectation.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Licensed corporations, SFC-licensed virtual asset service providers, and associated entities are encouraged to refer to the aforementioned presentation materials for internal training purposes.",
+   "kind": "Circular",
+   "applicable": "Licensed corporations, SFC-licensed virtual asset service providers and associated entities",
+   "requirement": "No explicit duty; the SFC encourages these intermediaries to refer to the AML/CFT webinar presentation materials for internal training purposes.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "Materials are already available and the notice sets no action deadline, so this is routine reference material.",
+   "research": "Low",
+   "impacts": [
+    "Advisory",
+    "Operational"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Confirm whether the AML/CFT webinar materials add anything to existing internal training content for the SFC-licensed entity.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261004": {
+  "title": "MPFA Chairman’s Blog - eMPF™ launches one-stop MPF Account Information Enquiry Service",
+  "day": "2026-10-04",
+  "bodyhash": "eb8867a6b3eb07d171f5a80e7228665f3d0397cf8708356ede42643c70f85bd1",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "MPFA Chairman's Blog announced that the eMPF Platform would launch a one-stop MPF Account Information Enquiry Service on 5 October. Scheme members, authorized persons, personal representatives and persons entitled in priority to a deceased member's estate may apply for trustee and scheme names, account numbers and balances, subject to identity and authorization checks.",
+   "scope": "Indirect",
+   "reason": "The notice addresses eMPF service users rather than GUM, but it changes how members and estate representatives obtain account information, which affects member-support guidance and employer-facing communications.",
+   "action": "Compliance to verify the notice against the MPFA original and confirm whether member-support materials should reference the new enquiry channel; reopen if MPFA issues further guidance on verification or eligibility.",
+   "owner": "Compliance",
+   "event": "5 October",
+   "deadline": "Unverified",
+   "quote": "eMPF will provide the relevant account information only after verification of the scheme member's identity and authorization.",
+   "kind": "Operational Update",
+   "applicable": "MPF scheme members, authorized persons, personal representatives and persons entitled in priority to the administration of the estate of a deceased scheme member, as users of the eMPF Platform enquiry service.",
+   "requirement": "No explicit duty; the notice announces that eMPF will launch a one-stop MPF Account Information Enquiry Service on 5 October, with identity and authorization verification required before account information is released.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The service launched on 5 October, well before the 19 December review date, so no countdown applies.",
+   "research": "Low",
+   "impacts": [
+    "Operational",
+    "Advisory",
+    "Communication"
+   ],
+   "teams": {
+    "Consultants": "Brief employer and member-facing teams on the new enquiry channel and its verification requirements for use in member support.",
+    "Compliance": "Confirm the notice against the MPFA original and check whether any internal member-support scripts or FAQs need updating.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261120.html": {
+  "title": "Annual statistics of Hong Kong insurance industry in 2025",
+  "day": "2026-11-20",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the notice is titled Annual statistics of Hong Kong insurance industry in 2025. The body is empty, so no regulatory facts, figures or obligations can be confirmed from the supplied evidence.",
+   "scope": "Unclear",
+   "reason": "Only the title is available, so the addressee, content and any effect on GUM's insurance and benefits work cannot be assessed.",
+   "action": "Compliance should retrieve and verify the original IA notice and any statistical tables before this item is used; reopen if the body shows data relevant to insurance or benefits benchmarking.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Annual statistics of Hong Kong insurance industry in 2025",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The notice body is unavailable, so no timing can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261209": {
+  "title": "MPFA Executive Director (Policy) elected as a Vice President of International Organisation of Pension Supervisors",
+  "day": "2026-12-09",
+  "bodyhash": "b4be0eb6e65319559cd6d169c037b635a91e674ba678620189c6e83c7f3143ce",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "MPFA Executive Director (Policy) Mr Eric Cheng was elected an IOPS Vice President for a two-year term at the IOPS Annual General Meeting in Hong Kong on 8 December. The notice also describes the two-day 2026 Global Forum on Private Pensions, jointly organised by OECD, IOPS and MPFA.",
+   "scope": "None",
+   "reason": "This is a personnel and international-engagement announcement addressed to MPFA and IOPS peers; it creates no rule, guidance or supervisory expectation affecting GUM's MPF, ORSO or insurance services.",
+   "action": "No action required; reopen only if MPFA later issues policy or supervisory guidance arising from IOPS standards or the forum themes.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "MPFA Executive Director (Policy), Mr Eric Cheng, was elected as a Vice President of the International Organisation of Pension Supervisors (IOPS) for a two-year term at the organisation’s Annual General Meeting held in Hong Kong on 8 December.",
+   "kind": "Operational Update",
+   "applicable": "MPFA and IOPS member pension supervisory authorities; no duty is imposed on MPF intermediaries or scheme providers.",
+   "requirement": "No explicit duty; the notice records the election of the MPFA Executive Director (Policy) as an IOPS Vice President for a two-year term and describes the 2026 Global Forum on Private Pensions.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The election and forum have already occurred, so there is no actionable date or countdown.",
+   "research": "Low",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Note the IOPS vice-presidency and forum themes as background for MPF market commentary, without implying any new regulatory requirement."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261027": {
+  "title": "MPFA reminds occupational retirement scheme administrators and employers of importance in complying with statutory audit obligations",
+  "day": "2026-10-27",
+  "bodyhash": "5b9da658fdfaf4cd605a2c29746423d6f098de03a6093a63d4cea96df71c55de",
+  "output": {
+   "line": "ORSO",
+   "level": "Medium",
+   "summary": "MPFA reminded ORSO scheme administrators and employers of their statutory audit obligations and issued a supervisory directive on appointing suitable auditors and conducting due diligence before appointment or reappointment. The reminder follows AFRC disciplinary actions against an audit firm and its engagement director over deficiencies in statutory audit and assurance engagements for two occupational retirement schemes.",
+   "scope": "Indirect",
+   "reason": "The directive is addressed to ORSO administrators and employers, not GUM, but GUM's ORSO consulting and employer advisory services could be affected if it advises on scheme administration or auditor appointment.",
+   "action": "Compliance should obtain and review the supervisory directive, confirm whether any GUM entity has an ORSO administrator role, and assess whether ORSO employer guidance needs updating; Consultants should review existing ORSO materials for consistency.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "MPFA has issued today a supervisory directive to administrators and employers of occupational retirement schemes reminding them of their obligations under ORSO to appoint suitable auditors and conduct due diligence before appointing or reappointing scheme auditors.",
+   "kind": "Circular",
+   "applicable": "Administrators of occupational retirement schemes and employers who provide such schemes to their employees in Hong Kong.",
+   "requirement": "MPFA's supervisory directive reminds ORSO scheme administrators and employers of their existing obligations to appoint suitable auditors and conduct due diligence before appointing or reappointing scheme auditors.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The directive was issued on 27 October 2026 and the review date is 19 December 2026, so no actionable deadline is pending.",
+   "research": "Low",
+   "impacts": [
+    "Client Compliance",
+    "Advisory",
+    "Operational"
+   ],
+   "teams": {
+    "Consultants": "Review ORSO consulting materials to ensure employer guidance on auditor appointment and due diligence reflects the directive.",
+    "Compliance": "Verify the supervisory directive and confirm whether any GUM entity acts as an ORSO administrator or advises employers on auditor appointment.",
+    "Management": "Decide whether ORSO employer-facing materials or training need updating following the directive.",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC77": {
+  "title": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism (1) FATF Statement on High-Risk Jurisdictions subject to a Call for Action (2) FATF Statement on Jurisdictions under Increased Monitoring (3) Outcomes from the FATF Plenary, 28-30 October 2026",
+  "day": "2026-11-20",
+  "bodyhash": "ccf3451c1f8cc1f9f127d8dde789efaff247260e4b538a23c7aafe3b6f24b4a5",
+  "output": {
+   "line": "MPF",
+   "level": "Medium",
+   "summary": "SFC circular of 20 November 2026 relays the FATF October 2026 statements: DPRK and Iran remain subject to countermeasures, Myanmar to enhanced due diligence with possible countermeasures if no progress by February 2027, and Bulgaria, Côte d'Ivoire, Democratic Republic of the Congo and Monaco were removed from increased monitoring. It also notes FATF plenary outcomes on virtual assets, scam-related illicit flows and risk-based approach.",
+   "scope": "Indirect",
+   "reason": "The addressee is SFC-licensed firms and associated entities; only Gain Miles Financial Planning Consultants Limited discloses SFC Type 1 and Type 4 roles, so exposure is indirect and depends on register verification. The circular reiterates existing AML/CFT expectations rather than creating new duties, so the effect is a targeted review of screening and enhanced due diligence controls.",
+   "action": "Compliance to confirm the SFC licence scope of Gain Miles Financial Planning Consultants Limited and, if in scope, document a review of high-risk jurisdiction screening, enhanced due diligence and countermeasure procedures against the October 2026 FATF lists; no client communication without approval.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "licensed firms and their associated entities are reminded to give particular attention to, and exercise extra care in respect of, business relationships and transactions associated with jurisdictions posing a higher risk",
+   "kind": "Circular",
+   "applicable": "Licensed corporations, SFC-licensed virtual asset service providers and their associated entities",
+   "requirement": "Licensed firms and associated entities are reminded to apply enhanced due diligence and, where appropriate, countermeasures for FATF high-risk jurisdictions, to account for the updated increased-monitoring list in risk analysis, and to apply special high-risk requirements to higher-risk business relationships and transactions.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The circular is a reminder with no new deadline; the only forward date is a February 2027 FATF review of Myanmar, which is distant from the review date.",
+   "research": "Low",
+   "impacts": [
+    "Direct Compliance",
+    "Operational",
+    "Advisory"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify whether Gain Miles Financial Planning Consultants Limited's SFC Type 1 and Type 4 scope triggers this circular, then check the firm's high-risk jurisdiction screening and enhanced due diligence procedures against the updated FATF lists.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B48%E6%9C%88%E7%89%A9%E6%A5%AD%E6%8C%89%E6%8F%AD%E8%B2%B8%E6%AC%BE%E7%B5%B1%E8%A8%88/1437": {
+  "title": "Mortgage loans statistics – August 2026",
+  "day": "2026-10-15",
+  "bodyhash": "70e9c6bab3e8d00e73f1bc43ddd84aabe9a5c9483613a3245baf81ab38a30153",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "AMCM released August 2026 mortgage loan statistics on 15 October 2026: new residential mortgage loan approvals fell month-on-month while commercial real estate loan approvals rose, and outstanding balances for both declined monthly. The notice is statistical only and imposes no duty.",
+   "scope": "None",
+   "reason": "This is a statistical release addressed to the public with no regulated party or duty; it has no direct effect on GUM's Macau branch insurance intermediary activity, though it may inform market research.",
+   "action": "No compliance action needed; reopen only if a future AMCM release introduces supervisory measures or if Macau property-market research is commissioned.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "new approvals of residential mortgage loans (RMLs) fell month-on-month whereas those of commercial real estate loans (CRELs) increased in August 2026.",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The statistics were released on 15 October 2026, well before the 19 December 2026 review date, so no action window is running.",
+   "research": "Medium",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Note the August 2026 Macao mortgage approval and outstanding balance trends as background for any Macau property or mortgage-related research, without extrapolating to GUM clients."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261023.html": {
+  "title": "Insurance Authority releases provisional statistics for the first half of 2026",
+  "day": "2026-10-23",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the Insurance Authority released provisional statistics for the first half of 2026. The body text is empty, so no regulatory facts, figures or obligations can be confirmed from the supplied evidence.",
+   "scope": "Unclear",
+   "reason": "Only the title is available, so the addressee, content and any effect on GUM's insurance and benefits work cannot be assessed.",
+   "action": "Compliance should retrieve and verify the original notice and any attachments, then reassess relevance and research value.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Insurance Authority releases provisional statistics for the first half of 2026",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The notice body is unavailable, so no timing can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261209.html": {
+  "title": "Insurance Authority publishes its Annual Report 2025-26",
+  "day": "2026-12-09",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the Insurance Authority publishes its Annual Report 2025-26. The supplied notice has no body text, so no regulatory facts, addressees, dates or obligations can be confirmed.",
+   "scope": "Unclear",
+   "reason": "The body is empty, so applicability to GUM entities and any effect on insurance intermediary services cannot be assessed from the supplied evidence.",
+   "action": "Compliance should retrieve and verify the original notice and the Annual Report 2025-26, then reopen the review if it contains supervisory priorities, rule changes or data relevant to GUM's insurance intermediary roles.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Insurance Authority publishes its Annual Report 2025-26",
+   "kind": "Other",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "Title only; no publication, commencement or deadline details are available in the supplied notice.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20260924.html": {
+  "title": "IA inspection leads to stronger anti-money laundering controls and a fine",
+  "day": "2026-09-24",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the notice body is empty, so the instrument, addressee, findings and any fine cannot be verified from the supplied evidence.",
+   "scope": "Unclear",
+   "reason": "With no body text, the regulated party, the conduct at issue and any relevance to GUM entities or services cannot be established.",
+   "action": "Retrieve the full IA press release from the source URL and confirm the addressee, the AML control failings and any fine before reopening this review.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "IA inspection leads to stronger anti-money laundering controls and a fine",
+   "kind": "Enforcement",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The notice body is unavailable, so no actionable date can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261206": {
+  "title": "MPFA Chairman’s Blog - Global experts gather in Hong Kong to advance retirement protection",
+  "day": "2026-12-06",
+  "bodyhash": "760aeccade9735ea1a8b26d7f197afc0683ae0122c1e066e031d4d0f20798fc0",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "MPFA Chairman's Blog post announces the 2026 Global Forum on Private Pensions in Hong Kong on 8 December, co-organised with OECD and IOPS. It highlights eMPF and the Default Investment Strategy, citing DIS adoption and return figures. No new rules, duties or deadlines are introduced.",
+   "scope": "None",
+   "reason": "The notice is promotional and informational, addressed to the public and international pension audience rather than to intermediaries; it creates no compliance obligation for GUM entities, though the DIS statistics have modest research and communication value.",
+   "action": "No compliance action required. Reopen only if MPFA issues follow-up guidance or consultation arising from the forum that touches DIS, eMPF or intermediary conduct.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "The Global Forum is jointly organised by the Organisation for Economic Co-operation and Development (OECD), the International Organisation of Pension Supervisors (IOPS) and MPFA",
+   "kind": "Public Education",
+   "applicable": "No specific regulated party; the notice is an MPFA Chairman's Blog post addressed to the general public and international pension audience.",
+   "requirement": "No explicit duty; the post announces the 2026 Global Forum on Private Pensions in Hong Kong and describes MPF's eMPF and DIS developments.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The forum begins 8 December 2026, but the notice imposes no action deadline and the review date is 19 December 2026, so no countdown applies.",
+   "research": "Medium",
+   "impacts": [
+    "Research",
+    "Communication"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Note the DIS adoption and return statistics as background for MPF market commentary and member education materials, subject to approval."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC83": {
+  "title": "Circular to intermediaries SFC and HKMA joint product survey 2026",
+  "day": "2026-12-04",
+  "bodyhash": "fb5c57f4a30b94fac5bd5d1f4c44b592a32ca35726609a27e5930517b5fd5898",
+  "output": {
+   "line": "MPF",
+   "level": "Medium",
+   "summary": "The SFC and HKMA will launch the 2026 joint survey on the sale of non-exchange-traded investment products by licensed corporations and registered institutions licensed or registered for Type 1, Type 4 or both regulated activities. The questionnaire has been updated to collect additional information on intermediaries' selling activities.",
+   "scope": "Unclear",
+   "reason": "The addressee is Type 1 and Type 4 licensed corporations and registered institutions; only Gain Miles Financial Planning Consultants Limited discloses SFC Type 1 and Type 4 roles, and current registration is unverified, so applicability to GUM is uncertain. If applicable, the survey imposes a mandatory data-collection and WINGS submission obligation.",
+   "action": "Compliance should check the current SFC register for Gain Miles Financial Planning Consultants Limited's Type 1 and Type 4 status and, if confirmed, review the WINGS questionnaire, track-changes version and guidance notes to determine which parts apply and who will compile the 2026 selling-activity data.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "15 January 2027 (Friday)",
+   "quote": "All Reporting Intermediaries should submit the completed questionnaires to the SFC through WINGS on or before the following dates:",
+   "kind": "Circular",
+   "applicable": "Licensed corporations and registered institutions licensed or registered for Type 1 (dealing in securities), Type 4 (advising on securities) or both regulated activities (Reporting Intermediaries).",
+   "requirement": "Reporting Intermediaries must complete and submit the 2026 joint product survey questionnaire through WINGS by the applicable deadline, with Part A for all, Part B if they sold reportable non-exchange-traded investment products to In-scope Clients during 1 January to 31 December 2026, and Part C if they meet the stated transaction thresholds.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The earliest submission deadline is 15 January 2027, well beyond the review date, so this is a routine preparation matter.",
+   "research": "Medium",
+   "impacts": [
+    "Direct Compliance",
+    "Operational",
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify whether Gain Miles Financial Planning Consultants Limited is a Reporting Intermediary on the current SFC register and, if so, assign ownership of the WINGS submission and data collection.",
+    "Management": "None",
+    "Marketing & Research": "Note the survey's anonymised aggregate results as a possible input for market and selling-activity research, without assuming access to confidential data."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Compliance",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC71": {
+  "title": "Circular on Clearing Amendment Rules",
+  "day": "2026-11-06",
+  "bodyhash": "73fe0e8bf3a74848c36f4e34a53fd336fbe8d4b814c53a2be3afd582092a891a",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "The SFC gazetted the Clearing Amendment Rules 2026, which subject to negative vetting take effect on 1 March 2027. They standardise two annual calculation periods (1 March to 31 May and 1 September to 30 November) with prescribed days of 1 January and 1 July, and remind Licensed Persons of the USD 20 billion Clearing Threshold and their clearing responsibility.",
+   "scope": "Unclear",
+   "reason": "The notice addresses Licensed Persons that are prescribed persons for OTC derivatives clearing; GUM's disclosed roles are MPF, insurance and securities intermediation, so applicability depends on whether any entity falls within the prescribed-person definition and holds relevant OTC derivative positions.",
+   "action": "Compliance to confirm against the current SFC register and the Clearing Rules whether any GUM entity is a prescribed person, and if so document the calculation-period calendar and clearing trigger in the compliance monitoring plan; otherwise record a nil-applicability note.",
+   "owner": "Compliance",
+   "event": "1 March 2027",
+   "deadline": "Unverified",
+   "quote": "Subject to negative vetting by the Legislative Council, the Clearing Amendment Rules will be effective on 1 March 2027.",
+   "kind": "Mandatory Requirement",
+   "applicable": "Licensed Persons under the Securities and Futures Ordinance that are prescribed persons subject to the OTC derivatives mandatory clearing regime",
+   "requirement": "The Clearing Amendment Rules 2026, subject to negative vetting, will from 1 March 2027 fix two annual calculation periods and prescribed days for determining whether a Licensed Person's average total OTC derivatives position reaches the USD 20 billion Clearing Threshold, triggering mandatory central clearing of relevant transactions entered on or after the prescribed day.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The amendment is gazetted but not yet effective, with commencement on 1 March 2027 and negative vetting still to complete, so there is no near-term trigger.",
+   "research": "Low",
+   "impacts": [
+    "Direct Compliance",
+    "Operational",
+    "Advisory"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify whether any GUM entity is a prescribed person under the Clearing Rules and, if so, map the two calculation periods and prescribed days into the OTC derivatives clearing control.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC61": {
+  "title": "Circular to Intermediaries Roadmap for Implementing the Hong Kong Investor Identification Regime for the Exchange-traded Derivatives Market",
+  "day": "2026-09-30",
+  "bodyhash": "bc4cadcf4705254efbc93aaabf8fa29c4d8ad70c7eda8415749b47ed0442d784",
+  "output": {
+   "line": "MPF",
+   "level": "Medium",
+   "summary": "SFC circular setting out the roadmap and main obligations for the investor identification regime for the exchange-traded derivatives market (HKIDR-DM). RRIs must assign BCANs, collect client identification data, obtain express consent from individual clients, tag orders and submit BCAN-CID Mapping Files. Implementation is currently scheduled for the second quarter of 2028, subject to market readiness and testing.",
+   "scope": "Unclear",
+   "reason": "The obligations fall on RRIs handling HKFE futures and options orders; only Gain Miles Financial Planning Consultants Limited discloses SFC Type 1 and Type 4 scope, and the notice does not confirm whether it handles exchange-traded derivatives, so applicability is unverified. If it does, the consent, CID and BCAN-tagging build would be a material control change.",
+   "action": "Compliance to check the SFC register and the firm's actual Type 1/Type 2 activity for HKFE futures and options orders, and confirm whether any entity is an RRI; if so, open a readiness tracker against the Q3 2026 to Q1 2028 task timeline and the Consent Circular. Reopen if RRI status is confirmed or the SFC announces testing dates.",
+   "owner": "Compliance",
+   "event": "second quarter of 2028",
+   "deadline": "Unverified",
+   "quote": "the HKIDR-DM is currently scheduled for implementation in the second quarter of 2028.",
+   "kind": "Circular",
+   "applicable": "Licensed corporations and registered institutions that are Relevant Regulated Intermediaries (RRIs) under the HKIDR-DM, i.e. those handling orders for futures contracts, options contracts and stock options on the HKFE Trading System for Relevant Clients.",
+   "requirement": "RRIs must assign BCANs to Relevant Clients, collect and maintain up-to-date client identification data, obtain express consent from individual clients for transfer of personal data to HKEX and the SFC, tag BCANs to orders, and submit BCAN-CID Mapping Files to HKEX's central data repository, with the regime currently scheduled for implementation in the second quarter of 2028.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "Implementation is scheduled for the second quarter of 2028, with preparatory tasks running from Q3 2026, so there is no immediate trigger as of 19 December 2026.",
+   "research": "Low",
+   "impacts": [
+    "Direct Compliance",
+    "Operational",
+    "Advisory",
+    "Communication"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify whether Gain Miles Financial Planning Consultants Limited holds SFC Type 1 or Type 2 scope covering HKFE futures and options orders, and confirm RRI status against the current register before any action.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261006": {
+  "title": "MPFA releases provisional data on MPF investment returns",
+  "day": "2026-10-06",
+  "bodyhash": "e938701fd9d66ef8f3a9765091ea1100aa4a962a6f6cd77665a8732caf53585a",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "MPFA released provisional MPF investment return data as at the end of September 2026, noting average annualized net returns since inception for Equity and Mixed Assets Funds and the DIS Core Accumulation Fund, and reminding scheme members to invest for the long term, review their MPF regularly via eMPF, and consider DIS where appropriate.",
+   "scope": "None",
+   "reason": "The notice is a statistical release addressed to scheme members and the public, not a duty on GUM; it has research and member-education value but no direct compliance or operational change.",
+   "action": "No immediate action; use the figures only as provisional background in research or member education, and reopen if MPFA issues revised or final data or any accompanying guidance.",
+   "owner": "Research",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "MPFA reminds MPF scheme members that MPF is a long-term investment spanning more than 40 years.",
+   "kind": "Market Statistics",
+   "applicable": "MPF scheme members and the general public; MPFA is the publisher, not a regulated party.",
+   "requirement": "No explicit duty; MPFA publishes provisional MPF investment return data as at the end of September 2026 and reminds scheme members to take a long-term approach and review their MPF regularly.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "No actionable date or deadline; the notice is a statistical release with general reminders only.",
+   "research": "High",
+   "impacts": [
+    "Research",
+    "Advisory",
+    "Communication"
+   ],
+   "teams": {
+    "Consultants": "Use the fund-type return data as background for employer and member education on long-term MPF investing, without presenting it as advice on any specific fund.",
+    "Compliance": "Confirm any member-facing material based on this release avoids implying guaranteed returns and reflects the notice's caution that market-wide statistics do not reflect individual portfolios.",
+    "Management": "No action required beyond noting the release for periodic market reporting.",
+    "Marketing & Research": "Consider the provisional return figures for MPF market reports and benchmarking, flagging them as provisional and as at the end of September 2026."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E7%A7%BB%E5%8B%95%E6%94%AF%E4%BB%98%E5%92%8C%E6%94%AF%E4%BB%98%E5%8D%A1%E7%B5%B1%E8%A8%88/1447": {
+  "title": "Mobile payment and payment card statistics – 3rd Quarter 2026",
+  "day": "2026-11-13",
+  "bodyhash": "3b3851c25ebd1f3eb3339536689e6a97480dca0d6785a88d23900aaa0bc0c68d",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "AMCM released third-quarter 2026 statistics showing annual growth in both the number and value of local mobile payment transactions, higher credit card turnover and lower debit card turnover than a year earlier. The notice contains no figures, rules or duties.",
+   "scope": "None",
+   "reason": "This is a statistical release addressed to the public, not to GUM or its Macau branch, and it creates no compliance or advisory obligation; its only plausible use is research and market commentary.",
+   "action": "No immediate action; reopen if AMCM publishes the underlying data tables or if GUM prepares Macau payments market commentary.",
+   "owner": "Marketing & Research",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "the number and the value of transactions conducted through local mobile payment tools both witnessed growth on an annual basis.",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The statistics were released on 13 November 2026, before the review date, so no action deadline applies.",
+   "research": "Medium",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Consider citing the Macau mobile payment and card turnover trends in market commentary, noting the notice gives no figures."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B49%E6%9C%88%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99%E6%95%B8%E5%AD%97%E5%8F%8A%E6%BE%B3%E5%8C%AF%E6%8C%87%E6%95%B8/1438": {
+  "title": "Foreign exchange reserves and nominal effective exchange rate index for the Macao pataca – September 2026",
+  "day": "2026-10-15",
+  "bodyhash": "3c2cbf49d557cf8b7c2a2d11c5d602bc47ac46f7496dc819adb1990214893f1e",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "AMCM published preliminary September 2026 foreign exchange reserves of MOP245.0 billion (USD30.32 billion), down 0.3% from the revised August value, equal to 11 times currency in circulation or 88.0% of pataca M2 at end-August 2026.",
+   "scope": "None",
+   "reason": "This is a statistical release addressed to the public with no regulated party or duty; it has only background research value for Macau market commentary and no effect on GUM's Macau branch operations.",
+   "action": "No compliance action needed; reopen only if a future release is used in a Macau market report or client-facing commentary, in which case verify the figures against the AMCM original.",
+   "owner": "Marketing & Research",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "The reserves decreased by 0.3% from the revised value of MOP245.8 billion (USD30.43 billion) for the previous month.",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The notice was published on 15 October 2026 and the review date is 19 December 2026, so no action window remains.",
+   "research": "Medium",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Consider citing the September 2026 reserve figures in Macau market context notes, subject to approval."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC59": {
+  "title": "Securities and Futures Commission & Securities Commission Malaysia Memorandum of Understanding on Simplified Dual IPO Listing Framework Circular on the Single Submission Arrangement for Dual Listings in Hong Kong",
+  "day": "2026-09-30",
+  "bodyhash": "8be066eeb61f9965cbc68cfec67b54b27d5c980d311a4c8f1d2022e1f749224f",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "The SFC and SC issued a circular on the Single Submission Arrangement for simultaneous primary and secondary listings in Hong Kong and Malaysia, following their 23 July 2026 MoU. It sets out submission, prospectus, sponsor, reporting accountant and prospectus exposure requirements, with eligibility conditions in footnotes.",
+   "scope": "None",
+   "reason": "The addressee is listing applicants and their sponsors and advisers; GUM's disclosed intermediary, MPF, ORSO and insurance services are not addressed, and no GUM entity is identified as a sponsor or adviser.",
+   "action": "No action now; reopen if a GUM entity is confirmed to hold an SFC sponsor licence or a listing-related engagement arises.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "The framework adopts a single submission model, under which all required application materials are submitted through the regulator of the primary listing.",
+   "kind": "Circular",
+   "applicable": "Companies seeking simultaneous primary and secondary listings in Hong Kong and Malaysia, their SFC-licensed sponsors, recognised principal advisers and reporting accountants.",
+   "requirement": "The SFC and SC set out a single submission arrangement under which applicants submit all application materials through the primary listing regulator, with a single set of regulatory queries and responses.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The circular was published on 30 September 2026 and sets out a standing framework with no response deadline or near-term trigger.",
+   "research": "Low",
+   "impacts": [
+    "Advisory",
+    "Operational",
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "Note the dual-listing framework for any corporate finance or listing-related enquiry; no client exposure assumed.",
+    "Compliance": "Verify the circular and related SEHK and SC guidance, and confirm whether any GUM entity holds a sponsor or corporate finance role.",
+    "Management": "No resource decision required unless a listing-related engagement is identified.",
+    "Marketing & Research": "No action; the notice has no MPF, ORSO or benefits research value."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/files/Ageing_Well_Hong_Kong_2026_EN.pdf": {
+  "title": "Keynote Speech by Mr Clement Lau, Executive Director, Policy and Legislation, at the Ageing Well Hong Kong 2026 Conference by the Actuarial Society of Hong Kong",
+  "day": "2026-10-21",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the supplied notice contains no body text, so the content, addressees and any regulatory change cannot be assessed. The title refers to a keynote speech at the Ageing Well Hong Kong 2026 Conference by the Actuarial Society of Hong Kong.",
+   "scope": "Unclear",
+   "reason": "The body is empty, so applicability to GUM entities and any effect on insurance and benefits advisory work cannot be determined from the supplied evidence.",
+   "action": "Compliance should retrieve and review the original IA PDF, confirm whether it contains any regulatory statement or duty, and reopen the assessment only if substantive content is found.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Keynote Speech by Mr Clement Lau, Executive Director, Policy and Legislation, at the Ageing Well Hong Kong 2026 Conference by the Actuarial Society of Hong Kong",
+   "kind": "Other",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The notice body is empty, so no timing can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261015.html": {
+  "title": "Asian Insurance Forum 2026 to spark insightful exchanges on building resilience amid polycrisis",
+  "day": "2026-10-15",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only. The notice announces that the Asian Insurance Forum 2026 will address building resilience amid polycrisis; no body text is available, so no regulatory facts, addressees, duties or dates can be confirmed.",
+   "scope": "Unclear",
+   "reason": "With only the title available, there is no verified addressee, duty or operational consequence for GUM; relevance and impact remain uncertain pending original verification.",
+   "action": "Compliance should retrieve and review the full original notice; reopen the assessment only if the body contains regulatory requirements, guidance or dates affecting GUM's insurance or benefits services.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Asian Insurance Forum 2026 to spark insightful exchanges on building resilience amid polycrisis",
+   "kind": "Public Education",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The notice body is unavailable, so no actionable date can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20260928": {
+  "title": "Enhanced measures to protect MPF scheme members Combat false early withdrawal of MPF",
+  "day": "2026-09-28",
+  "bodyhash": "65a098bbb5337eac1f78c7679aaba9c8ec89f5a8e41d419552d469d058120585",
+  "output": {
+   "line": "MPF",
+   "level": "Medium",
+   "summary": "MPFA and eMPF Company have stepped up measures to detect and deter false early withdrawal of MPF. Claimants may be required to produce original supporting documents to eMPF, the withdrawal claim form MPF(S)-W(O) has been updated, and medical certificates for total incapacity or terminal illness must now include a detailed diagnosis by a registered medical practitioner or registered Chinese medicine practitioner.",
+   "scope": "Indirect",
+   "reason": "GUM is not the addressee, but member guidance and employer benefits support may touch early withdrawal enquiries, so the updated forms and original-document requirement warrant a specific review of member communication.",
+   "action": "Compliance to obtain the current MPF(S)-W(O), MPF(S)-W(M) and MPF(S)-W(T) forms and eMPF guidance, confirm whether any GUM entity advises on early withdrawal applications, and update internal member FAQs if needed.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "claimants who applied for early withdrawal, may be required to produce the original copies of supporting documents to eMPF for vetting.",
+   "kind": "Operational Update",
+   "applicable": "MPF scheme members applying for early withdrawal on grounds such as total incapacity or terminal illness, and the eMPF Platform Company Limited as administrator of the centralised eMPF platform; MPFA is the supervising regulator.",
+   "requirement": "Claimants may be required to produce original supporting documents to eMPF for vetting, the withdrawal claim form MPF(S)-W(O) has been updated, and medical certificates MPF(S)-W(M) and MPF(S)-W(T) must now include a detailed diagnosis by a registered medical practitioner or registered Chinese medicine practitioner.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The notice is dated 28 September 2026 and describes measures already stepped up, with no new commencement or response date, so there is no countdown as of 19 December 2026.",
+   "research": "Low",
+   "impacts": [
+    "Client Compliance",
+    "Operational",
+    "Advisory",
+    "Communication"
+   ],
+   "teams": {
+    "Consultants": "Brief employer and member-facing teams on the updated early withdrawal forms and original-document requirement so member guidance stays accurate.",
+    "Compliance": "Verify the current MPFA and eMPF guidance and updated forms, and confirm whether any GUM entity handles or advises on early withdrawal applications.",
+    "Management": "No action beyond noting the enhanced eMPF vetting measures; no resource decision is indicated.",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261202": {
+  "title": "HKMA, SFC, IA and MPFA urge public to guard against scams and frauds following data breaches",
+  "day": "2026-12-02",
+  "bodyhash": "24112136b8114a316c65d40d1daadc8b547d6a4a6530f00998c3fa9dca0db957",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "HKMA, SFC, IA and MPFA jointly urge the public to guard against scams and frauds after global data breaches, listing precautions on passwords, multi-factor authentication, verifying communications and reporting suspicious activity. The notice restates existing supervisory expectations that regulated financial institutions maintain robust cybersecurity controls and fair customer handling.",
+   "scope": "Indirect",
+   "reason": "The notice addresses the public and restates existing expectations for regulated institutions rather than creating a new rule; GUM entities are not named, so exposure runs indirectly through trustee and intermediary cyber controls and member-facing scam communications.",
+   "action": "Compliance to verify the original press release and map the restated cybersecurity and fraud-reporting expectations to each GUM entity's current controls and member communication channels; reopen if a follow-up circular or supervisory guidance imposes new requirements.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "regulated financial institutions are required to maintain robust, multi-layered cybersecurity controls, implement effective identity verification and authentication processes for their online services",
+   "kind": "Public Education",
+   "applicable": "Members of the public (precautionary advice); regulated financial institutions, including MPF trustees and intermediaries, are reminded of existing supervisory expectations.",
+   "requirement": "No new duty is imposed; the four regulators urge the public to adopt anti-scam precautions and restate that regulated financial institutions must maintain robust cybersecurity controls, identity verification and customer reporting channels.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "No new deadline or commencement date; the notice is a general vigilance reminder following recent breaches, so action is routine rather than time-critical.",
+   "research": "Low",
+   "impacts": [
+    "Communication",
+    "Operational",
+    "Advisory"
+   ],
+   "teams": {
+    "Consultants": "Prepare a short internal note on how to answer employer and member questions about scam impersonation of MPF intermediaries, for Compliance review before any use.",
+    "Compliance": "Confirm current cybersecurity, identity-verification and fraud-reporting expectations for each GUM entity against the relevant regulator's existing guidance, and check whether any internal member-facing scam warning is warranted.",
+    "Management": "Note the cross-sector supervisory emphasis on cyber resilience and decide whether existing incident-response and customer-support resources need review.",
+    "Marketing & Research": "Draft, for approval, a plain-language member FAQ on verifying unsolicited MPF or insurance contacts; do not publish before Compliance sign-off."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261014_1.html": {
+  "title": "Insurance intermediaries disciplined for breaching anti-money laundering and counter-financing of terrorism controls",
+  "day": "2026-10-14",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only. The notice is titled 'Insurance intermediaries disciplined for breaching anti-money laundering and counter-financing of terrorism controls'. No body text, addressee, dates or details of the breaches are available, so no regulatory facts can be confirmed.",
+   "scope": "Unclear",
+   "reason": "The body is empty, so the disciplined parties, the conduct and any GUM exposure cannot be established; the title alone does not confirm applicability to any GUM entity.",
+   "action": "Obtain and review the full IA notice and any linked decision or statement of facts; confirm whether any disciplined party is a GUM entity or a counterparty, then reassess.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Insurance intermediaries disciplined for breaching anti-money laundering and counter-financing of terrorism controls",
+   "kind": "Enforcement",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "Title only; no dates, deadlines or commencement information are available.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B49%E6%9C%88%E8%B2%A8%E5%B9%A3%E5%8F%8A%E9%87%91%E8%9E%8D%E7%B5%B1%E8%A8%88/1444": {
+  "title": "Monetary and financial statistics – September 2026",
+  "day": "2026-11-03",
+  "bodyhash": "7eb2aff980ee6e9e3427a139ab22b282dfeb1394db07a243a0dad2cd4eea09e2",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "The Monetary Authority of Macao released September 2026 monetary and financial statistics, reporting that resident deposits fell month on month while loans to residents increased. The notice contains no regulatory requirement or change.",
+   "scope": "None",
+   "reason": "This is a statistical release addressed to the public rather than a rule affecting GUM or its Macau branch; its only plausible use is background research on Macau banking conditions.",
+   "action": "No compliance action needed; Marketing & Research may note the release for Macau market context and reopen only if AMCM issues related guidance or supervisory measures.",
+   "owner": "Marketing & Research",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "resident deposits fell from a month ago whereas loans to residents posted an increase in September 2026.",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The statistics were released on 3 November 2026, well before the 19 December 2026 review date, so no action deadline arises.",
+   "research": "Medium",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Consider the September 2026 resident deposit and loan figures for Macau market context in research notes, subject to approval."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/DAP_20261021_DEE%20IMF/1442": {
+  "title": "The AMCM Participates in the 2026 Annual Meetings of the International Monetary Fund and the World Bank Group",
+  "day": "2026-10-21",
+  "bodyhash": "9905f988ff992612b09477d14064ddb6bb530b6512094c70a86df93a110417b5",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "AMCM representatives joined the China delegation at the 2026 IMF and World Bank Group Annual Meetings in Bangkok, covering structural policy, AI risk management, growth and cooperation with Portuguese-speaking countries in bond markets, investment funds, renminbi business and digital finance.",
+   "scope": "None",
+   "reason": "The notice is a diplomatic and institutional update addressed to AMCM; it creates no rule, guidance or supervisory expectation affecting GUM's Macau branch or its advisory services.",
+   "action": "No action required; reopen only if AMCM issues follow-up guidance or consultation on the cooperation areas mentioned.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "the IMF also called on member states to capitalise on artificial intelligence (AI) to enhance productivity while establishing appropriate risk management frameworks and strengthening international cooperation.",
+   "kind": "Operational Update",
+   "applicable": "Monetary Authority of Macao (AMCM) representatives attending the IMF/World Bank Group Annual Meetings; no regulated party is addressed.",
+   "requirement": "No explicit duty; the notice reports AMCM participation in international meetings and discussions on structural policy, AI risk management, growth and Macao financial-sector cooperation.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The notice reports a past event with no action date or deadline.",
+   "research": "Low",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Note the Macao financial-sector cooperation themes for background research only; no external use without approval."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B46%E6%9C%88%E8%AD%89%E5%88%B8%E6%8A%95%E8%B3%87%E8%AA%BF%E6%9F%A5%E7%B5%90%E6%9E%9C/1452": {
+  "title": "Coordinated Portfolio Investment Survey - June 2026",
+  "day": "2026-11-27",
+  "bodyhash": "b7513f7551faf1632f37302884863415dca05b94f1b0850a07171a388d99ff9d",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "The Monetary Authority of Macao released statistics showing that, on 30 June 2026, Macao residents' investment in securities issued by unrelated non-residents reached MOP1,478.1 billion at current market value, split between equity, long-term debt and short-term debt securities.",
+   "scope": "None",
+   "reason": "This is an aggregate statistical release addressed to the public rather than a rule or supervisory action; it has research value for Macau market context but no direct compliance or advisory consequence for GUM's Macau branch.",
+   "action": "No immediate action; reopen if AMCM publishes more granular data or guidance relevant to Macau insurance intermediary distribution or client investment research.",
+   "owner": "Marketing & Research",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "investment of Macao residents in securities issued by unrelated non-residents reached MOP1,478.1 billion at current market value.",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty; the Monetary Authority of Macao reports statistics on Macao residents' investment in securities issued by unrelated non-residents as at 30 June 2026.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The statistics were released on 27 November 2026, before the 19 December 2026 review date, so no action deadline applies.",
+   "research": "Medium",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Consider citing the Macao resident securities investment figures in market commentary, noting the aggregate nature and absence of sector detail."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/files/HKFI_IUMI_Seminar_2026.pdf": {
+  "title": "Presentation by Mr Clement Lau, Executive Director, Policy and Legislation, at the seminar hosted by the Hong Kong Federation of Insurers and the International Union of Marine Insurance",
+  "day": "2026-11-18",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only. The notice is a presentation by Mr Clement Lau, Executive Director, Policy and Legislation, at a seminar hosted by the Hong Kong Federation of Insurers and the International Union of Marine Insurance. No body text is available, so no regulatory facts, duties or applicability can be confirmed.",
+   "scope": "Unclear",
+   "reason": "The available record contains only a title, so the addressee, substance and any link to GUM's insurance and benefits services cannot be established.",
+   "action": "Obtain and review the original notice and any linked presentation; reopen the assessment if it addresses insurance intermediary conduct, marine insurance or GUM-relevant advisory services.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Presentation by Mr Clement Lau, Executive Director, Policy and Legislation, at the seminar hosted by the Hong Kong Federation of Insurers and the International Union of Marine Insurance",
+   "kind": "Other",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The notice is title only, so no actionable date can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261210": {
+  "title": "About 100 pension supervisors and regulators around the world participate in thematic workshop on eMPF™ Platform",
+  "day": "2026-12-10",
+  "bodyhash": "038d984f7e84a9351fe35c69df5280786047ed9566d80600882100b87f5aacee",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "MPFA hosted a thematic workshop on the eMPF Platform on 10 December 2026 as part of the 2026 Global Forum on Private Pensions, attended by about 100 pension supervisors and regulators. Speakers described eMPF as a landmark MPF administrative reform; the notice contains no new rules, deadlines or obligations.",
+   "scope": "None",
+   "reason": "The notice is a publicity report addressed to international regulators, not to GUM or its clients, and it creates no new requirement; any use is limited to background research on eMPF messaging.",
+   "action": "No action required. Reopen if MPFA issues a separate circular or consultation on eMPF functionality, onboarding or intermediary obligations.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "MPFA today (10 December) hosted a thematic workshop on the eMPF Platform (eMPF) as an extension of the 2026 Global Forum on Private Pensions (Global Forum)",
+   "kind": "Public Education",
+   "applicable": "Pension supervisors and regulators attending the MPFA-hosted eMPF workshop; no duty is imposed on MPF intermediaries or employers.",
+   "requirement": "No explicit duty; the notice reports an international workshop sharing eMPF design and operational experience.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The workshop was held on 10 December 2026, before the review date, so no action deadline arises.",
+   "research": "Low",
+   "impacts": [
+    "Research",
+    "Advisory"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Note the eMPF positioning themes for background market commentary only; no external use without approval."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261208.html": {
+  "title": "Insurance Authority publishes report of a thematic study on mental health and insurance in Hong Kong",
+  "day": "2026-12-08",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the Insurance Authority publishes a report of a thematic study on mental health and insurance in Hong Kong. The supplied notice has no body text, so no regulatory facts, addressees, dates or duties can be confirmed.",
+   "scope": "Unclear",
+   "reason": "The body is empty, so the addressee, any change and any link to GUM's insurance and benefits or advisory services cannot be established from the supplied evidence.",
+   "action": "Compliance to retrieve and verify the original notice and any linked report, then reassess relevance to group insurance and benefits design, employee seminars and member guidance; reopen if the report addresses underwriting, claims or product design affecting employer benefit plans.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Insurance Authority publishes report of a thematic study on mental health and insurance in Hong Kong",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "Title only; no publication, commencement or response timing is available in the supplied notice.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261203": {
+  "title": "MPFA welcomes court ruling on unregistered MPF marketing",
+  "day": "2026-12-03",
+  "bodyhash": "166d646258783830775ab40f37ef56cfb8e2d4b0106d71527358af6f17adb6a4",
+  "output": {
+   "line": "MPF",
+   "level": "Medium",
+   "summary": "The MPFA welcomed a Kwun Tong Magistrates' Court ruling convicting CHU Kong Wai of holding himself out as carrying on MPF regulated activities without registration as an MPF subsidiary intermediary, with a $6,000 fine. The MPFA reiterated that anyone engaging in MPF sales, marketing or regulated advice must be registered and reminded the public to check the Public Register.",
+   "scope": "Indirect",
+   "reason": "The notice addresses unregistered individuals and MPF intermediaries, not GUM directly, but GUM's disclosed MPFA intermediary roles and member guidance services make registration-scope verification a relevant control check.",
+   "action": "Compliance should check the current MPFA Public Register for the relevant GUM entities and individuals and confirm that member-facing MPF guidance is delivered within registered scope; record the outcome as a control check.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "any person who engages in or holds himself/herself out as carrying on MPF regulated activities without registration commits a criminal offence and may be prosecuted.",
+   "kind": "Enforcement",
+   "applicable": "Persons who engage in or hold themselves out as carrying on MPF regulated activities, including MPF sales and marketing and regulated advice; MPF principal and subsidiary intermediaries.",
+   "requirement": "Under the MPF legislation, persons engaging in MPF regulated activities, including inviting or inducing another person to make specific MPF management decisions or advising on such decisions, must be registered as an MPF intermediary; the notice reports a conviction and fine for unregistered holding out.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The ruling and fine were imposed on 3 December 2026, before the 19 December 2026 review date, so there is no countdown; the notice reiterates an existing registration duty.",
+   "research": "Low",
+   "impacts": [
+    "Direct Compliance",
+    "Client Compliance",
+    "Advisory",
+    "Communication"
+   ],
+   "teams": {
+    "Consultants": "Reconfirm that any individual providing MPF sales, marketing or regulated advice does so under the correct principal or subsidiary intermediary registration before employer or member engagements.",
+    "Compliance": "Verify the current MPFA Public Register entries for the relevant GUM entities and attached individuals, and document the registration-scope check; treat the case as a control signal, not a new rule.",
+    "Management": "Note the zero-tolerance enforcement stance and confirm resourcing for registration-status monitoring across MPF-facing teams.",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261025": {
+  "title": "MPFA Chairman’s Blog - A New Chapter for MPF Full Portability",
+  "day": "2026-10-25",
+  "bodyhash": "cf68cbb61322536f177bc230c047b59dca171afd5c57286c3546887e8758782f",
+  "output": {
+   "line": "MPF",
+   "level": "Medium",
+   "summary": "The MPFA Chairman’s blog explains that Phase One MPF Full Portability is scheduled for 21 December 2026 and covers about 1 million employees who entered the job market or changed jobs on or after 1 May 2025. Eligible members may transfer employer mandatory contributions once every calendar year; employer contribution arrangements are unchanged.",
+   "scope": "Indirect",
+   "reason": "The notice addresses MPF members and employers rather than GUM, but it affects member guidance, employer communications and MPF advisory processes; GUM is not assumed to be a trustee or administrator.",
+   "action": "Obtain the Gazette notice and MPFA operational guidance, confirm the eligibility and once-per-calendar-year transfer mechanics, and prepare an internal FAQ and scope-checked member briefing for approval.",
+   "owner": "Compliance",
+   "event": "21 December 2026",
+   "deadline": "Unverified",
+   "quote": "Phase One, which will be launched in December this year, will cover about 1 million employees who entered the job market or changed jobs on or after 1 May 2025.",
+   "kind": "Public Education",
+   "applicable": "MPF scheme members and employees eligible for Phase One Full Portability; employers and MPF trustees are referenced as affected by the unchanged contribution arrangements.",
+   "requirement": "No explicit duty; the notice explains the scheduled Phase One MPF Full Portability arrangement and reminds members to assess fund choices, performance and fees before transferring.",
+   "relevance": "Relevant",
+   "urgency": "Medium",
+   "timing": "Phase One is scheduled for 21 December 2026, with the 2026 transfer window from 21 to 31 December, so preparation is needed in the coming month.",
+   "research": "Medium",
+   "impacts": [
+    "Advisory",
+    "Communication",
+    "Operational",
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "Prepare member-facing guidance on eligibility, the once-per-calendar-year transfer limit and comparing fund choices, performance and fees.",
+    "Compliance": "Verify the Gazette commencement and MPFA operational details, and confirm which GUM entities may discuss transfers within their registered scope.",
+    "Management": "Decide whether to resource member support and employer briefing materials for the December 2026 transfer window.",
+    "Marketing & Research": "Use the semi-portability transfer statistics for MPF market commentary, without presenting them as Full Portability flows."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/files/ASHK_Appointed_Actuaries_Symposium_2026_Keynote.pdf": {
+  "title": "Keynote Speech by Ms Jasmine Chua, Associate Director, Long Term Business, at the 24rd Appointed Actuaries Symposium by the Actuarial Society of Hong Kong",
+  "day": "2026-11-27",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only. The supplied notice contains no body text, so the content of the keynote speech by Ms Jasmine Chua at the 24rd Appointed Actuaries Symposium cannot be assessed.",
+   "scope": "Unclear",
+   "reason": "With only the title available, the addressee, substance and any effect on GUM's insurance and benefits services cannot be determined.",
+   "action": "Obtain and review the original keynote speech from the IA website before drawing any conclusions; reopen the assessment if it contains guidance on long term business or appointed actuaries.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Keynote Speech by Ms Jasmine Chua, Associate Director, Long Term Business, at the 24rd Appointed Actuaries Symposium by the Actuarial Society of Hong Kong",
+   "kind": "Other",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The notice body is empty, so no timing can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261112.html": {
+  "title": "Insurance Authority hosts IAIS Annual Conference 2026",
+  "day": "2026-11-12",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the notice is titled 'Insurance Authority hosts IAIS Annual Conference 2026'. The body is empty, so no regulatory facts, addressees, duties or dates can be confirmed from the supplied evidence.",
+   "scope": "Unclear",
+   "reason": "Only the title is available, so applicability to GUM entities and any effect on advisory, compliance or communication work cannot be determined.",
+   "action": "Compliance should retrieve and verify the original notice text; reopen the assessment if it contains rules, guidance or dates affecting intermediaries.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Insurance Authority hosts IAIS Annual Conference 2026",
+   "kind": "Other",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The body is empty, so no timing can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC84": {
+  "title": "Circular to intermediaries Infrastructure migration of HKEX Access Management Portal for ECP",
+  "day": "2026-12-11",
+  "bodyhash": "272eb0537f9cdc47b5e62fe70eaa471cb755d07888d7c70a3283eac4196e9a7e",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "SFC circular of 11 December 2026 alerts intermediaries to HKEX's planned migration of the Access Management Portal, covering ECP, to new infrastructure in mid-2027. RRIs should note the migration, particularly for BCAN-CID Mapping Files and other reporting files under HKIDR-S and HKIDR-DM, and follow HKEX's circular and later communications.",
+   "scope": "Unclear",
+   "reason": "The addressee is SFC-licensed corporations and registered institutions that are RRIs; GUM's disclosed SFC Type 1 and Type 4 scope sits with Gain Miles Financial Planning Consultants Limited, and whether it is an RRI is unverified. Any effect would be indirect and limited to ECP reporting operations.",
+   "action": "Compliance to check the SFC register and HKIDR-S/HKIDR-DM applicability for Gain Miles Financial Planning Consultants Limited, obtain the HKEX circular of 11 December 2026, and diarise mid-2027 migration communications; reopen if an entity is confirmed as an RRI or HKEX sets a user-action deadline.",
+   "owner": "Compliance",
+   "event": "mid-2027",
+   "deadline": "Unverified",
+   "quote": "RRIs are advised to refer to HKEX’s circular for details of the migration arrangements and to note any subsequent communications from HKEX regarding the implementation timeline, technical arrangements and required user actions.",
+   "kind": "Circular",
+   "applicable": "SFC-licensed corporations and SFC-registered institutions that are Relevant Regulated Intermediaries subject to HKIDR-S under paragraph 5.6 of the Code of Conduct and HKIDR-DM under new paragraph 5.6A (Appendix C to the June 2026 consultation conclusions paper).",
+   "requirement": "The SFC draws RRIs' attention to HKEX's planned mid-2027 migration of the Access Management Portal, including ECP, and advises them to refer to HKEX's circular and subsequent communications on timeline, technical arrangements and required user actions; no new duty is imposed by this circular itself.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "Migration is planned for mid-2027 and no actionable date falls within the review window, so this is a routine monitoring matter.",
+   "research": "Low",
+   "impacts": [
+    "Operational",
+    "Client Compliance",
+    "Advisory"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Confirm whether any GUM entity is an RRI subject to HKIDR-S or HKIDR-DM and, if so, log the HKEX circular for review of ECP submission arrangements.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC82": {
+  "title": "Online Seminar on the Uncertificated Securities Market (USM) Regime",
+  "day": "2026-12-03",
+  "bodyhash": "9e10cea6b745ffe7606dcfd99bad34bebaf2c321e409fb859380dfa2b1b3e0ef",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "The SFC will host an online Cantonese seminar on the Uncertificated Securities Market regime on 15 December 2026, 16:30-18:00, for brokerage industry operations personnel. Registration is on or before 9 December 2026, limited to two representatives per firm, with places allocated first-come, first-served.",
+   "scope": "Unclear",
+   "reason": "The seminar is addressed to brokerage industry operations personnel, and GUM's disclosed roles are IA, MPFA and SFC Type 1/Type 4 intermediary activities rather than brokerage operations, so applicability to any GUM entity is unconfirmed.",
+   "action": "Compliance should check the current SFC register and the seminar audience definition to confirm whether any GUM entity qualifies as a brokerage firm; if not, close the item and reopen only if a GUM entity's regulated activity changes or the SFC issues a related circular.",
+   "owner": "Compliance",
+   "event": "15 December 2026",
+   "deadline": "on or before 9 December 2026",
+   "quote": "You are invited to nominate relevant operations personnel to attend the online seminar.",
+   "kind": "Operational Update",
+   "applicable": "Brokerage industry firms invited by the SFC to nominate relevant operations personnel; registration is limited to a maximum of two representatives per firm.",
+   "requirement": "No explicit duty; the SFC invites firms to nominate relevant operations personnel to attend an online seminar on the USM regime, with registration on or before 9 December 2026.",
+   "relevance": "Relevant",
+   "urgency": "High",
+   "timing": "The registration cutoff of 9 December 2026 is within seven days of the 19 December 2026 review date, so any nomination decision is immediate.",
+   "research": "Low",
+   "impacts": [
+    "Operational",
+    "Advisory",
+    "Communication"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify whether any GUM entity is a brokerage firm within the seminar audience and, if so, decide on nominating up to two operations personnel before the registration cutoff.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261014.html": {
+  "title": "Insurance Authority welcomes the first sidecar issuance in Hong Kong",
+  "day": "2026-10-14",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the notice states that the Insurance Authority welcomes the first sidecar issuance in Hong Kong. No body text was supplied, so the instrument, addressees, obligations and timing cannot be determined from this record.",
+   "scope": "Unclear",
+   "reason": "The supplied record contains only the title, so no addressee, service link or consequence can be established; any relevance to GUM's insurance and benefits work is unverified.",
+   "action": "Compliance should retrieve and verify the original notice text, including any final paragraphs and exceptions, then reassess relevance and rating.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Insurance Authority welcomes the first sidecar issuance in Hong Kong",
+   "kind": "Operational Update",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "Title only; no dates or deadlines are available to assess.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261102.html": {
+  "title": "Insurance Authority highlights AI strategy to enhance protection and resilience at the Hong Kong FinTech Week",
+  "day": "2026-11-02",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the notice concerns an Insurance Authority presentation on its AI strategy at Hong Kong FinTech Week. The body is empty, so no regulatory facts, duties, dates or applicability can be confirmed.",
+   "scope": "Unclear",
+   "reason": "Only the title is available and it suggests publicity rather than a rule change; without the body, no effect on GUM's insurance intermediary or advisory services can be traced.",
+   "action": "Compliance should retrieve and verify the original notice and any attachments, then reopen the review if it contains guidance, requirements or supervisory expectations relevant to AI use in insurance intermediation.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Insurance Authority highlights AI strategy to enhance protection and resilience at the Hong Kong FinTech Week",
+   "kind": "Public Education",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The notice body is unavailable, so no timing can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B410%E6%9C%88%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99%E6%95%B8%E5%AD%97%E5%8F%8A%E6%BE%B3%E5%8C%AF%E6%8C%87%E6%95%B8/1448": {
+  "title": "Foreign exchange reserves and nominal effective exchange rate index for the Macao pataca – October 2026",
+  "day": "2026-11-13",
+  "bodyhash": "f8b9d701fcb36dc3a73aa7ae1ff2c2dc578bb87adb8c1db5c8416d356777e221",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "AMCM announced preliminary foreign exchange reserves of MOP250.2 billion (USD30.96 billion) at end-October 2026, up 2.1% from the revised previous-month value, representing 11 times currency in circulation or 89.8% of pataca M2 at end-September 2026.",
+   "scope": "None",
+   "reason": "This is a statistical release addressed to the public with no regulated party or duty; it has research value for Macau market context but no compliance or operational effect on GUM's Macau branch.",
+   "action": "No immediate action; reopen if AMCM issues a related regulatory or supervisory notice rather than a statistical release.",
+   "owner": "Marketing & Research",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "The reserves increased by 2.1% from the revised value of MOP245.0 billion (USD30.32 billion) for the previous month.",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty; AMCM published preliminary foreign exchange reserve figures and the nominal effective exchange rate index reference for October 2026.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The notice is a statistical release with no action date or deadline.",
+   "research": "Medium",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Note the October 2026 reserve figures for Macau market context in research materials, subject to approval."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261123": {
+  "title": "MPFA Releases the September 2026 Issue of the Mandatory Provident Fund Schemes Statistical Digest Quarterly Report",
+  "day": "2026-11-23",
+  "bodyhash": "50ca28ea7e25d28f903a240a451ed2b811a71da20ec26cec524a35e48009ba6a",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "The MPFA released the September 2026 issue of its quarterly MPF Schemes Statistical Digest, covering data up to end-September 2026. It reports total MPF assets of around $1,680 billion, DIS accounts and assets, TVC account growth and cumulative contributions, and third-quarter MPF contributions. The notice imposes no new duty or change.",
+   "scope": "None",
+   "reason": "This is a statistical release addressed to the public, not a rule or enforcement action; it creates no compliance obligation for GUM entities but has high research value for MPF market reporting and benchmarking.",
+   "action": "Compliance should verify the figures against the original Statistical Digest; Marketing & Research should prepare a short internal data note. Reopen if a later MPFA notice changes MPF rules or guidance.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "MPFA today (23 November) released the September 2026 issue of the Mandatory Provident Fund Schemes Statistical Digest (Statistical Digest) , a quarterly report which covers key statistical data of the MPF System up to the end of September 2026",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty; the MPFA published the September 2026 issue of the MPF Schemes Statistical Digest, a quarterly report on MPF system data up to end-September 2026.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The report was released on 23 November 2026, well before the 19 December 2026 review date, so no action deadline applies.",
+   "research": "High",
+   "impacts": [
+    "Research",
+    "Advisory"
+   ],
+   "teams": {
+    "Consultants": "Use the asset, DIS, TVC and contribution figures as background for employer MPF reviews and member seminars, without citing them as advice.",
+    "Compliance": "Confirm the figures against the original MPFA Statistical Digest before any internal or external use.",
+    "Management": "Note the data as a possible input for market commentary and resource planning; no decision required.",
+    "Marketing & Research": "Extract the total assets, DIS, TVC and Q3 contribution figures for market reports, benefits benchmarking and surveys."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B48%E6%9C%88%E8%B2%A8%E5%B9%A3%E5%8F%8A%E9%87%91%E8%9E%8D%E7%B5%B1%E8%A8%88/1435": {
+  "title": "Monetary and financial statistics – August 2026",
+  "day": "2026-10-06",
+  "bodyhash": "f74d846b191fc2e86e34666599a5327a1284154670b530c48ec881df078bb864",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "AMCM released August 2026 monetary and financial statistics on 6 October 2026, reporting that resident deposits rose from a month ago while loans to residents declined. The notice contains no rules, duties, eligibility conditions or deadlines.",
+   "scope": "None",
+   "reason": "This is a statistical release addressed to the public rather than to intermediaries; it creates no compliance obligation and has only background research value for the Macau branch's market commentary.",
+   "action": "No immediate action; reopen if AMCM publishes revised or more detailed August 2026 statistics or if the Macau branch plans market commentary relying on these figures.",
+   "owner": "Marketing & Research",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "resident deposits rose from a month ago whereas loans to residents posted a decline in August 2026.",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty; AMCM released August 2026 monetary and financial statistics showing resident deposits rose month on month while loans to residents declined.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The statistics were released on 6 October 2026, well before the 19 December 2026 review date, so no action deadline applies.",
+   "research": "Medium",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Note the August 2026 Macau deposit and loan trend for market context in any Macau-facing research, without extrapolating to GUM clients."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261208": {
+  "title": "2026 Global Forum on Private Pensions Opens",
+  "day": "2026-12-08",
+  "bodyhash": "2845aaec5ca73608305efc937ea0a7053138abce8de56d89201be0fed9a73408",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "MPFA reports that the 2026 Global Forum on Private Pensions, jointly organised with the OECD and IOPS, opened in Hong Kong on 8 December 2026 with about 1 000 participants from 60 jurisdictions. Sessions cover voluntary contributions, digitalisation and eMPF, and default life-cycle investment strategies. No regulatory change or duty is announced.",
+   "scope": "None",
+   "reason": "The notice is an event report addressed to the pension sector generally, not a rule or consultation; it creates no compliance obligation for GUM entities, though its themes have modest research and advisory background value.",
+   "action": "No immediate action; reopen if MPFA publishes follow-up papers or consultation outputs from the forum themes (voluntary contributions, eMPF digitalisation, default life-cycle strategies).",
+   "owner": "Marketing & Research",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "The 2026 Global Forum on Private Pensions (Global Forum), jointly organised by the Organisation for Economic Co-operation and Development (OECD), the International Organisation of Pension Supervisors (IOPS) and MPFA, opened in Hong Kong today (8 December).",
+   "kind": "Operational Update",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty; the notice reports the opening and programme of the 2026 Global Forum on Private Pensions, jointly organised by the OECD, IOPS and MPFA.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The forum opened on 8 December 2026 and continues the next day; no action deadline arises for GUM.",
+   "research": "Medium",
+   "impacts": [
+    "Research",
+    "Advisory"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Note the forum themes on voluntary contributions, digitalisation and default life-cycle strategies as possible background for future MPF market commentary, subject to approval."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/sc/infocenter/files/Asian_Insurance_Forum_2026_Chairman_Welcome_Remarks.pdf": {
+  "title": "Welcome Remarks by Mr Stephen Yiu, Chairman, at Asian Insurance Forum 2026",
+  "day": "2026-11-13",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the supplied record contains no body text for the IA Chairman's welcome remarks at the Asian Insurance Forum 2026. No regulatory facts, addressees, duties or dates can be established from the title alone.",
+   "scope": "Unclear",
+   "reason": "With no body text, the addressee and any effect on GUM's insurance and benefits advisory work cannot be assessed; the item appears to be a speech welcome rather than a rule.",
+   "action": "Compliance should retrieve and review the original PDF to confirm whether it contains any regulatory or supervisory content; reopen the assessment if it does.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Welcome Remarks by Mr Stephen Yiu, Chairman, at Asian Insurance Forum 2026",
+   "kind": "Public Education",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The notice body is empty, so no timing can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261104.html": {
+  "title": "Insurance Authority launches public consultation on review of annual fees and premium levy",
+  "day": "2026-11-04",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the Insurance Authority has launched a public consultation on a review of annual fees and premium levy. No body text was supplied, so the instrument, addressees, proposals and timing cannot be verified from this record.",
+   "scope": "Unclear",
+   "reason": "The record contains only a title, so it is not possible to confirm the addressees, the fee or levy changes proposed, or whether any GUM entity or Macau branch is affected.",
+   "action": "Obtain and review the full IA notice and consultation paper, confirm whether annual fees or the premium levy touch any GUM-disclosed insurance intermediary role, and record a provisional relevance note; reopen if the paper proposes fee or levy changes affecting those roles.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Insurance Authority launches public consultation on review of annual fees and premium levy",
+   "kind": "Consultation Paper",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "Title only; no publication, commencement or response dates are available in the supplied notice.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/speeches_articles/20261105.html": {
+  "title": "Article titled “Premium financing on the rise: Examining the risks behind ‘Small Leverage for Big Gains’” by Mr Marty Lui, Executive Director, Long Term Business and Mr Alan Wu, Acting Head of Conduct Supervision",
+  "day": "2026-11-05",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: an IA article by Mr Marty Lui and Mr Alan Wu on premium financing risks behind 'Small Leverage for Big Gains'. The body is empty, so no regulatory facts, duties or dates can be confirmed and original verification is required.",
+   "scope": "Unclear",
+   "reason": "Only the title is supplied, so the addressee, any duty and any link to GUM's insurance or benefits services cannot be established; the rating is provisional pending verification of the original.",
+   "action": "Compliance should retrieve and read the full IA article and any linked materials, then confirm whether it addresses intermediaries, insurers or policyholders and whether it affects GUM's group insurance or benefits advisory work.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Article titled “Premium financing on the rise: Examining the risks behind ‘Small Leverage for Big Gains’” by Mr Marty Lui, Executive Director, Long Term Business and Mr Alan Wu, Acting Head of Conduct Supervision",
+   "kind": "Unclear",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The body is empty, so no effective date, deadline or other timing can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/files/Hong_Kong_Fintech_Week_2026.pdf": {
+  "title": "Presentation by Mr Clement Cheung, Chief Executive Officer, at the Hong Kong FinTech Week 2026",
+  "day": "2026-11-02",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "Title only: the notice is listed as a presentation by the IA Chief Executive Officer at Hong Kong FinTech Week 2026, but the body is empty. No regulatory facts, duties or dates can be taken from the supplied record.",
+   "scope": "Unclear",
+   "reason": "The supplied record contains only a title and no body text, so the addressee, substance and any link to GUM services cannot be established.",
+   "action": "Compliance should retrieve and review the original IA PDF, confirm whether it is purely promotional or contains regulatory statements, and reopen the assessment only if substantive content is found.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Presentation by Mr Clement Cheung, Chief Executive Officer, at the Hong Kong FinTech Week 2026",
+   "kind": "Public Education",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The notice body is empty, so no timing can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/DAP_20260930_DEE/1433": {
+  "title": "IMF Publishes the Article IV Consultation Staff Report Today Macao SAR’s Economy is Envisaged to Maintain Robust Growth",
+  "day": "2026-09-30",
+  "bodyhash": "a19ee280169aa762e70850659e595889ca006fbbedbd7ca2647bab274662edc8",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "AMCM reports that the IMF published its 2026 Article IV Staff Report on the Macao SAR after the Executive Board concluded the consultation. The IMF projects 3.3% growth and 1.8% inflation in 2026, affirms the banking system and the MOP-HKD linked exchange rate, and recommends fiscal, digitalisation and climate measures to the SAR Government.",
+   "scope": "None",
+   "reason": "The notice is a macroeconomic publication addressed to the SAR Government and the public, not to insurers or intermediaries; it creates no duty for the Macau branch and has only background research and advisory value.",
+   "action": "No immediate action; reopen if AMCM or the IMF issues follow-up guidance touching insurance, intermediaries or the LERS that could affect Macau branch services.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "the IMF published today (29 September, US time) a more detailed Staff Report for the 2026 Article IV Consultation with the Macao Special Administrative Region",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty; the notice reports the IMF's 2026 Article IV Staff Report on the Macao SAR and its policy recommendations to the SAR Government.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The report was published on 29 September 2026, well before the 19 December 2026 review date, so no action deadline is running.",
+   "research": "Medium",
+   "impacts": [
+    "Research",
+    "Advisory"
+   ],
+   "teams": {
+    "Consultants": "Use the IMF growth, inflation and LERS commentary only as background context for Macau branch client conversations, without presenting it as advice.",
+    "Compliance": "Confirm the notice is informational only and that no AMCM obligation attaches to Gain Miles Assurance Consultants Limited's Macau branch.",
+    "Management": "Note the macro backdrop for Macau branch planning; no resource decision is required.",
+    "Marketing & Research": "Consider citing the IMF growth and inflation projections in Macau market commentary, subject to approval."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC86": {
+  "title": "Circular to licensed corporations, SFC-licensed virtual asset service providers and associated entities – Protection of client information and handling of data breaches",
+  "day": "2026-12-15",
+  "bodyhash": "793bbc856e821b5d731198d59d59a2a1199e931b2eb023072fb70a9d0213359e",
+  "output": {
+   "line": "MPF",
+   "level": "Medium",
+   "summary": "The SFC reminds licensed corporations, licensed virtual asset service providers and associated entities to review client-information controls amid a sharp rise in data breaches. It sets out immediate SFC reporting, notification to other regulators and affected clients, and practical measures covering data inventories, encryption, access, third parties, detection and breach response.",
+   "scope": "Indirect",
+   "reason": "The circular addresses SFC-licensed firms, not GUM as a brand; only Gain Miles Financial Planning Consultants Limited discloses SFC Type 1 and Type 4 roles, so applicability depends on current register verification. If in scope, its client-information handling and breach-response controls would require review.",
+   "action": "Compliance should verify the current SFC register and activity scope for Gain Miles Financial Planning Consultants Limited, then map the circular's reporting, client-notification and control expectations against existing policies and third-party agreements; produce a gap note for Management.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Licensed firms should report to the SFC immediately upon becoming aware of any actual or suspected data breaches involving client information",
+   "kind": "Circular",
+   "applicable": "SFC-licensed corporations, SFC-licensed virtual asset service providers and their associated entities (collectively 'licensed firms')",
+   "requirement": "Licensed firms should report actual or suspected client-information data breaches to the SFC immediately and to other regulators as soon as practicable, notify affected clients promptly, and review and enhance controls for protecting client information.",
+   "relevance": "Relevant",
+   "urgency": "Medium",
+   "timing": "The circular is already in force with no new deadline, but the heightened breach environment calls for prompt preparation.",
+   "research": "Low",
+   "impacts": [
+    "Direct Compliance",
+    "Operational",
+    "Advisory",
+    "Communication"
+   ],
+   "teams": {
+    "Consultants": "Check whether any employer or member-facing service involves client information handled by an SFC-licensed GUM entity and flag breach-notification implications for review.",
+    "Compliance": "Verify current SFC licensing and activity scope for Gain Miles Financial Planning Consultants Limited and assess the circular against its client-information controls, third-party arrangements and breach-response plan.",
+    "Management": "Decide whether to commission a proportionate review of client-information inventory, access controls, encryption and incident escalation for any in-scope entity.",
+    "Marketing & Research": "Prepare no external communication; hold any employee FAQ or seminar content pending Compliance approval."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/speeches_articles/20261106.html": {
+  "title": "Article titled \"Global insurance leaders to gather in Hong Kong for IAIS flagship events and Asian Insurance Forum 2026\" by Mr Clement Cheung, Chief Executive Officer",
+  "day": "2026-11-06",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the supplied notice contains no body text, so no regulatory facts, addressees, duties or dates can be confirmed. The title refers to an article about IAIS flagship events and the Asian Insurance Forum 2026 in Hong Kong. Original verification is required before any assessment.",
+   "scope": "Unclear",
+   "reason": "The body is empty, so applicability and impact cannot be determined from the supplied evidence.",
+   "action": "Compliance should retrieve and review the original article at the supplied URL and confirm whether it contains any regulatory or supervisory content; reopen the assessment only if substantive content is found.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Article titled \"Global insurance leaders to gather in Hong Kong for IAIS flagship events and Asian Insurance Forum 2026\" by Mr Clement Cheung, Chief Executive Officer",
+   "kind": "Other",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The notice is title only, so no timing can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B411%E6%9C%88%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99%E6%95%B8%E5%AD%97%E5%8F%8A%E6%BE%B3%E5%8C%AF%E6%8C%87%E6%95%B8/1463": {
+  "title": "Foreign exchange reserves and nominal effective exchange rate index for the Macao pataca – November 2026",
+  "day": "2026-12-15",
+  "bodyhash": "88c3e3eae84fac8e13dab8542165eef563643e04d3b396b45e4926450e571e8a",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "AMCM announced preliminary foreign exchange reserves of MOP244.3 billion (USD30.29 billion) at end-November 2026, down 2.3% from the revised MOP250.2 billion (USD30.96 billion) for the previous month. Reserves represented 11 times currency in circulation or 87.6% of pataca M2 at end-October 2026.",
+   "scope": "None",
+   "reason": "This is a statistical release addressed to the public rather than a rule or supervisory expectation; it has no direct effect on GUM's Macau branch or advisory services, though it may inform market research.",
+   "action": "No compliance action required; reopen only if AMCM issues guidance or a rule linked to these figures.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "The reserves decreased by 2.3% from the revised value of MOP250.2 billion (USD30.96 billion) for the previous month.",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty; AMCM published preliminary November 2026 foreign exchange reserve figures and the nominal effective exchange rate index reference for the Macao pataca.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "Routine statistical release with no action date or deadline.",
+   "research": "Medium",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Consider citing the reserve and M2 coverage figures in Macau market commentary, with source attribution."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.mpfa.org.hk/en/info-centre/press-releases/20261013": {
+  "title": "MPFA and eMPF Company Chairman encourages employers to take a long-term view to strengthen employees’ retirement protection",
+  "day": "2026-10-13",
+  "bodyhash": "0126d0b67f121fb01167ead886f6659dff3ab5f04e068ae9de3bd1897eeeb9db",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "MPFA and eMPF Company Chairman Mrs Ayesha Macpherson Lau spoke at the 2026 HKMA Quality Award ceremony on 12 October 2026, encouraging business leaders to take a long-term view, build future-proof systems and consider voluntary MPF contributions for employees. The notice reports a speech and contains no new rule or duty.",
+   "scope": "None",
+   "reason": "The notice is a speech report addressed to business leaders, not a binding instrument; it creates no compliance obligation for GUM entities but offers advisory and communication context on voluntary MPF contributions.",
+   "action": "No immediate action; retain the notice as background for employer voluntary contribution messaging and reopen if MPFA issues formal guidance or a consultation on voluntary contributions.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "She also encouraged employers to invest in their employees’ long-term financial well-being by considering making voluntary MPF contributions on top of mandatory contributions.",
+   "kind": "Public Education",
+   "applicable": "Employers and business leaders attending the HKMA Quality Award ceremony; no regulated party is addressed with a new duty.",
+   "requirement": "No explicit duty; the Chairman encouraged employers to consider voluntary MPF contributions and long-term employee protection initiatives.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "No actionable date or deadline; the speech was delivered on 12 October 2026 and published on 13 October 2026, both past as of the review date.",
+   "research": "Medium",
+   "impacts": [
+    "Advisory",
+    "Communication",
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "Prepare an internal briefing on voluntary MPF contribution messaging for employer discussions, subject to Compliance review.",
+    "Compliance": "Confirm no new regulatory obligation arises and check that any employer-facing voluntary contribution material stays within entity scope.",
+    "Management": "Note the Chairman's voluntary contribution encouragement as background for employer engagement planning; no resource decision required.",
+    "Marketing & Research": "Consider the voluntary contribution share and age-cohort figures as background for MPF market commentary, verifying the underlying statistics before use."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261111.html": {
+  "title": "Insurance Authority bans Lim Ka Kit from being an insurance intermediary for nine months in a joint enforcement action with the Hong Kong Monetary Authority",
+  "day": "2026-11-11",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the notice reports that the Insurance Authority banned Lim Ka Kit from being an insurance intermediary for nine months in a joint enforcement action with the Hong Kong Monetary Authority. The body is empty, so no regulatory facts, dates or applicability can be confirmed.",
+   "scope": "Unclear",
+   "reason": "The title indicates an individual enforcement ban, but without the body the addressee, conduct and any read-across to GUM's insurance intermediary roles cannot be established.",
+   "action": "Compliance should retrieve and verify the original notice and full text, then reassess relevance to Gain Miles Assurance Consultants Limited's insurance intermediary role and Macau branch; reopen if the text shows a control or conduct issue relevant to GUM.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Insurance Authority bans Lim Ka Kit from being an insurance intermediary for nine months in a joint enforcement action with the Hong Kong Monetary Authority",
+   "kind": "Enforcement",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The body is empty, so no effective date or deadline can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC60": {
+  "title": "Circular to intermediaries Obtaining client consent under the Hong Kong Investor Identification Regime for the exchange-traded derivatives market (HKIDR-DM)",
+  "day": "2026-09-30",
+  "bodyhash": "80110d7d8e5debf4a3ade7d9bcfc36d6d8d4e4670564737b556a9ed8b83999ba",
+  "output": {
+   "line": "MPF",
+   "level": "Medium",
+   "summary": "SFC circular setting out requirements for Relevant Regulated Intermediaries to obtain express consent from individual clients for collecting and transferring personal data to the SFC and HKEX under the HKIDR-DM, scheduled to launch in the second quarter of 2028. It covers consent content, authentication, recording, retention and reliance on existing consent.",
+   "scope": "Unclear",
+   "reason": "The duties fall on SFC-licensed or registered intermediaries subject to the HKIDR-DM, which may include Gain Miles Financial Planning Consultants Limited given its disclosed SFC Type 1 and Type 4 roles, but current register status and applicability are unverified. If applicable, consent capture, record-keeping and order-handling controls would need material change.",
+   "action": "Compliance to check the SFC register and paragraph 5.6A scope for Gain Miles Financial Planning Consultants Limited, then confirm whether any exchange-traded derivatives client onboarding or consent process exists; deliverable is a short applicability note. Reopen if the Code additions are gazetted or the launch timeline is confirmed.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "No order or trade to open new positions shall be permitted without obtaining the client’s express consent under the HKIDR-DM.",
+   "kind": "Mandatory Requirement",
+   "applicable": "Relevant Regulated Intermediaries (SFC-licensed corporations and SFC-registered institutions subject to the HKIDR-DM under paragraph 5.6A of the Code of Conduct), in respect of individual (natural person) clients; corporate clients are excluded.",
+   "requirement": "RRIs must obtain express, authenticated client consent covering the specified purposes before submitting BCAN/CID under the HKIDR-DM, and must retain consent and withdrawal records and logs for at least two years after the client relationship ends.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The regime is scheduled for launch in the second quarter of 2028 and the Code additions are not yet gazetted, so there is no near-term trigger despite the 30 September 2026 circular date.",
+   "research": "Low",
+   "impacts": [
+    "Direct Compliance",
+    "Operational",
+    "Client Compliance",
+    "Advisory",
+    "Communication"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify whether Gain Miles Financial Planning Consultants Limited is an RRI subject to HKIDR-DM and, if so, map existing client consents against the required purposes and record-retention rules.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/DAP_20260930_MCSD/1432": {
+  "title": "Macao institutions subscribe to the Hong Kong Digital Green Bonds via mBridge and the Hong Kong–Macao Bond Market Infrastructure linkage service for the first time",
+  "day": "2026-09-30",
+  "bodyhash": "bc5b181ac64940d61c2b83586d610d882313e3ef0f0fb650e95cdf3f87aa3e60",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "AMCM reports that the Bank of China Macau Branch and ICBC (Macau) subscribed to Hong Kong SAR multi-currency digital green bonds, settling through the MCSD–CMU linkage and mBridge. It describes this as the first use of mBridge by Macao institutions for cross-border bond settlement and signals future exploration of digital-finance scenarios.",
+   "scope": "None",
+   "reason": "The notice is an informational report about Macao banks and bond-market infrastructure, not a rule or guidance addressed to intermediaries; GUM's disclosed roles do not include bond dealing or settlement, so any effect is indirect and research-oriented.",
+   "action": "Compliance to check the current AMCM and IA registers for any GUM entity or Macau branch activity touching bonds or digital assets; if none, close as no material impact and reopen only if AMCM issues rules or guidance on mBridge or the bond linkage.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "This transaction marks the first occasion on which Macao institutions utilise mBridge in the cross-border settlement for bond investments.",
+   "kind": "Operational Update",
+   "applicable": "The Monetary Authority of Macao, Bank of China Macau Branch, Industrial and Commercial Bank of China (Macau) Limited and the Macao and Hong Kong bond-market infrastructure operators; no duty is addressed to GUM.",
+   "requirement": "No explicit duty; the notice reports that Macao institutions subscribed to Hong Kong SAR digital green bonds and settled them through the MCSD–CMU linkage and mBridge.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The notice reports a completed transaction with no action date, deadline or transition period.",
+   "research": "Medium",
+   "impacts": [
+    "Research",
+    "Advisory",
+    "Operational"
+   ],
+   "teams": {
+    "Consultants": "Note the Macao–Hong Kong bond settlement development as background only; no client advice without approved materials.",
+    "Compliance": "Confirm whether the Macau branch's insurance intermediary scope or any GUM entity has bond or digital-asset exposure before treating this as applicable.",
+    "Management": "No resource decision required; monitor AMCM statements on mBridge and bond-market linkage for future relevance.",
+    "Marketing & Research": "Consider a short research note on Macao–Hong Kong bond-market connectivity; no external publication before approval."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/files/CIB_Annual_Conference_2026.pdf": {
+  "title": "Opening Address by Mr Stephen Yiu, Chairman, at the Annual Conference 2026 of the Hong Kong Confederation of Insurance Brokers",
+  "day": "2026-10-26",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the notice is an opening address by the IA Chairman at the 2026 Annual Conference of the Hong Kong Confederation of Insurance Brokers. The body is empty, so no regulatory facts, duties or dates can be confirmed.",
+   "scope": "Unclear",
+   "reason": "The body is empty, so the addressee, substance and any effect on GUM's insurance intermediary services cannot be assessed.",
+   "action": "Compliance should obtain and review the original address before any assessment; reopen if it contains guidance on insurance broker conduct or IA expectations.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Opening Address by Mr Stephen Yiu, Chairman, at the Annual Conference 2026 of the Hong Kong Confederation of Insurance Brokers",
+   "kind": "Other",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The body is empty, so no timing can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261113.html": {
+  "title": "Asian Insurance Forum 2026 concludes with critical insights on achieving resilient growth",
+  "day": "2026-11-13",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the notice concerns the Asian Insurance Forum 2026 concluding with insights on resilient growth. The body is empty, so no regulatory facts, addressees, duties or dates can be confirmed.",
+   "scope": "Unclear",
+   "reason": "Only the title is available and it suggests a conference or publicity item rather than a regulatory instrument; applicability and any advisory use cannot be verified.",
+   "action": "Compliance should retrieve and verify the original IA notice and any linked materials; reopen the review if the body reveals regulatory content, addressees or dates.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Asian Insurance Forum 2026 concludes with critical insights on achieving resilient growth",
+   "kind": "Public Education",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The notice body is unavailable, so no timing can be assessed.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B49%E6%9C%88%E7%89%A9%E6%A5%AD%E6%8C%89%E6%8F%AD%E8%B2%B8%E6%AC%BE%E7%B5%B1%E8%A8%88/1446": {
+  "title": "Mortgage loans statistics – September 2026",
+  "day": "2026-11-13",
+  "bodyhash": "592b7ffbc89646bec6f8e56da19bf8c1252efd8df7276388b99c7d360f7b6ece",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "AMCM released September 2026 mortgage statistics: new residential mortgage loan approvals rose month-on-month while commercial real estate loan approvals fell; outstanding balances for both declined monthly. The notice contains no regulatory duty or eligibility conditions.",
+   "scope": "None",
+   "reason": "This is a statistical release addressed to the public, not to GUM or its Macau branch, and it imposes no compliance obligation; its only plausible use is research context on Macao property lending trends.",
+   "action": "No immediate action; reopen if AMCM issues accompanying guidance or if the data is needed for a Macao property or benefits market report, in which case verify the full statistical tables on the AMCM site.",
+   "owner": "Marketing & Research",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "new approvals of residential mortgage loans (RMLs) rose month-on-month whereas those of commercial real estate loans (CRELs) decreased in September 2026.",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The statistics were released on 13 November 2026, well before the 19 December 2026 review date, so no action deadline applies.",
+   "research": "Medium",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Note the September 2026 Macao mortgage approval and outstanding balance trends for property and benefits market context; no external use before approval."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC68": {
+  "title": "Circular to applicants seeking SFC authorisation of unit trusts and mutual funds - Launch of a new Fund Authorisation Simple Track (FASTrack)",
+  "day": "2026-10-28",
+  "bodyhash": "85100ff3afdf1ae2a919167857a7425bc5f2dd8b68328db59f1a91510fa6ec8c",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "The SFC circular launches FASTrack, a new processing track for simple funds domiciled and regulated in MRF Jurisdictions seeking SFC authorisation for public offering in Hong Kong. It sets eligibility criteria, a 15-business-day target and a six-month pilot, while reiterating applicants' compliance obligations.",
+   "scope": "Indirect",
+   "reason": "The addressee is fund applicants, not GUM; any effect on GUM would be indirect through the availability of SFC-authorised funds relevant to MPF or advisory research. No confirmed GUM entity role or client exposure is shown.",
+   "action": "Compliance should check the current SFC register and GUM entity scopes for any fund authorisation or distribution connection; if none, close as low impact and reopen only if a GUM entity or client fund is linked to FASTrack.",
+   "owner": "Compliance",
+   "event": "4 November 2024 (Effective Date) with a six-month pilot period ending on 4 May 2025",
+   "deadline": "Unverified",
+   "quote": "FASTrack will take effect on 4 November 2024 (Effective Date) with a six-month pilot period ending on 4 May 2025.",
+   "kind": "Circular",
+   "applicable": "Applicants seeking SFC authorisation of unit trusts and mutual funds for public offering in Hong Kong, including management companies and investment delegates of funds domiciled and regulated in MRF Jurisdictions.",
+   "requirement": "The SFC introduces FASTrack, a risk-based processing track for qualifying simple funds from MRF Jurisdictions, with applicants remaining responsible for compliance with the Code on Unit Trusts and Mutual Funds and applicable SFC requirements.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The stated effective date and six-month pilot period have already passed as of the review date, so no near-term action deadline is indicated.",
+   "research": "Medium",
+   "impacts": [
+    "Advisory",
+    "Operational",
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "Note FASTrack eligibility and processing expectations when discussing SFC-authorised fund availability with employer and member audiences, without asserting any GUM fund role.",
+    "Compliance": "Verify the current SFC register and confirm whether any GUM entity or service is connected to fund authorisation or distribution before treating FASTrack as applicable.",
+    "Management": "No immediate resource decision; monitor whether FASTrack affects the fund universe relevant to GUM research or advisory content.",
+    "Marketing & Research": "Consider whether the expanded simple-fund pipeline merits a short research note on SFC-authorised fund availability, subject to approval."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261202.html": {
+  "title": "HKMA, SFC, IA and MPFA urge public to guard against scams and frauds following data breaches",
+  "day": "2026-12-02",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "Title only: the notice is titled 'HKMA, SFC, IA and MPFA urge public to guard against scams and frauds following data breaches'. No body text was supplied, so the instrument, addressees, duties and timing cannot be determined from the available evidence.",
+   "scope": "Unclear",
+   "reason": "The body is empty, so applicability to GUM entities, services or Macau branch cannot be assessed; the title suggests a joint public warning rather than a binding instrument.",
+   "action": "Obtain and verify the original IA press release text, including any linked joint statement, before classifying or assigning follow-up.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "HKMA, SFC, IA and MPFA urge public to guard against scams and frauds following data breaches",
+   "kind": "Public Education",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "Title only; no dates or deadlines are available to assess urgency.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC70": {
+  "title": "Circular to intermediaries HKEX annual rehearsal for trading system recovery",
+  "day": "2026-10-30",
+  "bodyhash": "9417866ae13eb1d0cf0f5fc924db36421e9771a6d4b0b7315a6bdba3fa9b455e",
+  "output": {
+   "line": "MPF",
+   "level": "Low",
+   "summary": "SFC circular reminding intermediaries that HKEX will hold its annual emergency trading system recovery rehearsal on 21 November 2026, covering HKIDR BCAN-CID Mapping File and Reporting Form submission for all RRIs and BCAN tagging for RRI Exchange Participants. Participation is encouraged; only Exchange Participant RRIs must submit the participation and evaluation forms.",
+   "scope": "Unclear",
+   "reason": "The addressee is SFC-licensed or registered RRIs, and GUM's disclosed SFC Type 1 and Type 4 roles sit with Gain Miles Financial Planning Consultants Limited, so applicability depends on a current register and HKIDR check; the rehearsal date has passed, limiting operational effect.",
+   "action": "Compliance to check the SFC register and HKIDR status of each GUM entity and confirm whether any is an SEHK Exchange Participant; if none, close the item as not applicable and reopen only if a GUM entity becomes an RRI or Exchange Participant.",
+   "owner": "Compliance",
+   "event": "21 November 2026 (Saturday)",
+   "deadline": "Unverified",
+   "quote": "only RRIs that are EPs are required to submit the Notification Form for Participation in the 2026 Market Rehearsal prior to the rehearsal",
+   "kind": "Circular",
+   "applicable": "SFC-licensed corporations and SFC-registered institutions subject to the HKIDR (Relevant Regulated Intermediaries); only those that are SEHK Exchange Participants must submit the participation and evaluation forms.",
+   "requirement": "The SFC reminds RRIs of HKEX's annual emergency trading system recovery rehearsal on 21 November 2026, with participation encouraged for all RRIs but notification and evaluation forms required only from RRI Exchange Participants.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The rehearsal date of 21 November 2026 has already passed as of the 19 December 2026 review date, so no countdown applies.",
+   "research": "Low",
+   "impacts": [
+    "Operational",
+    "Direct Compliance"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Confirm whether any GUM entity is an SFC-licensed or registered RRI and, if so, whether it is an SEHK Exchange Participant, and record the outcome for the HKIDR control file.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.ia.org.hk/en/infocenter/press_releases/20261116.html": {
+  "title": "Insurance Authority grants new authorization to the Hong Kong Shipowners Mutual Assurance Association Limited",
+  "day": "2026-11-16",
+  "bodyhash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": {
+   "line": "Insurance & benefits",
+   "level": "Low",
+   "summary": "Title only: the notice concerns the Insurance Authority granting a new authorization to the Hong Kong Shipowners Mutual Assurance Association Limited. The body text is unavailable, so the instrument, conditions and timing cannot be verified.",
+   "scope": "Unclear",
+   "reason": "Only the title is available and the addressee and any obligations are unverified; no plausible GUM exposure can be confirmed without the original text.",
+   "action": "Compliance should retrieve and verify the original notice and any attachments, then reopen the review if the authorization touches marine or mutual insurance services relevant to GUM's group insurance or benefits work.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "Insurance Authority grants new authorization to the Hong Kong Shipowners Mutual Assurance Association Limited",
+   "kind": "Administrative Notice",
+   "applicable": "Unclear",
+   "requirement": "Unclear",
+   "relevance": "Unclear",
+   "urgency": "Unclear",
+   "timing": "The notice body is unavailable, so no timing can be verified.",
+   "research": "Unclear",
+   "impacts": [
+    "Unclear"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify the original notice before assessing scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Title",
+   "routes": [
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://www.amcm.gov.mo/en/news-notice/statement/detail/2026%E5%B9%B410%E6%9C%88%E8%B2%A8%E5%B9%A3%E5%8F%8A%E9%87%91%E8%9E%8D%E7%B5%B1%E8%A8%88/1454": {
+  "title": "Monetary and financial statistics – October 2026",
+  "day": "2026-12-03",
+  "bodyhash": "f7e0284fb23d0708a509cd84bbd76ba29086e3e587e1f8e53a1f9eec9b8b196a",
+  "output": {
+   "line": "Macau",
+   "level": "Low",
+   "summary": "The Monetary Authority of Macao released October 2026 monetary and financial statistics on 3 December 2026, stating that both resident deposits and loans decreased from a month earlier. The notice contains no regulatory requirement or eligibility condition.",
+   "scope": "None",
+   "reason": "This is a statistical release addressed to the public rather than a rule or supervisory action; it has limited operational effect but some research value for Macau market context.",
+   "action": "No immediate action; reopen if AMCM publishes revised figures or commentary relevant to Macau insurance or intermediary market analysis.",
+   "owner": "Research analyst",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "both resident deposits and loans decreased from a month earlier in October 2026.",
+   "kind": "Market Statistics",
+   "applicable": "Unclear",
+   "requirement": "No explicit duty.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The statistics were released on 3 December 2026, before the review date, so no action deadline arises.",
+   "research": "Medium",
+   "impacts": [
+    "Research"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "None",
+    "Management": "None",
+    "Marketing & Research": "Consider the October 2026 Macau deposit and loan statistics for market context in Macau-facing research, without inferring client exposure."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC67": {
+  "title": "Supplemental circular to management companies of SFC-authorised funds on liquidity risk management",
+  "day": "2026-10-28",
+  "bodyhash": "d7654bf6cb413c2c265b6548defcee525ee4270c02373ebd385990c78ab8ec24",
+  "output": {
+   "line": "MPF",
+   "level": "Medium",
+   "summary": "The SFC issued a supplemental circular on 28 October 2026 setting out enhanced liquidity risk management guidance for managers of SFC-authorised open-ended funds, supplementing the 4 July 2016 circular and aligning with revised FSB and IOSCO recommendations. It covers asset liquidity classification, consistency between asset liquidity and redemption terms, anti-dilution tools, quantitative-based liquidity management tools and investor disclosure. Managers should enhance policies and procedures no later than 31 October 2027.",
+   "scope": "Indirect",
+   "reason": "The addressees are SFC-licensed or registered managers of SFC-authorised funds, not GUM; exposure is indirect through any SFC-authorised fund referenced in GUM's investment research or member guidance, and no GUM entity is confirmed as a manager.",
+   "action": "Compliance to confirm whether any fund covered by GUM research or advice is an SFC-authorised OEF and, if so, obtain the manager's transition plan and updated offering-document disclosures; otherwise record no action and reopen if such coverage is added.",
+   "owner": "Compliance",
+   "event": "31 October 2027, the end of the 12-month transitional period from the effective date of the revised UT Code",
+   "deadline": "Unverified",
+   "quote": "This circular provides additional details on the scope and regulatory expectations regarding these enhancements",
+   "kind": "Regulatory Guideline",
+   "applicable": "Managers (management companies) licensed by or registered with the SFC of SFC-authorised open-ended funds, including ETFs and money market funds",
+   "requirement": "Managers are expected to comply with enhanced liquidity risk management guidance supplementing the 2016 Circular, including asset liquidity classification, redemption-term consistency, ADT calibration and disclosure, and governance for quantitative-based LMTs, with policies and procedures enhanced no later than 31 October 2027.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The only actionable date is the 31 October 2027 implementation deadline, more than ten months after the review date, so this is a preparation matter rather than an immediate trigger.",
+   "research": "Low",
+   "impacts": [
+    "Advisory",
+    "Operational",
+    "Communication"
+   ],
+   "teams": {
+    "Consultants": "Note the enhanced liquidity expectations when discussing SFC-authorised fund features with employer and individual clients, without asserting any fund's compliance.",
+    "Compliance": "Verify whether any fund referenced in GUM research or advice is SFC-authorised and confirm the 1 November 2026 UT Code effective date and 31 October 2027 transition against the SFC FAQ.",
+    "Management": "Decide whether any product or research coverage of SFC-authorised funds warrants a resourcing review before the transition deadline.",
+    "Marketing & Research": "Flag liquidity terms, ADT use and LMT disclosures as review points for any fund commentary or comparison material."
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance",
+    "Management",
+    "Marketing & Research"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ },
+ "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC62": {
+  "title": "Circular to licensed corporations carrying out sponsor work and engaging in bookbuilding and placing activities",
+  "day": "2026-10-13",
+  "bodyhash": "830624eec1948278f8c24a6c52c258ceba5da6b612d35aca8cf3bba9f4bfee31",
+  "output": {
+   "line": "ORSO",
+   "level": "Low",
+   "summary": "The SFC reports improved Sponsor resources and Principal capacity following its January Circular, notes recurring deficiencies in Principal submissions, clarifies when a listing engagement is inactive, and highlights red flags for dubious IPO and post-IPO arrangements. It reminds Sponsors, OCs and CMIs of their gatekeeping and reporting responsibilities.",
+   "scope": "None",
+   "reason": "The addressees are SFC-licensed Sponsors, OCs and CMIs; GUM's disclosed roles do not include sponsor work or bookbuilding and placing, so no direct or indirect exposure is established.",
+   "action": "Confirm on the SFC public register whether any GUM entity holds Type 6 or sponsor-related permissions; if none, close the review and reopen only if such a licence or a sponsor/placing engagement is identified.",
+   "owner": "Compliance",
+   "event": "Unverified",
+   "deadline": "Unverified",
+   "quote": "It also highlights red flags associated with dubious initial public offerings ",
+   "kind": "Circular",
+   "applicable": "Licensed corporations carrying out sponsor work, overall coordinators and capital market intermediaries involved in bookbuilding and placing activities",
+   "requirement": "The SFC reiterates supervisory expectations that Sponsors, OCs and CMIs maintain sufficient resources and Principal capacity, assess and document red flags, reject unresolved suspicious orders, and report dubious IPO and post-IPO arrangements to the SFC and SEHK.",
+   "relevance": "Relevant",
+   "urgency": "Low",
+   "timing": "The circular is dated 13 October 2026 and sets no new deadline; it is a supervisory update with no immediate action date.",
+   "research": "Low",
+   "impacts": [
+    "Advisory",
+    "Operational",
+    "Client Compliance"
+   ],
+   "teams": {
+    "Consultants": "None",
+    "Compliance": "Verify whether any GUM entity holds SFC Type 6 or sponsor-related permissions and review the red-flag escalation expectations against current scope.",
+    "Management": "None",
+    "Marketing & Research": "None"
+   },
+   "prompt_id": "854e8f350727",
+   "topic": "Model draft",
+   "engine": "deepseek-v4.1-flash-1214",
+   "basis": "Body",
+   "routes": [
+    "Consultants",
+    "Compliance"
+   ],
+   "as_of": "2026-12-19",
+   "sample": true
+  }
+ }
+}
